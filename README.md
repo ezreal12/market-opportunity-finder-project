@@ -4,6 +4,35 @@
 
 ---
 
+## ⚠️ 이 저장소를 처음 받았다면 (git clone 직후 필수 절차)
+
+이 프로젝트는 스킬 3개(`market-opportunity-finder`, `idea-market-validator`, `browser-mcp-access`)를 각각 **독립된 git 저장소를 그대로 유지한 채** 포함하고 있습니다. 이런 방식을 git에서는 **"서브모듈(submodule)"**이라고 부릅니다 — 비유하자면, 폴더 안에 파일을 직접 넣는 게 아니라 "이 폴더는 [다른 저장소 주소]의 [특정 시점]을 가리킨다"는 **이정표(포인터)만 저장**하는 방식입니다.
+
+**중요**: 이 이정표 방식 때문에, **평범하게 `git clone`만 하면 아래 세 폴더가 전부 빈 폴더로 남습니다** — 실제 파일 내용이 함께 딸려오지 않습니다.
+
+```
+.claude/skills/market-opportunity-finder/    ← 시장 기회 발굴 스킬 (핵심)
+.claude/skills/idea-market-validator/        ← 아이디어 시장성 검증 스킬 (핵심)
+.claude/skills/browser-mcp-access/           ← 브라우저 자동화 보조 스킬
+```
+
+**해결 방법은 둘 중 하나입니다.**
+
+```bash
+# 방법 1 — 처음 클론할 때부터 한 번에 전부 받기 (추천)
+git clone --recurse-submodules https://github.com/ezreal12/market-opportunity-finder-project.git
+
+# 방법 2 — 이미 평범하게 clone을 해버렸다면, 그 다음에 이것만 추가로 실행
+cd market-opportunity-finder-project
+git submodule update --init
+```
+
+`git submodule update --init`을 실행하면, 위 세 폴더가 **자기 자신의 완전한 git 커밋 기록을 그대로 유지한 채** 채워집니다. 이후 각 스킬 폴더 안에서 별도로 `git log`를 찍어보면, 이 프로젝트 전체의 기록과는 무관한 그 스킬만의 독립적인 개발 히스토리를 볼 수 있습니다.
+
+> 왜 이렇게 만들었는가: `market-opportunity-finder`·`idea-market-validator`는 각각 자체적으로 계속 개선·버전 관리되는 독립 산출물이라, 프로젝트 루트에 파일을 그냥 복사해 넣으면 그 개별 개발 기록이 루트 기록에 섞여버립니다. 서브모듈로 연결하면 "루트 프로젝트에서 쓰는 스킬 버전"과 "그 스킬 자체의 독립적인 개발 히스토리"를 둘 다 온전히 보존할 수 있습니다.
+
+---
+
 ## 1. 이 프로젝트는 한 마디로 무엇인가
 
 이 프로젝트는 **Claude Code(터미널에서 실행되는 AI 코딩 에이전트)를 이용해서, "지금 만들면 팔릴 만한 시장/제품 기회"를 사람이 인터뷰나 설문 없이 책상에서(데스크에서)만 찾아내는 작업 공간**입니다.

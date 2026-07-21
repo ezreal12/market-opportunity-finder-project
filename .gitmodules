@@ -4,3 +4,6 @@
 [submodule ".claude/skills/idea-market-validator"]
 	path = .claude/skills/idea-market-validator
 	url = https://github.com/ezreal12/idea-market-validator.git
+[submodule ".claude/skills/browser-mcp-access"]
+	path = .claude/skills/browser-mcp-access
+	url = https://github.com/ezreal12/browser-mcp-access.git
