@@ -1,5 +1,27 @@
 # 작업 이력
 
+### 2026-07-21 (이어서): idea-market-validator를 MOF와 재대조해 누락 10건 보강 + 별도 git repo화
+
+- **작업 내용**: 사용자 요청으로 idea-market-validator 스킬을 MOF(market-opportunity-finder)와 항목별로 재대조 → Stage 5(진입방향구체화) 통째 누락, C판정 즉시포기 방지 로직 누락, OSS지배력 판단기준 누락, 독립검증 원칙 누락, gotcha 7건 누락, evals.json 부재 등 10건 확인. MOF는 전혀 건드리지 않고(사용자 명시 지시) idea-market-validator에만 전부 반영.
+- **git 작업**: `.claude/skills/idea-market-validator/`를 별도 git repo로 init(MOF·browser-mcp-access와 동일 패턴) → 초기 설계 상태로 1차 커밋(ac05308) → 10건 보강 후 2차 커밋(d6c43f7).
+- **사용 스킬**: 없음(기존 대화 컨텍스트 기반 직접 검토·수정)
+- **결과**: 성공. skill-creator quick_validate 통과, JSON 유효성 통과, 전 파일 600줄 이하.
+- **비고**: 스킬 루트(프로젝트 최상위) git repo에는 아직 idea-market-validator가 커밋되지 않은 상태(untracked) — 필요시 별도 요청 시 반영.
+
+### 2026-07-21: idea-market-validator 스킬 신규 개발
+
+- **작업 내용**: 사용자가 이미 갖고 있는 아이디어(1개 이상)를 "진짜 팔릴까/시장 기회인가"로 검증하는 새 스킬 `idea-market-validator` 설계·개발. brainstorming으로 판정 틀(6관문→솔로핏 제외 5관문)·타겟 파악 방식(선택 입력+추론)·복수 아이디어 처리(독립검증+비교표)·시작 단계(솔로핏 게이트 없음)를 확정. 이후 자체 비판적 검토로 Crunchbase/SpyFu 도구 순서 문제(경쟁사 이름 필요 vs 조회 시점)를 발견해 Step 4를 4-가/4-나로 분리.
+- **핵심 사건**: 도구 실현 가능성 검증을 위해 서브 에이전트 8개를 병렬 dispatch(Google Trends·Crunchbase·SpyFu·AlternativeTo·G2·Capterra·Product Hunt·AppSumo) → 전부 chrome-devtools MCP를 써서 "대부분 완전 차단"으로 결론. 사용자 요청으로 메인 에이전트가 browsermcp로 직접 재검증 → 거의 전부 정상 작동함을 확인(LRN-20260721-001). 이 발견을 SKILL.md 절대 규칙 12로 반영.
+- **사용 스킬**: brainstorming(설계), dispatching-parallel-agents(8개 도구 병렬 검증), skill-creator(스킬 스캐폴딩·검증)
+- **결과**: 성공. `.claude/skills/idea-market-validator/` 신규 생성 — SKILL.md(267줄) + references 9개 파일(전부 600줄 이하), quick_validate.py 통과
+- **소요 시간**: 세션 1회(장시간, MOF 도구 확장 논의에서 방향 전환 포함)
+- **비고**:
+  - G2는 세션당 1회 사람이 캡차를 풀면 이후 자유 접근 가능(실측)
+  - Crunchbase는 로그인 없이도 펀딩 라운드 수·경쟁사명·투자자 수는 보이나 정확한 $금액·날짜는 Pro 전용으로 흐림 처리
+  - Capterra는 제품 페이지는 열리지만 사이트 내 검색(`/search`)을 자동화로 건드리면 세션 전체가 하드 블록(robots.txt 확인)
+  - `market-opportunity-finder`에도 browsermcp 전용 규칙(규칙 12에 해당)을 승격할지는 별도 검토 필요(아직 미반영)
+
+
 ---
 
 ### 2026-06-24 (세션 2): market-opportunity-finder Stage 4~5 완료 (독립 자동차 수리점 A판정)

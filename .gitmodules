@@ -1,0 +1,6 @@
+[submodule ".claude/skills/market-opportunity-finder"]
+	path = .claude/skills/market-opportunity-finder
+	url = https://github.com/ezreal12/market-opportunity-finder.git
+[submodule ".claude/skills/idea-market-validator"]
+	path = .claude/skills/idea-market-validator
+	url = https://github.com/ezreal12/idea-market-validator.git
