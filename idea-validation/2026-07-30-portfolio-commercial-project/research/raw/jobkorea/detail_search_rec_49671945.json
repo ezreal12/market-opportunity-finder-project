@@ -1,0 +1,8 @@
+{
+  "giNo": "49671945",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/49671945",
+  "page_title": "㈜아이알에스소프트코리아 채용 - JAVA & Python 개발 능력을 가진 검색엔진 및 AI  솔루션 개발자 모집 | 잡코리아",
+  "fetch_method": "curl GET https://www.jobkorea.co.kr/Recruit/GI_Read_Comt_Ifrm?Gno={gino}&isHiringCenter=false&hideMapView=false (iframe endpoint containing 상세요강)",
+  "extracted_text": "rder-top: 2px solid rgb(85, 85, 85); border-left: 1px solid rgb(224, 224, 224); border-right: 1px solid rgb(224, 224, 224); vertical-align: middle; text-align: center; width: 173px; height: 49px;\">담당업무 자격요건 모집인원 자사 솔루션 기반 개발- JAVA / JSP / Python  엔지니어- 자사 검색엔진 솔루션을 활용한 검색 프로그램 개발- AI 관련 프로그램  개발자경력 :  경력 (JAVA 및 Python 개발 경험 1년 이상, 검색엔진, AI 경험 가능자 우대)\n신입 : JAVA, Python 기본\n[우대조건] 관련 학과 전공자유관 업무 경력자전공: 전산학·컴퓨터공학, 응용소프트웨어공학, 정보·통신공학대학원 졸업 이상검색엔진 및 AI  자기 개발자 경험자 우대\n[기타사항]입사 지원자 자신의 개발 능력에 대하여 자세히 기술하여 제출 요망신입의 경우 성적증명서 제출 요망세종 : 0명서울 : 00명 \n[근무지역] : 서울 본사 및 세종시 중 한곳에서 근무하실 분 지원이 가능합니다. [이력서 등 서류 접수] : 이력서나 포트폴리오, 성적증명서 등 서류는 잡코리아 접수를 통하여 송신하여 주십시요.                                        지원 시 희망급여를 기재해주십시요.\n### \n회사의 복지제도를 소개 합니다.    - 전직원 4대보험 / 퇴직연금 가입    - 자유로운 연차(반차) 사용    - 경조사비 / 경조 휴가 지원    - 명절 상품권 지급     - 출퇴근 탄력 근무제 시행    - 우수 직원 포상금 지급    - 직원들만 하는 회식비 지급    - 기타 회사의 성장과 복지는 동행 합니다.\n전형 절차<span style=\"font-family: \"맑은 고딕\", \"Malgun Gothic\", 굴림, Gulim, sans-serif; font-size: 16px; font-weight: 700;",
+  "extraction_format": "B"
+}

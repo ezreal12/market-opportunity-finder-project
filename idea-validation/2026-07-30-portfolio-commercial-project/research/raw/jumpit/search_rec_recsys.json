@@ -1,0 +1,83 @@
+{
+  "message": "포지션 리스트가 조회되었습니다.",
+  "status": 200,
+  "code": "P004",
+  "result": {
+    "totalCount": 2,
+    "page": 1,
+    "keyword": "RecSys",
+    "keywordType": "company",
+    "positions": [
+      {
+        "id": 54462541,
+        "jobCategory": "정보보안 담당자",
+        "logo": "https://cdn.jumpit.co.kr/lg/images/169347/20231926001958294_2605_2326.webp",
+        "imagePath": "https://cdn.jumpit.co.kr/lg/images/169347/20231326081338580_2995_1997.webp",
+        "title": "멀웨어 분석가 (Malware Analyst)",
+        "companyName": "에스투더블유",
+        "techStacks": [
+          "C",
+          "C++",
+          "Docker",
+          "Git",
+          "Go",
+          "Jira",
+          "Kubernetes",
+          "Python",
+          "Rust",
+          "Notion"
+        ],
+        "viewCount": 14,
+        "newcomer": false,
+        "minCareer": 3,
+        "maxCareer": 10,
+        "locations": [
+          "경기 성남시 분당구"
+        ],
+        "alwaysOpen": false,
+        "closedAt": "2026-08-12T23:59:59",
+        "serialNumber": "6418800997",
+        "encodedSerialNumber": "NjQxODgwMDk5Nw==",
+        "celebration": 50,
+        "scraped": false,
+        "applied": false
+      },
+      {
+        "id": 54349061,
+        "jobCategory": "인공지능/머신러닝,빅데이터 엔지니어",
+        "logo": "https://cdn.jumpit.co.kr/images/jnyoon_106/20264729154755546_189_189.png",
+        "imagePath": "https://cdn.jumpit.co.kr/images/gukjin_252110/20262428132402152_5712_4284.jpg",
+        "title": "AI Engineer 신입 및 경력 채용 공고",
+        "companyName": "딥오토",
+        "techStacks": [
+          "Docker",
+          "Hadoop",
+          "Kubernetes",
+          "PostgreSQL",
+          "Python",
+          "PyTorch",
+          "TensorFlow",
+          "OpenCV",
+          "Spark",
+          "NoSql"
+        ],
+        "scrapCount": 1,
+        "viewCount": 118,
+        "newcomer": false,
+        "minCareer": 1,
+        "maxCareer": 3,
+        "locations": [
+          "서울 강남구"
+        ],
+        "alwaysOpen": false,
+        "closedAt": "2026-07-31T23:59:59",
+        "serialNumber": "5538802631",
+        "encodedSerialNumber": "NTUzODgwMjYzMQ==",
+        "celebration": 50,
+        "scraped": false,
+        "applied": false
+      }
+    ],
+    "emptyPosition": false
+  }
+}

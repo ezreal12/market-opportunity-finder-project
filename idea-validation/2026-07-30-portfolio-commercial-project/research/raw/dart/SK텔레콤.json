@@ -1,0 +1,16 @@
+{
+  "company": "SK텔레콤",
+  "isListed": true,
+  "market": "KOSPI",
+  "ticker": "017670",
+  "fiscalYear": "2025 (2026년 3월 제출 사업보고서 추정)",
+  "avgPayPerEmployeeKRW": 163000000,
+  "avgPayPerEmployeeDisplay": "1억 6,300만원 (녹색경제신문 인용) / 별도 출처(리더스인덱스)는 '실질평균연봉' 1억5,222만원으로 다소 상이한 수치 제시",
+  "reportUrl": "https://dart.fss.or.kr/navi/searchNavi.do?naviCrpCik=00159023&naviCrpNm=sk%ED%85%94%EB%A0%88%EC%BD%A4&naviCode=A001+A002",
+  "sourceUsed": [
+    "https://www.greened.kr/news/articleView.html?idxno=341599 (2026.05.29, 2025년 사업보고서 인용, 1억6300만원)",
+    "leadersindex.co.kr 보도자료 (실질평균연봉 1억5222만원, 산정방식 상이 가능)"
+  ],
+  "confidence": "medium - 두 출처 수치가 100만원 단위에서 다소 차이남(산정 기준/시점 차이 가능성). DART 원문 미대조.",
+  "note": "1억6300만원을 대표값으로 채택하되 리더스인덱스 상이 수치 병기함."
+}

@@ -1,0 +1,15 @@
+{
+  "company": "LG전자(LG AI연구원)",
+  "isListed": true,
+  "market": "KOSPI",
+  "ticker": "066570",
+  "fiscalYear": "2024 (2025년 3월 제출 사업보고서) - 확인된 최신값. 2025사업연도(2026.3 제출) 수치는 검색으로 확인 실패",
+  "avgPayPerEmployeeKRW": 117000000,
+  "avgPayPerEmployeeDisplay": "1억 1,700만원 (2024사업연도 기준, 최신 FY2025 수치 아님)",
+  "employeeCount": 35727,
+  "avgTenureYears": 13.1,
+  "reportUrl": "https://dart.fss.or.kr/navi/searchNavi.do?naviCrpCik=00401731&naviCrpNm=LG%EC%A0%84%EC%9E%90&naviCode=A002",
+  "sourceUsed": "https://www.news2day.co.kr/article/20241201500009 (2024.12.01, 2024사업연도 사업보고서 기준)",
+  "confidence": "low-medium - 요청된 '최신' 사업보고서(2025사업연도, 2026년3월 제출분)의 1인평균급여액을 뉴스검색으로 확정하지 못함. 2024사업연도 수치만 확인됨.",
+  "note": "'LG AI연구원'은 LG전자 산하가 아니라 LG 계열 공동/LG AI연구원(LG 주식회사 산하 연구조직, 2020년 설립) 성격이 강하며 LG전자 단독 자회사가 아님. 어느 경우든 별도 사업보고서를 제출하지 않는 조직이므로 LG전자 전사 수치를 참고치로 기재함. 정확한 FY2025 수치는 DART 원문 직접 열람 필요(본 조사에서는 미확보)."
+}

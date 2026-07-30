@@ -1,0 +1,8 @@
+{
+  "giNo": "49413584",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/49413584",
+  "page_title": "㈜모베이스전자 채용 - (주)모베이스전자 연구기획/AI 엔지니어부문 경력 모집 | 잡코리아",
+  "fetch_method": "curl GET https://www.jobkorea.co.kr/Recruit/GI_Read_Comt_Ifrm?Gno={gino}&isHiringCenter=false&hideMapView=false (iframe endpoint containing 상세요강)",
+  "extracted_text": "important;\">\n\n \n \n 모집부문 및 자격요건\n \n \n \n \n \n \n \n \n\n자격요건및우대사항\n \n \n \n \n \n \n \n \n기본자격요건ㆍ학력 : 4년제 대졸 이상(석,박사 우대)ㆍ국내 및 해외출장에 결격사유가 없는 자\nㆍ신입의 경우 공인영어성적 보유한 자(유효기간 內)   (OPIC IM1 / TOEIC Speaking IM3 / TOEIC 600점 이상)\n신입 / 경력별 우대사항ㆍ신입 : 영어활용능력 우수자 (Speaking & Writing)              공인영어성적 보유자 (OPIC IH / TOEIC Speaking AM / TOEIC 950점 이상)              - 2년 이내 취득 점수 인정              학업성적 우수자(평점 4.0이상)              ※ 영어능력 및 학업성적 우수자는 최종합격 시 국내 대기업 수준 초임 연봉 지급ㆍ경력 : 영어활용능력 우수자 (Speaking & Writing)              공인영어성적 보유자 (OPIC IH / TOEIC Speaking AM / TOEIC 900점 이상)              - 2년 이내 취득 점수 인정              동종업계 해당 직무 근무 경험자\n\nAI Engineer( ○명 )1. AI Process Engineer (AI AGENT 구축 경력 3년 이상)\n업무내용ㆍAI Agent 구축 및 운영ㆍASPICES 업무 자동화 기획ㆍISO26262/ISO21434 업무 지원 체계 구축ㆍ품질 Audit Agent 개발, 설계 요구사항 추적성 Agent 개발 지원 등ㆍPrompt/Workflow 설계 및 운영\n  우대사항ㆍASPICE Assessor 및 프로젝트 수행 경험자\nㆍ기능안전/사이버보안 경험자ㆍ시스템/SW 개발 프로세스 이해도ㆍAI 활용자\nㆍ자동차 전장 개발 경력3년 이상ㆍ고객 요구사항 분석 경험자2. AI/LLM Engineer (API 개발, DB 활용 경력 3년 이상)\n업무내용ㆍAI Agent 구축 및 운영ㆍGPT, Claude, Azure OpenAI 연계ㆍ사내 문서 검색 시스템(RAG)구축ㆍSharePoint, Jira, Codebeamer 연계ㆍWorkflow 개발 및 개선\n  우대사항ㆍPython 개발자\nㆍGPT / Claude<p style=\"letter-",
+  "extraction_format": "B"
+}

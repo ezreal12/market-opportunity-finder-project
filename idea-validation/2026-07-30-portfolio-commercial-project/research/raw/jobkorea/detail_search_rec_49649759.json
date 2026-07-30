@@ -1,0 +1,8 @@
+{
+  "giNo": "49649759",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/49649759",
+  "page_title": "㈜엑셈 채용 - [빅데이터/AI] Data Scientist, AI Engineer, FDE | 잡코리아",
+  "fetch_method": "curl GET https://www.jobkorea.co.kr/Recruit/GI_Read_Comt_Ifrm?Gno={gino}&isHiringCenter=false&hideMapView=false (iframe endpoint containing 상세요강)",
+  "extracted_text": ">\n 담당업무\n \n \n 자격요건 및 우대사항\n \n \n \n \n \n \n Data Scientist\n \n · 분석 목적에 맞게 분석 시나리오를 기획하고 데이터 탐색에 필요한 사전 가설을 수립· 데이터 수집 및 전처리 작업을 통해 데이터 정제· 데이터 탐색 분석을 통해 수립된 가설을 검증하고 주요 인사이트를 발굴· 인사이트 기반으로 모델을 구현하고, 분석 결과를 이해하기 쉽게 시각화· 분석 결과물들에 대한 프레젠테이션 및 고객 커뮤니케이션\n \n \n 자격요건· 경력 : 3년 이상 · 소프트웨어 기술자 경력 고급 이상· 빅데이터 분석 및 AI 모델링 가능자· Python, R, SQL 등 개발 언어 경험자※ 수습기간 1개월 (최대 3개월까지 수습기간 연장 가능)\n우대사항· 주요업무 관련 유사 전공 이수자 또는 교육과정(양성과정 등) 이수자· 데이터 분석 관련 자격증 (정보처리기사, 정보처리산업기사, 빅데이터분석기사, ADsP, ADP 등)· Pytorch / TensorFlow 등 딥러닝 프레임워크 활용 능력· 온톨로지 구축 및 GNN 등 그래프 모델링 경험· LLM 프로젝트 참여 경험 (파인튜닝, RAG 구축, 에이전트 개발 등)\n· 공공기관 및 민간기업 빅데이터 분석 프로젝트 참여 경력\n \n \n\n \n\n \n Data Scientist\n(계약직)\n \n · 비즈니스 목적에 맞는 분석 가설 수립 및 탐색 방향 설정· 시스템 로그, 메트릭, 텍스트 데이터 수집 및 분석용 정제· 데이터 탐색을 통한 가설 검증 및 모델링 핵심 지표 발굴· ML/DL 기반 이상 탐지 및 분류 모델 구축과 결과 시각화· 논리적 근거 기반의 결과 공유 및 고객·부서 간 기술 소통\n \n \n 자격요건· <span style=\"font-family: Pretendard, \"Malgun Gothic\", dotum, guli",
+  "extraction_format": "B"
+}

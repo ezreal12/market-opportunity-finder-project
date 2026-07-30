@@ -1,0 +1,12 @@
+{
+  "company": "엔씨소프트",
+  "isListed": true,
+  "market": "KOSPI",
+  "ticker": "036570",
+  "fiscalYear": "2025 (2026년 3월경 제출 사업보고서, 정확 일자 미확인) - 공식 수치 미확보",
+  "avgPayPerEmployee": null,
+  "reportUrl": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20250328003629",
+  "unofficialEstimates": "채용정보 사이트(잡코리아 등) 추정치 1억722만원~1억1400만원 수준이 검색되나 이는 사업보고서 공식 수치가 아닌 3자 추정치임",
+  "confidence": "low - 공식 사업보고서의 '1인평균급여액' 수치를 다수 검색에도 불구하고 확인하지 못함.",
+  "note": "2025년 실적 발표(매출 1조5069억, 영업이익 161억)는 확인되나 사업보고서상 1인평균급여액 공식 수치는 뉴스/DART 검색으로 미확인. DART 원문 직접 열람 필요."
+}

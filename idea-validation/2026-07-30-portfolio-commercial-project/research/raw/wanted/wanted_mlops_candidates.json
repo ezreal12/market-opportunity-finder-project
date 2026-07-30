@@ -1,0 +1,191 @@
+[
+  {
+    "id": 377138,
+    "title": "MLOps Engineer (판교)",
+    "company": "원스토어",
+    "due_time": "2026-08-17",
+    "like_count": 0
+  },
+  {
+    "id": 376258,
+    "title": "Senior AI Engineer (LLM / NLP / MLOps)",
+    "company": "워트인텔리전스",
+    "due_time": "2026-08-20",
+    "like_count": 0
+  },
+  {
+    "id": 375892,
+    "title": "MLOps Engineer",
+    "company": "라포랩스",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 375283,
+    "title": "[제품개발그룹] Physical AI 데이터 아키텍트 및 MLOps 엔지니어",
+    "company": "휴로틱스",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 373719,
+    "title": "AI FM 모델 개발 · MLOps 백엔드/플랫폼 엔지니어",
+    "company": "위밋모빌리티",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 373119,
+    "title": "MLOps",
+    "company": "다비오(Dabeeo)",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 371466,
+    "title": "MLOps 플랫폼 ML 엔지니어",
+    "company": "위즈코어",
+    "due_time": "2026-07-31",
+    "like_count": 0
+  },
+  {
+    "id": 371464,
+    "title": "MLOps 플랫폼 클라우드 엔지니어",
+    "company": "위즈코어",
+    "due_time": "2026-07-31",
+    "like_count": 0
+  },
+  {
+    "id": 371463,
+    "title": "MLOps 플랫폼 풀스택 개발자 + 비전시스템",
+    "company": "위즈코어",
+    "due_time": "2026-07-31",
+    "like_count": 0
+  },
+  {
+    "id": 371459,
+    "title": "MLOps 플랫폼 ML 데이터 엔지니어",
+    "company": "위즈코어",
+    "due_time": "2026-07-31",
+    "like_count": 0
+  },
+  {
+    "id": 369477,
+    "title": "MLOps Engineer (MLOps 엔지니어)",
+    "company": "오토메타",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 366409,
+    "title": "데이터엔지니어링(딜리버리 MLOps)",
+    "company": "우아한형제들(배달의민족)",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 363913,
+    "title": "Frontend Engineer (MLOps, Vision AI Platform)",
+    "company": "아이벡스",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 358243,
+    "title": "MLOPs / 소프트웨어 개발자",
+    "company": "베링랩",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 354270,
+    "title": "Senior MLOps 엔지니어",
+    "company": "온택트헬스",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 350626,
+    "title": "MLOps 엔지니어",
+    "company": "온택트헬스",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 346896,
+    "title": "AI Software Engineer(Vision&MLOps Specialist)",
+    "company": "미스릴",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 344290,
+    "title": "MLOps 엔지니어(판교)",
+    "company": "와따에이아이",
+    "due_time": "2026-07-31",
+    "like_count": 0
+  },
+  {
+    "id": 339367,
+    "title": "연구소 MLOps Engineer",
+    "company": "이지케어텍",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 339064,
+    "title": "MLOps Engineer",
+    "company": "씨어스",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 325537,
+    "title": "MLOps 플랫폼 개발자 (Hyperscale AI GPUaaS)",
+    "company": "다키클라우드코리아",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 307483,
+    "title": "MLOps Engineer (전문연구요원 가능)",
+    "company": "소크라에이아이",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 298156,
+    "title": "MLops",
+    "company": "아하앤컴퍼니",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 292454,
+    "title": "MLOps 엔지니어",
+    "company": "에이아이구루",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 376455,
+    "title": "Data Platform Engineer (Data ML Platform팀)",
+    "company": "크래프트테크놀로지스",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 293659,
+    "title": "ML Platform Engineer",
+    "company": "포티투닷(42dot)",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 293656,
+    "title": "Senior ML Platform Engineer",
+    "company": "포티투닷(42dot)",
+    "due_time": null,
+    "like_count": 0
+  }
+]

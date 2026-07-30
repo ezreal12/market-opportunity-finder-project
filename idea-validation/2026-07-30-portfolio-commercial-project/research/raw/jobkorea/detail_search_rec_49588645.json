@@ -1,0 +1,8 @@
+{
+  "giNo": "49588645",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/49588645",
+  "page_title": "에너닷 채용 - [에너지IT기업] Machine Learning Engineer (경력 1-3년) | 잡코리아",
+  "fetch_method": "curl GET https://www.jobkorea.co.kr/Recruit/GI_Read_Comt_Ifrm?Gno={gino}&isHiringCenter=false&hideMapView=false (iframe endpoint containing 상세요강)",
+  "extracted_text": "포지션 및 자격요건\n \n \n \n \n \n \n \n Machine LearningEngineer\n \n \n \n \n \n \n 직무 소개어떤 업무를 하나요?\n - 분산된 O&M 데이터를 통합하고,정형·비정형을 아우르는 데이터 모델을 설계 및 운영자산, 설비, 이벤트, 알람, 정비,장애 이력 등 핵심 도메인 데이터를 표준화하고 품질 기준을 관리합니다.- 문서, 로그, 운영기록 등 비정형 데이터를 구조화하여 검색 및 분석 가능한 형태로 변환합니다.- 고장 사례 및 이력을 기반으로 지식검색, AI Agent, 진단 지원 체계를 설계합니다.- 시계열 및 센서 데이터를 활용해 고장 예측, 이상탐지, 상태진단 모델을 개발합니다.- 예측 모델의 학습, 평가, 배포, 모니터링까지 고려한 MLOps 아키텍처를 이해하고, 재현 가능하고 운영 가능한 형태로 모델을 관리합니다.- 모델 입력 데이터셋, 피처셋, 학습/평가 체계를 정리하고, 서비스 적용을 위한 데이터와 모델 기반을 제공합니다.\n \n\n \n\n 자격요건이런 분과 함께하고 싶어요\n -  Python, SQL 기반 데이터 처리 및 분석 역량-  ETL/ELT 파이프라인 설계 및 운영 경험-  데이터 모델링, 정제, 표준화, 품질 관리 경험-  시계열 또는 센서 데이터 기반 분석 및 예측 모델링 경험-  머신러닝 모델 개발 및 검증 경험-  MLOps 기본 개념 및 아키텍처 이해-  비정형 데이터 처리 또는 문서 데이터 구조화 경험\n\n \n \n \n\n 우대사항이런 경험이 있다면 더 좋아요\n \n \n \n\n -  에너지, 제조, 설비, O&M, 예지보전 도메인 경험-  고장 예측, 이상탐지, 상태진단, 예지정비 모델 개발 경험-  MLOps 파이프라인, 모델 서빙, 모니터링 경험-  검색 시스템, 지식베이스, AI Agent 또는 RAG 구조 설계 경험-  벡터 검색, 정보 추출, 문서 구조화 경험\n \n \n \n \n \n \n \n \n \n \n \n \n \n\n \n \n \n \n \n \n 채용프로세스\n 서류전형 - 인터뷰요청 - 인터뷰 - 처우협의 - 최종합격\n ㆍ위 영입 절차는 기본 프로세스로, 경우에 따라 2차 인터뷰 또는 레퍼런스 체크(평판조회)를 요청드릴 수 있습니다.ㆍ지원서에 기재된 학력 및 경력사항 등 기재사항이 허위임이 판명될 경우 합격이 취소될 수 있습니다.ㆍ장애인 및 국가유공자 등 취업보호대상자는 관계 법령에 따라 우대합니다.\n근무조건고용형태 : 정규직(수습 3개월) 급여 : <span class=\"value\" style=\"font-family: Pretendard, \"Malgun Gothic\", dotum, gulim, sans-serif; margin: 0px; paddi",
+  "extraction_format": "A"
+}

@@ -1,0 +1,8 @@
+{
+  "giNo": "49596407",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/49596407",
+  "page_title": "㈜아티언스 채용 - [AX팀] AI 서비스 개발자 | 잡코리아",
+  "fetch_method": "curl GET https://www.jobkorea.co.kr/Recruit/GI_Read_Comt_Ifrm?Gno={gino}&isHiringCenter=false&hideMapView=false (iframe endpoint containing 상세요강)",
+  "extracted_text": "모집부문\n구 분내용 상세주요 업무1. AI 서비스 및 내부 Product 개발 실무 수행\n- 생성형 AI 기반 사내 서비스 및 업무 자동화 도구 개발\n- OpenAI, Anthropic, Gemini 등 상용 LLM API를 활용한 기능 개발\n- 프론트엔드/백엔드 개발을 통한 AI 서비스 화면 및 기능 구현\n2. RAG 및 사내 지식 기반 AI 시스템 구축\n- 사내 문서, 업무 가이드, 보고서, 데이터 등을 활용한 RAG 시스템 설계 및 구현\n- 문서 수집, 전처리, 임베딩, 검색, 응답 생성 등 RAG 파이프라인 개발\n- Vector DB, Embedding Model, LLM API를 활용한 질의응답 기능 구현\n- 사내 업무 지식에 기반한 검색형 AI 서비스 개발\n- AI 응답 정확도, 검색 품질, 문서 참조 구조 개선\n3. AI Agent 및 업무 자동화 개발\n- 메일 분류, 회의록 요약, 리포트 QA, 문서 생성 등 업무형 Agent 개발\n- Tool Calling, Function Calling, Workflow Automation 기반 기능 구현\n- 사용자의 요청을 여러 단계로 처리하는 자동화 시나리오 개발\n- OpenClaw 및 유사 Agent 프레임워크 기반 사내 AI 에이전트 구축\n4. 서비스 운영 및 기술 문서화\n- AI 서비스 오류, 성능, 사용성 이슈 개선\n- API 비용, 응답 속도, 안정성, 품질 모니터링\n- 설치 가이드, 운영 가이드, 기술 문서 작성\n자격 요건[공통]\n- Python, JavaScript(Node.js), Java 등 개발 언어 활용 경험 (언어 무관 1개 이상)\n- Git/GitHub 기반 협업 경험 및 기본적인 웹 개발 지식\n- LLM API 또는 생성형 AI 도구를 활용한 개발 경험 (토이 프로젝트 수준 가능)\n- 새로운 기술에 대한 학습 의지 및 문제 해결 능력\n[경력]\n- Web/Mobile 서비스 개발 실무 경력 3년 이상\n- RESTful API 설계 및 구현 경험\n우대 사항- LLM API(OpenAI, Anthropic 등) 기반 토이 프로젝트(챗봇, 간단한 RAG 등) 수행 경험 \n- Ollama, LM Studio 등을 활용한 오픈소스 LLM 로컬 구동 경험\n- OpenClaw, Claude Code, Cursor 등 AI 에이전트/코딩 도구 활용 경험\n- 클라우드(AWS, GCP, Azure) 환경 사용 경험\n- Docker 등 컨테이너 기본 활용 경험\n- 기술 블로그 운영, 오픈소스 기여, 해커톤 참가 경험",
+  "extraction_format": "GENERIC"
+}

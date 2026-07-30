@@ -1,0 +1,32 @@
+{
+  "source": "jobkorea",
+  "category": "mlops",
+  "keyword": "ML 플랫폼",
+  "url": "https://www.jobkorea.co.kr/Search/?stext=ML%20%ED%94%8C%EB%9E%AB%ED%8F%BC",
+  "fetchedAt": "2026-07-29",
+  "note": "WebFetch로 HTML 검색결과 페이지를 조회 후 텍스트 추출한 결과.",
+  "totalCountText": "총 1,789건의 검색결과",
+  "totalCount": 1789,
+  "items": [
+    {"rank":1,"company":"㈜에이치시스템즈","title":"Graph RAG 플랫폼 구축 전문가 채용","region":"서울 금천구","career":"경력무관","giNo":"49668156"},
+    {"rank":2,"company":"한국비앤에스시스템(주)","title":"ISP 컨설팅 AA 인력 모집","region":"서울 강남구","career":"경력15년↑","giNo":"49664777"},
+    {"rank":3,"company":"㈜시에리텍","title":"Embedded Linux 개발자 경력직 채용","region":"서울 강서구","career":"경력2년↑","giNo":"49634009"},
+    {"rank":4,"company":"㈜팝콘사","title":"AI Agent · LLM 기반 SDV 플랫폼 개발자 채용","region":"서울 강남구","career":"경력무관","giNo":"49579356"},
+    {"rank":5,"company":"㈜휴먼교육센터","title":"AI인공지능/빅데이터/풀스택/부트캠프","region":"충남 천안시 외 14개지역","career":"신입·경력","giNo":"49572243"},
+    {"rank":6,"company":"㈜디오","title":"인공지능(AI) 및 머신러닝(ML) 엔지니어 채용","region":"서울 강서구","career":"경력7년↑","giNo":"49659476"},
+    {"rank":7,"company":"㈜모다플","title":"머신러닝 엔지니어(3년이상)","region":"서울 강남구","career":"경력3년↑","giNo":"49331872"},
+    {"rank":8,"company":"㈜코너스톤앤컴퍼니","title":"AI Engineer(ML)","region":"경기 성남시","career":"경력3년↑","giNo":"49538821"},
+    {"rank":9,"company":"㈜펀진","title":"DL/ML AI 엔지니어 모집","region":"서울 성동구","career":"경력무관","giNo":"49618071"},
+    {"rank":10,"company":"원스토어","title":"ML Engineer (Machine Learning) 채용","region":"경기 성남시","career":"경력5년↑","giNo":"49655929"},
+    {"rank":11,"company":"㈜카카오","title":"Machine Learning Engineer (Search)","region":"경기 성남시","career":"경력","giNo":"49454760"},
+    {"rank":12,"company":"㈜하나투어","title":"AI/ML 엔지니어 경력직 채용","region":"서울 종로구","career":"경력3년↑","giNo":"49572587"},
+    {"rank":13,"company":"위즈코어㈜","title":"MLOps 플랫폼 개발 ML 엔지니어","region":"서울 성동구","career":"경력5년↑","giNo":"49485254"},
+    {"rank":14,"company":"로민","title":"ML(머신러닝)엔지니어 전문연구요원","region":"서울 서초구","career":"신입","giNo":"49664843"},
+    {"rank":15,"company":"주식회사 루모스","title":"AI / ML 엔지니어","region":"서울 마포구 외 1","career":"경력2년↑","giNo":"49502619"},
+    {"rank":16,"company":"로민","title":"ML(머신러닝) 엔지니어 전문연구요원 신규 편입","region":"서울 서초구","career":"신입","giNo":"49667163"},
+    {"rank":17,"company":"㈜서치독","title":"AI/ML 개발자","region":"경기 성남시","career":"경력3년↑","giNo":"49647400"},
+    {"rank":18,"company":"㈜씨에스아이비젼","title":"ML/DL Engineer 채용","region":"경기 수원시","career":"경력무관","giNo":"49447963"},
+    {"rank":19,"company":"㈜노르마","title":"양자분야 양자기계학습 담당자 채용","region":"서울 성동구","career":"경력1년↑","giNo":"49298167"},
+    {"rank":20,"company":"지에스에프솔루션","title":"AI/ML·LLM 엔지니어 채용","region":"경기 성남시","career":"경력5년↑","giNo":"49585294"}
+  ]
+}

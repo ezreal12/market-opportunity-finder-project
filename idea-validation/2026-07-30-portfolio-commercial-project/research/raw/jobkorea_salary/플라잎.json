@@ -1,0 +1,11 @@
+{
+  "company": "플라잎",
+  "found": false,
+  "searched_at": "2026-07-29",
+  "note": "잡코리아에 플라잎의 채용공고(회사 ID 42208672 등)는 다수 존재하나, 해당 회사의 전용 연봉정보 페이지(/salary)는 확인되지 않음. https://www.jobkorea.co.kr/company/42208672/salary 직접 접속 시 콘텐츠 없음(평균연봉 통계 데이터 미제공). WebSearch로도 '플라잎 연봉정보' 관련 결과를 찾지 못하고 '플라워' 계열 무관 회사만 검색됨. 잡코리아에 연봉 통계가 집계되지 않은 것으로 판단됨.",
+  "queries_tried": [
+    "플라잎 잡코리아 연봉 site:jobkorea.co.kr",
+    "플라잎 연봉정보 잡코리아 site:jobkorea.co.kr salary",
+    "curl https://www.jobkorea.co.kr/company/42208672/salary (empty content)"
+  ]
+}

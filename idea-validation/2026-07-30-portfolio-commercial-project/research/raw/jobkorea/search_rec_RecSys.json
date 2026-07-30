@@ -1,0 +1,14 @@
+{
+  "source": "jobkorea",
+  "category": "search_rec",
+  "keyword": "RecSys",
+  "url": "https://www.jobkorea.co.kr/Search/?stext=RecSys",
+  "fetchedAt": "2026-07-29",
+  "note": "WebFetch로 HTML 검색결과 페이지를 조회 후 텍스트 추출한 결과. 검색결과가 2건뿐이며, 둘 다 'RecSys' 키워드와 직접 관련성은 낮아 보임(Data Scientist 공고).",
+  "totalCountText": "총 2건",
+  "totalCount": 2,
+  "items": [
+    {"rank":1,"company":"㈜카카오","title":"Data Scientist (경력)","region":"경기 성남시","career":"경력","giNo":"49474579"},
+    {"rank":2,"company":"㈜브레이브모바일","title":"[숨고] Data Scientist","region":"서울 강남구","career":"경력 3년 이상","giNo":"49671426"}
+  ]
+}

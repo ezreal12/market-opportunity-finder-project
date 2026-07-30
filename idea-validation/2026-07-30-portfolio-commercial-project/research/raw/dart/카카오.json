@@ -1,0 +1,17 @@
+{
+  "company": "카카오",
+  "isListed": true,
+  "market": "KOSPI",
+  "ticker": "035720",
+  "fiscalYear": "2025 (2026년 3월 제출 사업보고서 추정)",
+  "avgPayPerEmployeeKRW": 109000000,
+  "avgPayPerEmployeeDisplay": "1억 900만원",
+  "employeeCountNote": "직원수 약 3,922명 (한 매체 인용, 확인필요)",
+  "reportUrl": "https://dart.fss.or.kr/dsab001/main.do?autoSearch=true&textCrpNM=%EC%B9%B4%EC%B9%B4%EC%98%A4",
+  "sourceUsed": [
+    "https://www.news2day.co.kr/article/20251217500244 (2025.12.17, 카카오 평균연봉 1억200만원(2024년도 기준) 보도 - 참고용, 연도 다름)",
+    "https://www.greened.kr/news/articleView.html?idxno=341599 (2026.05.29, 2025년도 사업보고서 인용 1억900만원)"
+  ],
+  "confidence": "medium - 서로 다른 두 언론이 유사 수치(1억200만원 FY2024 vs 1억900만원 FY2025)를 사업보고서 인용으로 보도. DART 원문 미대조.",
+  "note": "1억200만원은 2024사업연도(2024 결산, 2025.3 제출) 사업보고서 수치로 보이며, 1억900만원은 2025사업연도(2025 결산, 2026.3 제출) 수치로 최신 값으로 채택함."
+}

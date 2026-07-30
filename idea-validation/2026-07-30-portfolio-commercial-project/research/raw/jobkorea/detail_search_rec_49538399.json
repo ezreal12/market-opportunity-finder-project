@@ -1,0 +1,8 @@
+{
+  "giNo": "49538399",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/49538399",
+  "page_title": "㈜셀바스에이아이 채용 - AI Engineer - 경력 3년 이상 | 잡코리아",
+  "fetch_method": "curl GET https://www.jobkorea.co.kr/Recruit/GI_Read_Comt_Ifrm?Gno={gino}&isHiringCenter=false&hideMapView=false (iframe endpoint containing 상세요강)",
+  "extracted_text": "etter-spacing: normal;\"> 경력 3년 이상\n### 모집분야 및 자격요건\n공통 자격요건ㆍ학력: 학사 이상ㆍ경력: 3년 이상ㆍ나이/성별: 무관ㆍ해외여행에 결격 사유가 없는 자\nAI Enginner/ 1명[담당 업무]ㆍLLM 기반 AI Agent 및 Assistant 시스템 개발\n[자격요건]ㆍLLM 기반 AI Agent·Assistant 시스템 설계·개발 및 운영(Single/Multi-Agent 오케스트레이션)이 가능하신 분ㆍAgentic Workflow 설계(Tool Use·Function Calling·Planning·ReAct·HITL 등) 및 구현이 가능하신 분ㆍ에이전트가 사용할 지식층 설계·구축 - 문서·데이터의 압축·구조화·의미론적 연결이 가능하신 분ㆍRAG 파이프라인 설계·개발 및 검색·응답 품질 최적화(GraphRAG·CRAG·Self-RAG·Hybrid RAG 등)가 가능하신 분ㆍContext Engineering 및 Agent Memory 전략 - 멀티턴 대화, 단기/장기 메모리·컨텍스트 윈도우 최적화가 가능하신 분<p style=\"font-family: Prete",
+  "extraction_format": "B"
+}

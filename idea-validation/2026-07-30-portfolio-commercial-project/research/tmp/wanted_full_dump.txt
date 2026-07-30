@@ -1,0 +1,1618 @@
+=====ID:198065=====
+COMPANY: 엘리스
+TITLE: AI 엔지니어
+SKILLS: , 
+ADDRESS: 서울 강남구 테헤란로 445, 본솔빌딩 5~9층
+--MAIN_TASKS--
+• 학습 경험을 혁신하는 AI를 개발합니다
+   - 엘리스가 축적해 온 대규모 교육 데이터를 기반으로 학생과 교사의 학습·업무 경험을 혁신하는 모델과 알고리즘을 개발합니다.
+   - 멀티 에이전트 아키텍처, RAG 등을 기반으로 학습 경험 플랫폼(LXP) 내 AI 어시스턴트를 개발하고 고도화합니다.
+   - AI 서비스의 개발, 배포, 운영 전 과정을 자동화하는 MLOps 환경을 구축합니다.
+
+•고객 현장의 문제를 AI로 해결합니다
+   - 고객사의 비즈니스 도메인과 데이터를 분석해 문제를 정의하고 맞춤형 AI 솔루션을 설계·구축합니다.
+   - 고객과 직접 소통하며 현장의 니즈를 정확히 파악하고, 실제 사용자 앞에서 안정적으로 동작하는 제품으로 책임감 있게 운영합니다.
+   - 엔지니어링 경험을 바탕으로 AX 교육(PoC, 부트캠프, 워크숍 등)의 커리큘럼과 콘텐츠를 기획·개발하고 직접 코칭·멘토링을 진행합니다.
+
+•최신 AI 기술을 연구하고 적용합니다
+   - 최신 AI/ML 연구 동향을 분석하고 빠르게 프로토타이핑하여 실제 제품 및 프로젝트에 적용합니다.
+   - 사내 기술 공유, 브레인스토밍, 연구 세션을 통해 조직의 AI 역량을 함께 성장시킵니다.
+   - 전사 AI 전환(AX)을 위한 업무 자동화 도구와 내부 AI 서비스를 개발합니다.
+--REQUIREMENTS--
+• AI/ML 분야에서의 학사 이상 학위 또는 이에 준하는 경험
+• 다양한 도메인 데이터 기반 문제 정의 및 AI 솔루션 구현 경험
+• AI/ML 모델 설계, 학습, 서빙, 모니터링 경험
+• 고객사와 명료하게 소통하고 프로젝트를 이끌어가는 커뮤니케이션 능력
+• 해외 논문 독해 및 비즈니스 레벨의 영어 능력
+--PREFERRED--
+• 자유롭게 아이디어를 나누고 동료와 함께 문제를 풀어가는 협업을 즐기는 분
+• 생성형 AI 기반 에이전트 및 워크플로 자동화 시스템을 구축해 보신 분
+   - LLM/VLM 기반 문서·이미지 이해 OCR 및 Tool calling 기능을 구축해 보신 분
+   - Local LLM, On-premise 등 보안형 환경에서 AI 에이전트를 배포·운영해 보신 분
+   - vLLM/SGLang 등 Inference 서빙과 Evaluation harness 기반 품질 검증 경험이 있으신 분
+• AI/ML 분야 논문 출판 경험이 있으신 분
+• AI 교육 커리큘럼을 기획·제작하거나 사내 AX 프로젝트를 주도해 보신 분
+• 교육 및 에듀테크 분야에 대한 관심과 열정이 있으신 분
+
+=====ID:255370=====
+COMPANY: 버티컬바
+TITLE: AI 엔지니어 (5년 이상)
+SKILLS: 
+ADDRESS: 위워크 역삼역
+--MAIN_TASKS--
+• 초기 개발 팀원으로서 MVP개발에 적극적으로 참여하실수 있습니다.
+• 미국의 잠재고객들의 필요를 파악하고 문제를 해결하는데 중요한 역할을 할 수 있습니다.
+• LLM을 포함한 최신 AI 리서치를 이용하여 조직 운영의 비효율적인 부분들을 찾아내고 해결할수 있는 새로운 방법들을 제시하는 중요한 부분에 기여하실수 있습니다.
+--REQUIREMENTS--
+• 글로벌한 문제를 찾고 해결책을 찾아가는데 열정이 있으신 분
+• Transformer Architecture에 대한 이해와 개발 경험
+• AI와 Business Process의 결합에 깊은 관심이 있으신 분
+• Python 경력 5년 이상과 PyTorch과 Tensorflow 개발 경험
+• 퍼블릭 또는 프라이빗 클라우드 컴퓨팅 솔루션 경험과 이해 (예: AWS, GCP 등)
+• 시스템 개발, 배포 및 유지보수 경력 5년 이상
+• 자신의 생각을 논리적으로 제시하고 설득할 수 있는 능력
+• 문제점에 대한 근본원인을 찾는 추론 능력
+• 오버/언더 엔지니어링을 이해하고 주어진 문제에 최선의 해결책을 찾는 능력
+• 스스로 문제를 도출하고 해결책도 제시할 수 있는 능력
+• 해외 출장 및 근무에 결격 사유 없으신 분
+• 오버/언더 엔지니어링을 이해하고 주어진 문제에 최선의 해결책을 찾는 능력
+• 스스로 문제를 도출하고 해결책도 제시할 수 있는 능력
+• 해외 출장 및 근무에 결격 사유 없으신 분
+--PREFERRED--
+• ML engineer 또는 AI engineer로 근무한 경험
+• ACM-ICPC, Google codejam, Facebook hackercup or Topcoder 등 Problem solving 대회 경험
+• LLM, deep learning, deep reinforcement learning, natural language processing중 하나이상의 토픽에 대한 이해와 경험
+• Pre-training, fine-tuning, RHLF을 이용해서 Foundational LLM을 training한 경험
+• RAG을 이용한 LLM 애플리케이션 구축 경험
+• Real world, large scale의 상용 시스템을 개발해보신 분
+• 개발조직 또는 프로젝트 리드 경험이 있는 분
+• 봉사활동 경험이 있으신 분
+
+[AI Research Project의 예시]
+• Process flow to language for LLM
+• Suggest alternate flow to maximize/minimize KPI(waiting time, rework, etc.)
+• Natural language to process flow
+
+=====ID:271840=====
+COMPANY: 블록체인랩스
+TITLE: Backend Engineer - Applied AI Engineering
+SKILLS: 
+ADDRESS: 서울 서초구 강남대로 311
+--MAIN_TASKS--
+• 여러 앱과 서비스에서 생성된 사용자 데이터를 익명화 처리한 후, ai가 활용할 수 있도록 데이터베이스화합니다. 그리고 관련 인프라를 구축하고 운영합니다.
+• 집적된 사용자 데이터를 기반으로 생성형 언어 모델과 에이전트 기술을 응용하여 사용자 질의 및 태스크를 수행하는 agent를 만듭니다.
+• 외부와 연동될 수 있는 견고하고 보안이 철저한 API를 구축하고 운영합니다.
+• 시스템의 신뢰성을 책임지며, 필요한 경우 중요한 문제 발생 시 온콜(on-call)대응을 수행합니다.
+--REQUIREMENTS--
+• Generative Language Model, RAG, Embedding, Fine-tuning, Prompt engineering, Agent framework등 생성형 AI Agent 스택에 대한 높은 이해와 이를 활용한 제품 개발 경험
+• Vector DB, RDB, Graph DB등 다양한 종류의 데이터베이스를 이해하고 다룬 경험
+• PKI등 암호화 기술에 대한 정확한 이해와 이를 설명할 수 있는 능력
+• 인증, 인가 등 사용자 계정 시스템에 대한 정확한 이해와 이를 설명할 수 있는 능력
+• 라이브 백엔드 시스템의 기능 설계, 개발, 개선 및 유지보수 경험
+• Copilot 등 AI기술을 활용해 개발 생산성을 극대화할 수 있는 능력
+
+[사용 기술]
+• Python, Java, TypeScript등의 다양한 백엔드 언어
+• OpenAI, Claude, Llama, Gemma 등 다양한 생성형 언어 모델
+• LangChain, MemGPT(Letta AI) 등 다양한 에이전트 관련 도구
+• 오픈소스 기반의 RDB, GraphDB, Vector DB 등 다양한 데이터베이스
+• Docker 및 Kubernetes를 활용한 컨테이너화 및 오케스트레이션
+
+[우리가 중요하게 생각하는 것]
+• 사용자에게 가치를 제공하는 제품을 만드는 것
+• 문제를 끝까지 해결하는 책임감과 필요한 지식이 부족할 경우 이를 배워서 해결하는 것 
+• 근면한 업무 태도와 업무에 있어 뛰어난 우선순위 설정 능력
+• 남에게 의지하지 않고 스스로 높은 동기를 부여하는 소수 정예의 팀
+• 데이터에 의존하기보다 직관과 비전으로 새로운 방향을 제시하는 것
+• 빅테크가 만든길을 따라가지 않고 우리만의 새로운 길을 직접 만드는 것 
+• 시간이 걸리더라도 옳은 길을 가면 결국 세상이 믿어줄 거라는 신념
+--PREFERRED--
+
+
+=====ID:286685=====
+COMPANY: 엑소시스템즈
+TITLE: 생체신호 AI 엔지니어 (병역특례 / CTO 레벨 가능)
+SKILLS: 
+ADDRESS: 성남시 수정구 창업로 43, 판교글로벌비즈센터 A803
+--MAIN_TASKS--
+디지털 헬스케어 디바이스로부터 얻어지는 생체신호를 분석하여 질병과 관련된 디지털 바이오마커를 분석하는 일을 합니다. AI 팀의 핵심 인력 중 하나로서 회사의 미래를 함께 그려나가실 분을 찾습니다.
+
+- 근골격계 및 중추/말초신경계 건강관리를 위한 생체신호 데이터 분석
+- 생체신호 기반의 정량적 / 질적 평가 알고리즘 및 예측 알고리즘 개발
+- 사용자 데이터 기반의 Key Index 및 측정해야 하는 DB 요구사항 도출
+--REQUIREMENTS--
+- Machine learning/Bio-signal processing 관련 전공관련 전공 석사학위 이상
+- Python/C++/MATLAB 중 하나 이상을 잘 다루는 숙련자
+- 최신 논문에 대해 이해하고 구현할 수 있는 능력
+- 데이터수집, 레이블링, 전처리, 모델 관리를 포함한 인공지능 모델 개발 프로세스 경험 보유자
+--PREFERRED--
+- 관련분야 박사 학위를 보유하신 분 (CTO 전형은 박사학위 필수)
+- Deep learning기반의 small scale data 분석 모델 개발 경험
+- 관련 전공 분야 top-tier conference, journal 게재
+- 2개 이상의 프로젝트 리드 경험 보유하신 분
+- 임상 시험을 통한 연구 경험 보유하신 분
+- 생성형 AI 등 생산성 향상 툴 활용 가능하신 분
+
+=====ID:294072=====
+COMPANY: 채널코퍼레이션
+TITLE: [채널톡] Applied AI Engineer
+SKILLS: 
+ADDRESS: 강남구 논현로 508, GS강남타워
+--MAIN_TASKS--
+• 고객 상담 에이전트(ALF)의 RAG 성능 고도화, 멀티모달 지식 검색 시스템 설계
+• 다양한 원천 데이터(PDF, 스프레드시트, 웹페이지 등)로부터의 지식 전처리 파이프라인 구축
+• AI 상담 평가/개선 자동화 시스템 설계, 벤치마크 구축
+• 상담과 마케팅을 아우르는 대고객 에이전트 설계, 멀티 LLM 인프라 비용 최적화
+• 최신 연구 서베이, 신규 기능 PoC
+--REQUIREMENTS--
+• 모호한 비즈니스 문제를 AI/ML 문제로 치환하고, 빠른 가설 검증 반복을 통해 몰입도 있게 문제를 해결해본 경험이 있으신 분
+• 대규모 언어 모델의 동작 메커니즘에 대한 높은 이해, 활용 능력
+• RAG, 벡터 검색 등 정보 검색 시스템 설계 또는 고도화 경험
+• Python 프로그래밍 능력
+• ML 개발 관련 라이브러리/플랫폼 활용 능력 (PyTorch, Hugging Face, wandb)
+• 컴퓨터공학, 전자공학, 수학, 통계학 등 관련 전공 학사 이상의 학위
+--PREFERRED--
+• LLM 기반 AI 에이전트를 설계하고, 프로덕션 환경에서 운영해본 경험
+• AI 시스템 평가 체계(벤치마크, LLM-as-a-judge 등) 설계 경험
+• 대규모 트래픽 환경에서 AI 모델 서빙/운영 경험
+• 대규모 데이터 처리 파이프라인 설계, 운영 경험
+• LLM 서빙 비용 최적화 경험
+• 상담, 고객 서비스 도메인 데이터를 다뤄본 경험
+• Go 프로그래밍 능력
+• 컴퓨터공학, 전자공학, 수학, 통계학 등 관련 전공 석사 이상의 학위
+• AI 주제의 논문 출판 경험, 경진대회 활동 경력
+
+=====ID:328621=====
+COMPANY: 위로보틱스
+TITLE: 휴머노이드 로봇 AI 엔지니어 (Inference System)
+SKILLS: 
+ADDRESS: 서울 송파구 송파대로 167, A동 1116호
+--MAIN_TASKS--
+[부서소개]
+WIRobotics는 로봇이 스스로 이해하고, 학습하며, 행동할 수 있는 지능을 구축하고 있습니다.
+시각·언어·행동 데이터를 통합한 대규모 로봇 AI 모델(Robot Foundation Model) 을 개발하여,  휴머노이드 로봇이 실제 세계에서 물리적으로 상호작용하고 스스로 학습할 수 있는 Physical Intelligence를 구현합니다.
+
+[담당업무]
+AI 엔지니어 (Inference System / Runtime Optimization / Deployment)
+시스템 엔지니어링·성능 최적화·배포 경험을 기반으로 실시간 로봇 inference pipeline을 설계하고 최적화 수행. 실시간 inference pipeline을 구축
+
+• 실시간 로봇 inference pipeline 아키텍처 설계 및 구축
+• TensorRT, ONNX Runtime, CUDA 기반 모델 변환 및 최적화
+• Quantization, Pruning, mixed precision 등 latency·memory 개선
+• Profiling 기반 성능 분석 및 시스템 디버깅
+• Edge/embedded 환경에서의 deployment 및 운영 안정화
+• ML/로봇 시스템 팀과 협업하여 모델-시스템 통합 성능 최적화
+--REQUIREMENTS--
+•  Python / C++ 기반 소프트웨어 개발 및 최적화 경험
+•  GPU/NPU 기반 모델 inference 최적화 경험 (TensorRT, ONNX Runtime, CUDA 등)
+• 모델 경량화, 효율화, 배포 경험 (quantization, pruning, TensorRT/ONNX 변환 등)
+•  시스템 구조 설계 및 성능 병목 분석 경험 (inference pipeline profiling, latency/memory optimization 등)
+--PREFERRED--
+• Senior/Staff 수준의 시스템 엔지니어링 경험
+• ROS/ROS2, embedded system, 실시간 시스템 경험
+• Robotics inference 적용 경험 (선택사항. 필수 아님)
+
+=====ID:330797=====
+COMPANY: 네비오
+TITLE: 리드 데이터/AI 엔지니어 (Lead Data / AI Engineer)
+SKILLS: , , , , 
+ADDRESS: 서울 마포구 마포대로 122, 13층
+--MAIN_TASKS--
+• NAVIO 전반의 기술 아키텍처 설계 및 고도화
+• AIS 기반 해운 데이터 처리 및 분석 시스템 설계·구현
+• AI/ML 모델(예측, 분석, 자동화 등)과 서비스 기능 간 엔드투엔드 통합 개발
+• 대규모 데이터 파이프라인 설계 및 성능·안정성 개선
+• 제품/비즈니스 실험 단계에서의 기술적 의사결정 및 방향성 제안
+• 데이터 품질, 재현성, 확장성을 고려한 시스템 설계
+• 기술 방향성 및 아키텍처에 대한 핵심 의사결정 리드
+--REQUIREMENTS--
+• 데이터 엔지니어 / 머신러닝 엔지니어 / AI 엔지니어 경력 5년 이상
+• 컴퓨터공학, 소프트웨어공학, 데이터사이언스 등 유관 전공
+• Python 기반 데이터 처리 및 모델링 경험
+• 시계열 데이터 또는 대규모 데이터 처리 경험
+• ML 모델을 실제 서비스에 적용해본 경험
+• PostgreSQL 등 RDBMS 설계 및 성능 최적화 경험
+• AI 관련 서비스 개발 경험 (필수)
+  • 예: LLM(OpenAI 등), ML 모델 적용, 데이터 기반 예측 서비스
+• REST API 또는 서비스 아키텍처 설계 경험
+• Git 기반 협업 및 코드 품질 관리 경험
+--PREFERRED--
+• TIPS 과제 또는 정부 R&D 과제 참여 경험
+• XGBoost, LSTM, Transformer 등 예측 모델 경험
+• MLOps 또는 모델 서빙 환경 구축 경험
+• 실시간 데이터 처리 (Streaming, WebSocket 등)
+• 영어 문서 이해 및 기본 커뮤니케이션 가능
+• 스타트업 환경에서의 제품 초기 설계 경험
+• 글로벌 SaaS 또는 해외 고객 대상 서비스 경험
+
+=====ID:330894=====
+COMPANY: 일레븐
+TITLE: LLM/AI 엔지니어 (LLM/AI Engineer)
+SKILLS: 
+ADDRESS: 경기 용인시 수지구 광교중앙로 338, A동 828호
+--MAIN_TASKS--
+인프라 & 운영
+• 대규모 LLM 인퍼런스(Inference) 인프라를 설계하고 최적화해요.
+• GPU 클러스터 환경에서 모델 서빙 및 성능 튜닝을 담당해요.
+• 수백만 유저를 감당할 수 있는 확장 가능한 LLM 서비스 아키텍처를 구축해요.
+
+모델 학습 & 데이터
+• LLM 파인튜닝을 위한 데이터 정렬(Alignment) 파이프라인을 구축해요.
+• 분산 학습 환경(Distributed Training)에서 모델 트레이닝 및 실험을 관리해요.
+• AI 캐릭터와의 대화 품질을 높이기 위한 고품질 학습 데이터를 큐레이션하고 전처리해요.
+
+시스템 개발
+• RAG(Retrieval-Augmented Generation) 시스템을 설계하고 구현하여 캐릭터의 대화 품질을 고도화해요.
+• 대화 컨텍스트 관리 및 프롬프트 엔지니어링을 최적화해요.
+• LLM 에이전트(Agent) 시스템을 개발하고 고도화하여 캐릭터가 더 다양한 기능을 수행할 수 있도록 만들어요.
+--REQUIREMENTS--
+다음 중 최소 1개 영역 이상에서 실무 경험이 필수예요.
+• (인프라) vLLM, SGLang 등 대규모 LLM 인퍼런스 처리 경험
+• (트레이닝) GRPO, SFT, DPO 등 데이터 정렬 및 모델 학습 경험
+• (시스템) RAG 시스템 또는 LLM 에이전트 구현 경험
+--PREFERRED--
+인프라 영역
+• Kubernetes, Docker 기반 컨테이너 오케스트레이션 경험
+• AWS/GCP/Azure 등 클라우드 환경 운영 경험
+• 모델 양자화(Quantization) 및 최적화 기술 이해
+
+트레이닝 영역
+• PyTorch 등 분산 학습 프레임워크 경험
+• Hugging Face 생태계 활용 경험
+• Instruction tuning 데이터셋 설계 경험
+
+시스템 영역
+• 벡터 데이터베이스(Vector DB) 활용 경험
+• LangChain, n8n 등 LLM 프레임워크 경험
+• Function calling, Tool use 등 에이전트 기술 구현 경험
+
+=====ID:334350=====
+COMPANY: 래브라도랩스
+TITLE: AI 엔지니어 (2~10년)
+SKILLS: 
+ADDRESS: 서울 서초구 반포대로 20, 3,4,7층
+--MAIN_TASKS--
+• AI/ML 기반 보안·취약점 탐지 모델의 설계, 개발 및 고도화
+• 머신러닝 파이프라인 구축 및 ‘래브라도’ 플랫폼 연동 운영
+• 데이터 수집·정제·피처 엔지니어링 및 모델 성능 검증·평가
+• AI 기반 코드 분석·자동화 도구 개발 및 MLOps 환경 구축
+--REQUIREMENTS--
+• CS/AI 관련 학과 학사 학위 이상 (석·박사 전공자 우대)
+• Python 기반 머신러닝·딥러닝 모델 개발 경험 (2~10년)
+• 회귀, 분류, CNN, Transformer 등 주요 알고리즘 이해
+• 데이터 전처리·피처 엔지니어링 및 모델 배포·서빙 경험
+• Git 등 협업 도구 활용 역량
+--PREFERRED--
+• 보안/취약점 분석, 정적 분석 또는 코드 이해 능력 보유자
+• 오픈소스 프로젝트 기여 경험
+• 원활한 커뮤니케이션 및 협업 능력
+
+=====ID:339372=====
+COMPANY: 에듀템
+TITLE: AI 엔지니어 (2년~7년)
+SKILLS: 
+ADDRESS: 서울 마포구 월드컵북로 396 누리꿈스퀘어 연구개발타워 1104호
+--MAIN_TASKS--
+ㆍ AI 모델 성능 개선 작업, 파인튜닝, 신규 모델  발굴 연구 
+ㆍ Edu-Tech 도메인 특화 AI  Agent 프로그램 개발
+ㆍ 모델 배포 및 백엔드 API 개발
+ㆍ NLP 모델을 활용한 구문분석 솔루션 개발. 자연어 처리 서비스 성능 개선 작업 . 관련 서비스 개발
+ㆍ LLM 모델 기반 RAG  대화형 챗봇 서비스 개발.
+--REQUIREMENTS--
+ㆍ학력 : 초대졸이상
+ㆍ경력 :  2년 ~7년 이하
+
+ㆍPython 기반 모델링 및 실험환경에 익숙하신 분
+ㆍAI Agent 기술을 활용한 솔루션 개발 경험자  (업무 단위 자동화 솔루션 개발 등)
+ㆍPython 을 사용한 REST API 개발 구현 가능자 / FAST API 구현 가능자 (백엔드 경험자 우대)
+ㆍ LLM 모델 기반 RAG  대화형 챗봇 서비스 개발 경험자 우대
+--PREFERRED--
+ㆍLLM FineTuning 프로젝트 유경험자 
+ㆍRAG 기반 대화형 챗봇 개발 유경험자
+ㆍNLP 모델 활용 자연어 처리 프로젝트 유경험자
+
+=====ID:339967=====
+COMPANY: 카카오페이증권(kakaopay증권)
+TITLE: AI Native Engineering팀 AI 엔지니어
+SKILLS: 
+ADDRESS: 경기도 성남시 분당구 판교역로 166 카카오아지트
+--MAIN_TASKS--
+• Internal Platform에 내장되는 AI Agent들의 역할을 정의하고, Multi-Agent 기반 오케스트레이션과 서브 에이전트 협업 플로우를 설계·구현해요.
+• 비즈니스/서비스 문제를 AI 문제로 정의하고, 해결에 적합한 기술 요소를 독립적으로 제안해요.
+• 단위 기능의 AI 서비스의 아키텍처와 API 설계를 수행하며, 적절한 스토리지 선택과 데이터 처리 파이프라인을 구현해요.
+• 단위 기능을 수행하는 Agent를 설계하고 Tool과 Memory를 활용하여 고도화된 에이전트를 구현해요.
+• 문제 해결에 필요한 데이터 수집, 전처리 및 모델 학습을 주도적으로 진행해요.
+• RAG, Tool calling 등 Agent의 성능을 높이기 위해 다양한 방법을 이해하고 활용해요.
+• 성능을 검증하기 위한 데이터와 평가 지표를 스스로 설계하고, 결과 분석을 통해 모델 및 프롬프트의 개선 방향을 도출해요.
+--REQUIREMENTS--
+• Kubernetes 환경에서 서비스를 직접 배포하고, 안정적으로 운영해본 경험이 있으신 분을 원해요.
+• AI 서비스의 전체 아키텍처를 설계하고, 데이터 수집부터 서빙까지의 파이프라인을 구축해본 경험이 있으신 분을 원해요.
+• 중규모 AI 서비스 아키텍처 및 데이터 파이프라인 설계/구축 경험을 보유하신 분을 원해요.
+• AWS, GCP 등 클라우드 인프라에 대한 높은 이해도를 바탕으로 서비스를 구성하고 최적화해본 경험이 있으신 분을 원해요.
+• LangChain, LlamaIndex 등의 프레임워크를 활용하여 실제 동작하는 Agent를 설계하고 구현해본 경험이 있으신 분을 원해요.
+• Internal Platform에서 요구되는 권한/감사/보안 정책을 이해하고, Human-in-the-loop 기반의 안전한 자동화 흐름을 설계·운영할 수 있으신 분을 원해요.
+--PREFERRED--
+• 금융 도메인에 대한 깊은 이해를 바탕으로 AI 관련 비즈니스 문제를 해결한 경험을 보유하신 분이면 좋아요.
+• 최신 AI 기술 도입 및 인프라 관련 구축 경험, 대용량 트래픽을 처리하는 AI 서비스의 성능 최적화 경험을 보유하신 분이면 좋아요.
+• 빠르게 변하는 환경에서 근본적인 원리를 이해하고, 이를 바탕으로 새로운 도구와 방법론을 신속하게 학습하여 적용할 수 있는 분이면 좋아요.
+• AI 도구(Cursor, Claude 등)를 활용하여 개발 생산성을 극대화하고 반복적인 작업을 자동화한 경험이 있는 분이면 좋아요.
+• Internal Platform/Developer Platform/업무 자동화 플랫폼 구축 또는 운영 경험을 보유하신 분이면 좋아요.
+
+=====ID:340926=====
+COMPANY: 클래스유
+TITLE: [병역특례/보충역] AI 엔지니어
+SKILLS: 
+ADDRESS: 서울 송파구 올림픽로 370, 6층
+--MAIN_TASKS--
+• AI 프로덕트의 클라이언트 개발 및 최적화
+• 데이터 온톨로지 엔진 개발
+• AGI 생성 플랫폼 구축
+• LLM파인튜닝 및 최적화
+• 시스템 아키텍처 설계 및 구현
+• 실험설계(A/B Testing, 인과추론) 및 통계분석
+• NLP
+--REQUIREMENTS--
+[누구나 지원할 수 있습니다!]
+
+필요한 것은 단 하나 *공학적 사고를 하는가*
+
+• "구조적으로 보면 이 문제는... 잠깐 멈춰서 내 접근 방식이 최선인가?" 이런 식으로 생각해본 분
+• "근본 원인을 분석해보면... 내 접근에 한계가... 편향이 있을 수 있다" 자기성찰을 하는 분
+• "현상 vs 본질을 구분하면서도 내 관점의 한계는 뭘까? 다른 각도로 생각해 보면 어떨까?" 다층적 사고를 하는 분
+• "이상한데... 뭔가 놓친게 있는 거 같은데" 직감적으로도 문제를 감지하는 분
+• "잠깐 멈춰서... 내가 확신하는게 맞나? 한번 더 체크해보자" 의식적·무의식적 성찰이 자연스러운 분
+• "이 원인들의 속성은 뭐지? 각 원인들 간에 상관관계가 있나요?" 모호한 개념을 구체적인 속성들로 분해하고 각 요소 간의 관계를 체계적으로 매핑해본 경험이 있는 분
+
+※경력이나 학력, 기술 스택에 제한을 두지 않습니다
+--PREFERRED--
+기술적 경험이나 특정 스킬보다는 문제를 바라보는 사고방식을 더 중요하게 생각합니다
+특별히 가산점을 많이 부여하지 않습니다.
+
+[AI/Prompt Engineering]
+• LLM 파인퓨팅 및 RAG 시스템 구축 경험
+• 머신러닝 모델 프로덕션 배포 경험
+• 언어적 개념의 정의와 인문학적 사고력
+• 프롬프트 엔지니어링을 통한 실제 비즈니스 문제 해결 사례
+[Development (Backend/Frontend)]
+• 대용량 트래픽 처리 시스템 설계 경험
+• 클라우드 인프라(AWS/GCP/Azure) 설계 및 운영 경험
+[Product Manager]
+• 0-＞1 신제품 런칭 또는 피봇 성공 경험
+• 데이터 기반 의사결정 경험
+[Data Science/Analytics]
+• 실제 비즈니스 임팩트를 창출한 데이터 분석 프로젝트 경험
+• 대용량 데이터 파이프라인 구축 및 운영 경험
+• 실험 설계(A/B Testing, 인과추론) 및 통계적 분석 경험
+[UX/UI Design]
+• 사용자 중심 디자인을 통한 비즈니스 지표 개선 경험
+• 디자인 시스템 구축 경험
+[Marketing/Growth]
+• 데이터 드리븐 마케팅 및 그로스 해킹 경험
+• 브랜드 마케팅 캠페인 기획 경험
+
+※기술은 함께 배우면 됩니다. 공학적 사고가 더 중요해요!
+
+=====ID:342219=====
+COMPANY: 딥아이
+TITLE: AI 엔지니어
+SKILLS: 
+ADDRESS: 기장군 일광읍 해송4로 16 일광에코테라스 806호
+--MAIN_TASKS--
+• 머신비전 영상 데이터 전처리 및 정제
+• 영상 기반 주요 특징 추출 및 이상 탐지 알고리즘 개발
+• 객체 탐지, 분할, 이상 탐지 등 AI 모델 개발 및 성능 개선
+• 산업 현장 영상 기반 AI 모델의 실증 및 고도화
+• 데이터셋 구성, 증강, 자동 라벨링 및 품질 검증 파이프라인 구축
+• AI 영상처리 파이프라인 최적화 및 실시간/경량화 대응
+• 오픈소스 기반의 논문 구현 및 최신 기술 적용
+--REQUIREMENTS--
+• 컴퓨터비전, 머신러닝, 전자/광학 영상 처리에 대한 전반적인 이해
+• 영상처리 및 분석 관련 라이브러리 활용 경험 (OpenCV, Numpy, Scikit-Image 등)
+• 머신러닝/딥러닝 기반 영상 처리 모델 구현 (TensorFlow, PyTorch 등)
+• 대규모 또는 고해상도 이미지 데이터 처리 경험
+• 팀 프로젝트, 산학연구 또는 기업 연구 수행 경험
+--PREFERRED--
+• 산업용 머신비전 시스템 개발 또는 영상 검사 시스템 실무 경험
+• 이미지 AI 모델의 경량화 및 실시간 추론 최적화 경험
+• AI 기반 자동 검사 시스템 개발 또는 실증 경험
+• MLOps 환경 구성 및 운영 경험 (MLflow, Docker, Kubernetes, Airflow 등)
+• 논문 구현 또는 오픈소스 알고리즘 재현 및 기술 리포트 작성 경험
+• 광학 시스템 또는 영상 센서에 대한 이해
+
+=====ID:345150=====
+COMPANY: 이그레브
+TITLE: 자사 AI 엔지니어 개발(SI)
+SKILLS: , 
+ADDRESS: 서울 마포구 동교로22길 50, 101호
+--MAIN_TASKS--
+• 전화 상담 음성 STT, 텍스트 요약, 추천 답변 제시
+• CCTV 영상 분석(사람 수 확인, 트래킹, 체류시간 등)
+• 건물 외벽 균열 감지 솔루션 고도화
+• 화재 감지 솔루션 고도화
+• 기업 내부용 챗봇 차세대 개발
+• 대기업 AI/ML 개발
+--REQUIREMENTS--
+• 학력: 학력무관
+• 경력: 신입·경력
+--PREFERRED--
+• 관련 실무 경험
+• 영어 회화 능력
+• 국내/해외 출장에 적극적인 사람
+
+=====ID:347605=====
+COMPANY: 엔닷라이트
+TITLE: [인턴] AI 엔지니어 (Data)
+SKILLS: 
+ADDRESS: 경기도 성남시 분당구 성남대로 331번길 8, 킨스타워 1802호
+--MAIN_TASKS--
+• AI 모델 학습에 필요한 데이터(텍스트, 이미지, 3D 등) 수집
+• 데이터 가공 및 모델 성능 실험
+• LLM/VLM 기반 3D 생성 모델 연구 참여 및 실험
+• 최신 AI 기술 탐색 및 평가
+--REQUIREMENTS--
+• AI 관련 학과 석사 재학 또는 졸업 이상
+• 이미지 또는 3D 데이터 처리에 대한 개발 역량
+• Python, Pytorch 를 이용한 개발 역량
+--PREFERRED--
+• AI 모델 파인튜닝 또는 개선 경험이 있는 분
+• LLM / VLM 관련 프로젝트 경험이 있는 분
+• 학회 / 학술지 논문 게재 경험을 보유하신 분
+• 항상 새로운 기술을 활용할 의지가 있는 분
+• 커뮤니케이션에 적극적이고 능숙하신 분
+
+=====ID:349007=====
+COMPANY: 모티프테크놀로지스
+TITLE: Applied AI Engineer
+SKILLS: , , , , , 
+ADDRESS: 서울 서초구 서초대로 396, 강남빌딩 19층
+--MAIN_TASKS--
+• LLM 기반 제품 기능을 설계하고 구축합니다(프론트엔드 인터페이스부터 백엔드 파이프라인까지 전체를 다룹니다).
+• RAG, tool-calling, 에이전트 파이프라인을 설계하고 최적화합니다.
+• AI 모델을 프로덕션에 통합합니다(API 설계, 서빙, 모니터링을 포함합니다).
+• 최신 모델이 제품에 적용 가능한지 직접 실험하고 검증합니다.
+• PM, 디자이너, 엔지니어와 협업하여 제품 요구사항을 기술 구현으로 전환합니다.
+• AI 개발 도구(Cursor, Claude Code, Codex 등)를 적극 활용하여 개발 생산성을 극대화합니다.
+--REQUIREMENTS--
+[이런 분을 찾습니다]
+• LLM 기반 기능을 프로덕션에 배포해본 적이 있고, 프로토타입과 실제 서비스의 차이를 몸으로 아는 사람입니다.
+• 업무 한계에 구애받지 않습니다. 프론트엔드, 백엔드, 필요하면 기획까지 직접 합니다.
+• AI 도구를 써서 자기 자신의 생산성부터 먼저 높이고, 팀 전체의 프로세스를 바꿉니다.
+• 기술적 트레이드오프를 PM과 디자이너가 이해할 수 있게 설명하고, 함께 제품을 완성합니다.
+• "대충 돌아가는" 것에 만족하지 않습니다. 최선의 결과를 끝까지 추구합니다.
+
+[자격요건]
+• Computer Science, AI, Engineering 등 관련 분야 3년 이상의 경험
+• Python 또는 TypeScript 중 하나 이상의 언어로 프로덕션 서비스를 개발·배포한 경험
+• LLM 활용 제품 개발 경험(prompt engineering, RAG, agent 등)
+• 웹 서비스 개발 경험(React, Next.js 등)
+• 프로토타입을 넘어 안정적인 프로덕션 시스템을 만들어본 경험
+--PREFERRED--
+• 클라우드 환경(AWS, GCP, Azure)에서 AI 서비스 배포 경험
+• MLOps, 모델 서빙, 성능 최적화 경험
+• 오픈소스 기여 또는 기술 블로그 운영 경험
+
+=====ID:349438=====
+COMPANY: 포스트매스
+TITLE: [수학비서] AI 엔지니어 3년 이상
+SKILLS: , 
+ADDRESS: 서울 구로구 디지털로 272, 1001호,1002호
+--MAIN_TASKS--
+[포스트매스에서 경험할 수 있는 것]
+• RTX 6000 Ada / RTX PRO 6000 Blackwell SE 및 NVIDIA HGX B300 4대 보유
+• 대규모 모델 학습 및 파인튜닝을 위한 온프레미스 환경 구축
+• LLM / VLM 학습, 실험, 서빙까지 엔드투엔드 실험 가능
+• 고성능 GPU 기반의 대용량 데이터 실험 및 반복 최적화 환경 제공
+
+---------------
+포스트매스에서는 내부에서 다양한 실험과 함께 교육의 비효율을 제거하기 위한
+AI를 꾸준히 연구개발하고 있습니다.
+
+1. 교육 특화 AI 모델 연구 및 개발
+다양한 교과목(국어, 영어, 수학, 과학 등)의 콘텐츠를 이해하고 생성하는 LLM/VLM 모델 최적화
+텍스트, 수식, 이미지, 도표 등 복합적인 교육 자료를 구조화하는 멀티모달 AI 엔진 고도화
+
+2. 사용자 경험(UX) 혁신 및 개인화
+학생의 학습 이력, 정오답 패턴 등을 분석하여 맞춤형 학습 경로(Learning Path) 추천 알고리즘 설계
+선생님의 업무(문제 출제, 채점, 리포트 작성 등)를 자동화하는 AI 에이전트 및 워크플로우 구현
+
+3. 데이터 파이프라인 및 서비스 최적화
+대규모 교육 데이터를 학습 가능한 형태로 정제하고 관리하는 데이터 파이프라인 구축
+고성능 GPU 인프라를 활용하여 실제 서비스 환경에 적합한 저지연·고효율 추론 환경(Serving) 최적화
+--REQUIREMENTS--
+[몰입의 즐거움을 아시는 분]
+단순히 업무 시간을 채우는 것이 아니라, 하나의 문제를 끝까지 파고들어 해결했을 때의 카타르시스를 
+즐기시는 분을 찾습니다.
+
+[자기 주도적 성장에 갈증을 느끼시는 분]
+정해진 가이드라인이 없어도 스스로 목표를 설정하고, 서비스의 성장을 위해서라면 
+어떤 허들도 넘을 준비가 된 분을 선호합니다.
+
+[High-Intensity 환경을 선호하시는 분]
+빠르게 변하는 시장 환경에서 높은 밀도로 업무에 몰입하며, 
+다양한 직무의 동료와 함께 한계를 돌파해 본 경험이 있는 분을 찾습니다.
+
+•Deep Learning 관련 연구 3년 이상
+• LLM 관련 활용 경험 및 기본적인 이해 필수
+• 모델 성능 평가(BLEU, ROUGE, BERTScore, MMLU 등)에 대한 이해 및 벤치마킹 경험
+• AI 코딩 도구 활용 능력 (Codex, Gemini CLI, Claude Code, Cursor 등)
+--PREFERRED--
+Foundation Mode(LLM, VLM 등)에 대한 이해 및 파인튜닝 경험
+• LoRA, QLoRA, DPO, PPO, RLAIF 등 최신 LLM 훈련 기법 구현 경험
+• vLLM / SGLang 기반의 고성능 LLM Serving 구축 경험
+• Embedding DB / 벡터 검색 기술 경험 (pgvector, Milvus, Weaviate, Elastic 등)
+• 오픈소스 기여 경험 (특히 Transformers, vLLM, SGLang, Ray 등)
+• AI/ML 관련 기술 블로그/논문/튜토리얼 작성 경험 또는 Kaggle 등 AI 공모전 참여 경험
+• 문제 해결과 실험 반복에 대한 강한 흥미와 자율성
+
+=====ID:349512=====
+COMPANY: 볼트테크코리아
+TITLE: Full-stack GenAI Engineer
+SKILLS: 
+ADDRESS: 테헤란로 201 아주빌딩 7층
+--MAIN_TASKS--
+・Build cutting-edge technology that provides bolttech with a unique value proposition allowing it to become a leader in the market. 
+・Ensure timely development of proof of concepts, and prototypes prioritizing time to market with MVP features. 
+・Utilize Agile and Lean techniques to deliver key features quickly
+・Continuously research new technical capability and solutions for adoption. 
+・Build, enhance and maintain AI solutions. 
+・Document and elaborate on the technical design and building of the completed product.
+・Provide production support for the platform, perform triage and troubleshooting of incidents raised, and restore/fix defects identified in a timely manner
+・Build and integrate GenAI capability into platform and solution to build future-proof solutions.
+・Ensure the application/platform built is scalable and maintainable at a multi-tenant/international enterprise production level
+--REQUIREMENTS--
+・Must be fluent in English
+・Know-how of the AWS technology stacks and services. Familiar with other cloud providers and technology is a plus.
+・Experience building applications using services provided by AWS such as Connect, S3, SQS, SNS, API Gateway, EC2, AWS lambda, AppSync, Kinesis, Lex, Polly, Transcribe, ECS, EKS (is a plus), ECR, etc.
+・Experience on building Serverless Architecture solutions using Docker, Lambda, ECS, EKS, etc. and Microservice Architecture.
+・Familiar with knowledge of Networking such as VPC, Ingress, Egress, Security Group, Load Balancer.
+・Having certifications like AWS Solutions Architect or other equivalent is a plus.
+・In depth experience working with Node.js, ReactJS, NextJS, Typescript, MERN equivalent stacks.
+・Having knowledge about WebRTC is a plus.
+・Experience working with Contact Center is a plus.
+・Experience working with building GenAI applications and have experience with GenAI Knowledge, such as. Context, Token, Completions, Temperature, RAG, Hallucination, etc.
+・Experience working with LangChain, LangGraph and Python.
+・Experience working with Google ADK is a strong plus.
+・Experience working with Text-to-Speech, Speech-to-Text and Speech-to-Speech is a plus.
+・Experience working with NoSQL databases such as MongoDB, DynamoDB, etc.
+・Experience working with CI/CD tooling such as BitBucket pipeline 
+・Experience working with Unit Testing tools such as Jest/Playwright/Cypress.
+・Experience working with Infrastructure-as-a-Code (IaC) such as Terraform.
+・Knowledge in source code repository and branching models in Git and usage of tools such as GitHub, GitLab, BitBucket etc. 
+・Working knowledge of Agile and/or Lean methodologies along with tools such as Confluence, JIRA and Sharepoint.
+・Demonstrated exceptional written and verbal communication skills.
+--PREFERRED--
+・APAC language speakers are preferred (Korean, Japanese etc)
+
+=====ID:351105=====
+COMPANY: 토기
+TITLE: AI 엔지니어
+SKILLS: 
+ADDRESS: 서울 영등포구 여의대로 108, 타워1 441호
+--MAIN_TASKS--
+• LLM(ChatGPT, Claude 등) 기반 업무 자동화 에이전트 설계 및 개발
+• 고객사 데이터 분석 및 AI 기반 인사이트 도출 (매출 예측, 이상 탐지 등)
+• 데이터 크롤링 및 수집 파이프라인 설계·운영
+• 프론트엔드 및 백엔드와 연계된 AI 기능 개발
+--REQUIREMENTS--
+• Claude Code 등 AI 코딩 도구 활용 경험이 있으신 분
+• Python 기반 AI/ML 개발 경험이 있으신 분
+• LLM(대규모 언어 모델) 활용 및 프롬프트 엔지니어링 경험이 있으신 분
+• 데이터 수집, 전처리, 분석 파이프라인 구축 경험이 있으신 분
+• 자유롭게 의견을 내고 지적으로 정직한 토론을 좋아하시는 분
+• Git 기반 협업과 코드 리뷰 문화에 익숙하신 분
+--PREFERRED--
+• 웹 크롤링 및 데이터 엔지니어링 경험이 있으신 분
+• AWS, GCP 등 클라우드 기반 AI 서빙 경험이 있으신 분
+• ERP, SaaS, B2B 도메인에 대한 이해가 있으신 분
+
+=====ID:351970=====
+COMPANY: 인딥에이아이
+TITLE: AI 엔지니어(AI engineer) 3년이상
+SKILLS: 
+ADDRESS: 서울 서초구 양재대로12길 56, 서초AICT 우수기업센터 704호
+--MAIN_TASKS--
+• 자사 AI 채용 솔루션의 개발 및 고도화
+• 고객 요구사항 이해 및 LLM App Architecture 설계
+• 생성형 AI의 프롬프트 엔지니어링
+• AI 서비스 백엔드 시스템 개발 및 유지보수 (Python, FastAPI 등)
+• AWS 기반 클라우드 인프라 구축 및 관리 (EC2, S3, ECS 등)
+• 비정형 데이터베이스 설계 및 관리 (PostgreSQL, MongoDB 등)
+• AI 서비스의 QC 프로세스 운영 (Python, Streamlit 등)
+--REQUIREMENTS--
+• Python 개발 경험 2년 이상
+• Fast API 서버 또는 에이전트 개발 경험
+• LLM을 활용한 B2B 서비스 기획/개발 경험이 있으신 분
+• AWS 클라우드 서비스로 인프라를 구축한 경험이 있으신 분
+• 고객 중심 사고를 바탕으로 가치 있는 AI 솔루션을 설계할 수 있는 분
+• 다양한 이해관계자들과 적극적이고, 유연하게 커뮤니케이션할 수 있는 분
+• 자기 주도적으로 학습하며, 기술적 문제 해결을 즐기는 분
+• 스타트업 업무 문화에 대한 경험 및 이해도가 있으신 분
+--PREFERRED--
+• NLP, LLM, Generative AI 관련 전공자(석/박사 학위)
+• AI 채용(면접) 솔루션 개발 경험
+• 음성인식(STT) 및 화자분리 API 개발 및 운영 경험
+• LangChain, ADK 등 LLM Orchestration Framework 사용 경험
+• Vector DB(Qdrant, neo4j, MongoDB 등) 및 RAG 운영 경험
+• MLOps, LLMOps 관련 구축 경험
+
+=====ID:352193=====
+COMPANY: 씨지인사이드
+TITLE: AI 엔지니어(Forward Deployed Engineer)
+SKILLS: , , , , , , , , 
+ADDRESS: 서울 마포구 백범로31길 21, 서울창업허브 본관
+--MAIN_TASKS--
+RAG(Retrieval-Augmented Generation), TAG(Table-Augmented Generation) 파이프라인 구축
+• 다양한 도메인(법률, 정책, 재정 등) 지식 및 데이터를 깊이 이해하고 도메인에 적합한 솔루션 설계
+• 기계적인 적용이 아닌 도메인에 맞는 RAG, TAG 파이프라인을 적용
+
+LLM 기반 외부 시스템 연동 Agent 개발
+• 고객사의 다양한 기존 시스템과의 연동을 고려한 AI Agent 아키텍처 설계 및 구현 
+
+에이전트 성능 평가 및 피드백 파이프라인 구현
+• 도메인 특성에 맞는 적절한 성능 평가 방안을 수립하고 고객에게 객관적인 검증 지표 제시
+• 평가 결과를 활용한 지속적인 성능 개선 플로우 구현 및 적용
+--REQUIREMENTS--
+• 학력무관, 경력무관
+• RAG, text-to-SQL, Tool/Agent 연동 등 LLM 시스템 아키텍처에 대한 이해
+• LangChain/LangGraph/LlamaIndex 등 프레임워크 활용 경험
+• API, 네트워크, 백엔드 애플리케이션 구조에 대한 이해
+• 새로운 기술(바이브 코딩, 에이전트 등)에 적극적이고 능동적인 분
+• 약속한 것을 지키고, 책임감 있게 일하는 태도
+--PREFERRED--
+• 컴퓨터 공학, 통계학, 인공지능 관련 분야를 전공하신 분
+• 프로덕션 환경에서 LLM 기반 서비스 또는 기능을 설계·개발·운영한 경험
+• 특정 도메인(법률/정책/금융/공공데이터 등) 문제 해결 경험
+• 컨텍스트 엔지니어링, 평가 하네스 구축 경험
+• 성능 평가와 개선 사이클을 데이터 기반으로 LLM 서비스를 운영한 경험
+• 인공지능, 컴퓨터 공학 분야 석사 이상 학위를 보유하신 분
+• 인공지능 분야 2년 이상 현업 경력
+• 인공지능 분야 논문/연구 경험
+
+=====ID:354023=====
+COMPANY: 티냅스
+TITLE: Applied AI Engineer
+SKILLS: 
+ADDRESS: 서울 강남구 봉은사로 524, 스파크플러스 코엑스점 B110~B112호
+--MAIN_TASKS--
+[이 역할에서 하게 될 일]
+• hallucination, jailbreak, prompt injection, data leakage 탐지 경량 모델 연구/개발
+• 글로벌 벤치마크와 내부 평가 체계에서 모델 성능을 지속적으로 개선
+• 제약 조건(0.2초 SLA, 고객 인프라) 안에서 작은 모델로 큰 모델을 이기는 방법 탐색
+• Backend Engineer와 협업, 0.2초 SLA 안에서 서빙되는 모델 구현
+• Solution Engineer를 통해 들어오는 고객 failure case를 모델/평가 체계에 반영
+--REQUIREMENTS--
+[이런 분을 찾고 있어요.]
+• "큰 모델을 쓰면 된다"가 아니라, 제약 조건 안에서 작은 모델로 더 좋은 성능을 만드는 데 흥미를 느끼시는 분
+• 모델 정확도뿐 아니라 latency, serving, cost까지 함께 고민하시는 분
+• 연구와 제품화를 오갈 수 있는 분, 또는 어느 한쪽에서 출발해 다른 쪽으로 넓혀가고 싶은 분 (연구 중심 경력도 환영합니다)
+
+[필요한 경험이에요.]
+• ML/DL 모델을 학습부터 다뤄본 경험 3년 이상 (박사·포닥 등 연구 경력도 연차로 인정)
+• NLP 또는 LLM 관련 연구/개발 경험
+--PREFERRED--
+[이런 경험이 도움이 돼요.]
+• LLM safety, guardrail, hallucination detection 연구/개발 경험
+• distillation, quantization, small model optimization 경험
+• TensorRT, vLLM, ONNX, Triton, CUDA 등 inference serving stack 한두 개 경험
+• benchmark 설계, evaluation pipeline, dataset 구축 경험
+• ACL, NeurIPS, ICML, EMNLP 등 top-tier 논문 또는 그에 준하는 실무 성과
+• production 환경에 모델을 배포·운영해본 경험
+• Search / Ranking / Retrieval 품질 팀 경험
+
+=====ID:356059=====
+COMPANY: 리빌더에이아이(리빌더AI)
+TITLE: AI 엔지니어
+SKILLS: , , , , , , 
+ADDRESS: 경기도 성남시 분당구 정자일로 95, 4층
+--MAIN_TASKS--
+2D 입력(이미지/스케치/문서)으로부터 고품질 3D 자산을 생성·복원하고, 생성형 AI와 비전인식, 최적화 기법을 활용해 디자인제조로 이어지는 end-to-end 파이프라인을 구현합니다. 
+
+다음 중 하나에 대한 리서치 업무를 담당하여 수행합니다.
+• 딥러닝 모델 설계·학습·평가 및 프로덕션 적용
+• 비전 인식을 위한 AI 모델 연구개발
+• 2D/3D 생성형 AI 연구개발
+• 3D 데이터 전처리(메시/포인트/카메라), 멀티뷰 일관성/재구성 파이프라인 개발
+• 연구 결과의 코드화(모듈/테스트/문서화) 및 내부/외부 벤치마크 운영
+--REQUIREMENTS--
+• 학력: 대졸 이상
+• 컴퓨터과학 전공(또는 동등 역량)
+• 자료구조, 알고리즘, 운영체제에 대한 기본기(학부/대학원 수강 또는 동등 지식)
+• Python, PyTorch로 연구/개발을 원활히 수행 가능한 분
+• macOS 또는 Ubuntu 환경에서 개발 경험(셸/패키지/빌드에 익숙)
+• 논문 아이디어를 실제 코드/실험으로 재현하고 성능을 개선해본 경험
+
+기술 스택
+• DL: Python, PyTorch, PyTorch3D, NumPy, Numba
+• 3D/Graphics: Open3D, trimesh, blender (우대) diffusers, nvdiffrast, Kaolin
+• 시스템: Ubuntu/macOS, CUDA, TensorRT, Git, Docker
+--PREFERRED--
+• 생성형 AI: Diffusion 이해 및 2D/3D 생성(예: SDXL, Trellis3D 등) 연구·구현 경험
+• 3D 도메인 전문성: 3D Mesh, NURBS, CAD/곡면 모델링 이해 및 처리 경험
+• Epipolar geometry에 대한 이해: 3D Vision / Multi-View Geometry(카메라 모델, 포즈 추정, MVS/NeRF 등) 지식 및 유관 경험
+• 미분가능 3D 최적화: PyTorch3D 등으로 렌더러/지오메트리의 gradient-based 최적화 구현
+• 성능 최적화: CUDA 커널(pycuda 포함) 작성 또는 TensorRT 등으로 추론 최적화 경험
+• 대규모 3D 데이터 파이프라인, 분산 학습, 실서비스 모델 서빙 경험
+• 기타 관련 유경험자
+
+=====ID:356619=====
+COMPANY: 빅스데이터
+TITLE: AI 엔지니어링 아키텍트
+SKILLS: 
+ADDRESS: 서울 강남구 테헤란로 616, 5층
+--MAIN_TASKS--
+• 컴파운드 AI 시스템 설계: LangChain 및 LangGraph를 기반으로 한 Multi-agent 협업 로직 및 워크플로우 설계
+• AI 백엔드 개발: FastAPI, gRPC, GraphQL을 활용하여 실시간 지연시간을 최소화한 확장성 있는 에이전트 API 서버 구축
+• 지식 체계 및 GraphDB 구축: Neo4j 등 GraphDB를 활용한 지식 그래프 설계 및 비즈니스 메타데이터, 데이터 카탈로그 구축을 통한 에이전트의 context 추론 능력 고도화
+• 운영 가시성 및 거버넌스 확보: 시스템 리소스, LLM 토큰 사용량 모니터링, 상세 로그 및 Audit 기록 시스템 구축을 통한 운영 안정성 확보
+• 보안 및 권한 체계 설계: IAM기반의 정교한 권한 관리를 통해 데이터 접근 제어 및 사용자별 에이전트 기능 제한 로직 구현
+• 데이터 질의 자동화: Tableau VDS(VizQL Data Source) 및 SQL 쿼리 생성을 위한 LLM 기반 자연어-to-데이터 인터페이스 최적화
+• 지능형 파이프라인 관리: 에이전트의 메모리 관리, 도구 연동, 의미 기반 필드 매핑 로직 구현
+--REQUIREMENTS--
+• 대졸이상(4년제)
+• Tableau API, VDS 개념에 대한 경험 or 학습 의지 
+• 객체 지향 및 함수형 프로그래밍에 능숙하며, Python을 활용한 대규모 시스템 개발 경험이 풍부하신 분
+• 에이전트 프레임워크 경험: LangChain, LangGraph를 활용하여 복잡한 상태 머신 및 비즈니스 로직을 구현해 보신 분
+• 아키텍처 설계 역량: 컴포넌트 기반 설계에 능숙하며, 확장성과 유지보수성을 고려한 시스템 아키텍처 설계가 가능하신 분
+• API 통신 이해: FastAPI, gRPC, GraphQL 를 활용하여 고성능 통신 환경을 구축해 본 경험
+• 시스템 운영 및 보안 이해도: 토큰 비용 최적화, Audit Log 설계 및 Cloud IAM 또는 이에 준하는 권한 관리 시스템 운영 경험
+• Java 기반 레거시 시스템 또는 라이브러리와의 연동 구조를 이해하고 협업할 수 있는 분
+• 논리적 문제 해결: 복잡한 비즈니스 요구사항을 기술적인 컴포넌트로 분해하고 논리적인 처리 로직으로 구현하는 능력
+--PREFERRED--
+• Redis 등 캐시/메시징 시스템을 활용한 성능 최적화 경험
+• Docker 기반 개발 환경 구성 및 컨테이너화 경험
+• 엔터프라이즈 AI 관리 경험: 대규모 사용자 환경에서 토큰 할당량 제어 및 비용 모니터링 대시보드를 구축해 본 경험
+• 복합 데이터 모델링 역량:Neo4j 등 GraphDB를 활용한 지식 구조화 경험 및 Milvus 등 벡터 DB 기반의 RAG 시스템 고도화 경험이 있으신 분
+• MCP 를 통해 개발 생산성 체계와 워크플로우를 설계/운영해 본 경험
+• 프롬프트 가드레일: 하네스 구축을 통해 AI 생성 코드 및 답변의 품질 가드레일을 수립해 본 경험
+• Full-stack 이해도: React 및 Node.js 기반 프론트엔드 구조에 대한 이해가 있어 원활한 인터페이스 협업이 가능하신 분
+• MLOps: AI 시스템 모니터링, 평가 환경 및 CI/CD 파이프라인 구축 경험
+• 모니터링: grafana, elk 등 모니터링 시스템 구축 경험
+
+=====ID:360681=====
+COMPANY: 디아이랩
+TITLE: AI 엔지니어 - Computer Vision (3~7년)
+SKILLS: 
+ADDRESS: 경기도 고양시 덕양구 청초로 66, 덕은리버워크 B동
+--MAIN_TASKS--
+• 위성/항공/드론/CCTV 영상 기반 Computer Vision 모델 개발
+• Multi-modal 기반 도메인 특화 Vision Task 분석 모델 연구 및 개발
+• AI 모델 학습/검증 파이프라인 구축
+• 모델 서빙 및 inference 파이프라인 연계
+--REQUIREMENTS--
+• Computer Vision 관련 3년 이상 또는 이에 준하는 경험
+• 최신 CV 기술 흐름 이해 및 주요 기술 구현 경험
+• Python 기반 ML 모델 개발 경험 (Pytorch, Tensorflow 등)
+• 기본적인 자료구조, 알고리즘에 대한 이해
+• 협업 및 커뮤니케이션 능력
+--PREFERRED--
+• 기후위기 문제 해결에 대한 관심
+• AI 기반 개발 도구 활용한 업무 생산성 향상 경험
+• 이미지 기반 변화 탐지 모델 개발 경험
+• MLOps 파이프라인 설계 및 구축 경험
+• 클라우드(AWS/GCP 등) 환경 구축 및 배포 경험
+
+=====ID:360752=====
+COMPANY: 덴컴
+TITLE: AI 엔지니어 3년 이상
+SKILLS: 
+ADDRESS: 서울특별시 강남구 삼성로85길 26, V&S 14층
+--MAIN_TASKS--
+• Dental 도메인 특화 음성인식, sLLM, 멀티모달 모델 개발
+• Agent 기반 AI 기능 설계 (EMR 자동화, 진료 보조 등)
+• 실제 서비스 적용을 고려한 모델 경량화 및 성능 최적화
+• 연구 결과의 제품 반영 및 기술 문서화
+--REQUIREMENTS--
+• 대졸(4년제) 이상
+• 최신 기계학습/딥러닝 관련 기술을 이해, 구현, 검증할 수 있는 능력
+• 자연어/LLM 분야 데이터 전처리 및 기계학습 경험
+• Pytorch, TensorFlow 등의 딥러닝 프레임워크 사용 경험
+--PREFERRED--
+• 관련분야 석사 이상 또는 이에 준하는 경력
+• C/C++을 포함한 다양한 개발 언어 경험
+• Agent, Tool-using LLM, RAG 구조 경험
+• AI 관련 국외 논문 게재 실적
+
+=====ID:361671=====
+COMPANY: 케이티밀리의서재
+TITLE: AI 엔지니어
+SKILLS: 
+ADDRESS: 서울 마포구 양화로 45, 세아타워 16/18/20층
+--MAIN_TASKS--
+• 추천, 개인화 등 사용자 경험(AX/DX)을 혁신하는 AI 서비스를 설계하고 개발해요.
+• 밀리의서재 서비스에 적용되는 도서 추천, 개인화 추천, 콘텐츠 탐색 경험을 개선해요.
+• LLM, RAG, Agent 기반 AI 기능을 실제 서비스에 적용하고 운영해요.
+• 온디바이스 AI 기능을 지원하기 위한 AI 인프라 및 운영 환경을 구축하고 개선해요.
+• 대규모 데이터를 기반으로 AI/ML 모델 학습·추론 파이프라인을 구축하고 운영해요.
+• Kubernetes 기반 AI 서비스 운영 환경을 구축하고 고도화해요.
+• AI 서비스와 연동되는 API를 개발하고, 배포 자동화·모니터링·운영 환경을 개선해요.
+• 다양한 아이디어를 기술적으로 검토하고 실제 서비스에 적용해 사용자 가치를 높여요.
+--REQUIREMENTS--
+• 5년 이상의 AI 또는 서비스 개발 경험이 있는 분을 찾아요.
+• LLM, RAG, Agent 등 생성형 AI 기술에 대한 이해가 있고 실무 경험이 있으신 분을 찾아요. 
+• 추천, 개인화 등 AI 서비스 개발 및 연동 API 개발 경험이 있어야 해요. 
+• AWS, Azure 등 클라우드 환경에서 AI 서비스를 개발 및 운영해본 경험이 있으신 분을 찾아요. 
+• Docker, Kubernetes(K8S) 기반 AI 서비스 운영 경험이 있으신 분을 찾아요. 
+• 모델 배포, 추론 API 운영, 모니터링 등 MLOps/AI 인프라 운영 경험이 있으신 분을 찾아요. 
+• Grafana, Langfuse, Sentry 등의 모니터링 도구를 활용해 서비스 상태를 관찰하고 개선한 경험이 있으신 분을 찾아요.
+--PREFERRED--
+• 실제 사용자 대상 서비스에서 AI 기능을 개발하고 운영해 본 경험이 있으신 분을 선호해요. 
+• 온디바이스 AI 또는 Edge AI 환경에 대한 이해와 운영 경험이 있으시면 좋아요. 
+• MLFlow, Kubeflow, Airflow 등 운영 플랫폼 경험이 있으시면 좋아요. 
+• GPU 서버 운영, 추론 최적화, 비용 효율화의 경험이 있으신 분을 찾아요. 
+• 모델 배포 자동화, Canary/Rolling 배포, A/B 테스트 운영 경험이 있으신 분을 환영해요. 
+• 최신 AI/ML/DL 기술 트렌드에 관심이 많고, 새로운 기술 도입과 실험에 적극적인 분을 환영해요. 
+• 독서, 콘텐츠, 사용자 경험 혁신에 관심이 있으신 분이면 좋아요. 
+• 문제를 스스로 정의하고 해결하며 다양한 직군과 원활하게 협업할 수 있는 분을 찾고 있어요. 
+
+
+=====ID:361692=====
+COMPANY: 카카오모빌리티(kakaomobility)
+TITLE: 자율주행 AI 엔지니어 (R&D)
+SKILLS: 
+ADDRESS: 경기 성남시 분당구 판교역로 152 (백현동) 알파돔타워
+--MAIN_TASKS--
+• 자율주행 Perception, Prediction, Planning을 포함한 E2E 로직 개발
+• AI 기반 플래닝 모델 개발
+--REQUIREMENTS--
+• 유관 업무 경험 5년 이상
+• 실제 차량 기반의 자율주행 기술 개발 경험이 있으신 분
+--PREFERRED--
+• 다음 주제에 대한 프로젝트 수행 혹은 특허 / 논문을 보유하신 분
+   ㄴ Path_Planning, Motion_Planning
+   ㄴ E2E, VLM, VLA
+• 신기술 연구 및 검증을 위한 SW 개발 경험이 있으신 분
+• C, C++, Python 언어 개발 경험이 있으신 분
+• CUDA/TensorRT 최적화, Onnx/ROS 통합 경험이 있으신 분
+• Learning 기반 Prediction 또는 Planning 개발 경험이 있으신 분
+• 관련 석/박사 학위가 있으신 분
+
+=====ID:362472=====
+COMPANY: 칸코드
+TITLE: [AX연구팀] 영상분석 플랫폼 AI 엔지니어
+SKILLS: , , , , 
+ADDRESS: 경기 부천시 원미구 조마루로385번길 122, 경기AI클러스터 2107-4호
+--MAIN_TASKS--
+• 영상 분석 AI 모델을 서비스에 적용하고 운영해요.
+ • Python 기반 AI 분석 서버를 개발하고 고도화해요.
+ • AI 추론 서버와 백엔드 API 간 연동 구조를 개발해요.
+ • 모델 결과를 기반으로 이벤트/알림 로직을 구현해요.
+ • 데이터 수집·정제 및 모델 성능 개선을 수행해요.
+ • 모델 서빙 및 배포 환경을 구축하고 최적화해요.
+ • 웹 기반 모니터링 시스템과 연동되는 서비스 구조를 개발해요.
+ • Claude, Codex 등 AI 개발 도구를 활용하여 생산성 높은 개발을 수행해요.
+--REQUIREMENTS--
+• 경력 무관 (신입 지원 가능)
+ • 대학졸업(4년)이상, 졸업 예정자 지원가능
+ • Python 기반 개발이 가능하신 분
+ • 머신러닝/딥러닝 기본 개념을 이해하신 분
+ • PyTorch 등 프레임워크 사용 경험이 있으신 분
+ • API 기반 시스템 또는 서비스 개발 경험이 있으신 분
+ • Git 기반 협업이 가능하신 분
+ • 문제 해결과 실험을 즐기고 빠르게 개선해나가는 분
+--PREFERRED--
+• 관련 학과 석사, 박사 학위 소지
+ • 영상 분석 또는 컴퓨터비전 모델 경험 (YOLO, OpenCV 등)
+ • 모델 서빙 경험 (FastAPI, Triton, TorchServe 등)
+ • 실시간 처리 또는 스트리밍 데이터 경험
+ • AI 모델을 실제 서비스에 적용해본 경험
+ • Docker 기반 환경 또는 GPU 서버 운영 경험
+ • Vector DB 또는 멀티모달 모델(VLM/CLIP 등) 경험
+
+=====ID:363819=====
+COMPANY: 레플리
+TITLE: AI 엔지니어
+SKILLS: 
+ADDRESS: 서울 강남구 선릉로93길 40, 나라키움 역삼A빌딩 4층 407호
+--MAIN_TASKS--
+• LLM 에이전트 및 RAG 시스템 설계 및 개발
+• LLM 프로바이더(Gemini, Claude, DeepSeek) 연동 및 모델별 응답 파이프라인 운영
+• AI 캐릭터의 페르소나와 대화 품질을 결정하는 프롬프트 시스템 구현
+• Redis 기반 대화 메모리 추출·요약 파이프라인 구현
+• AWS 기반 인프라 운영 및 배포 자동화
+
+[기술 스택]
+• 언어 / 프레임워크 : Python, FastAPI
+• 데이터 : Redis, Elasticsearch
+• 인프라 : AWS ECS · Lambda · Firehose, Docker
+--REQUIREMENTS--
+• 신입 또는 관련 경력 1년 이상
+• LLM API 연동 및 프롬프트 엔지니어링 실무 경험이 있으신 분
+• RAG 시스템을 실제 서비스에 설계하고 구현해보신 분
+• LLM 에이전트를 구현한 경험이 있으신 분
+• 비동기(asyncio) 기반 API 설계 및 개발 경험이 있으신 분
+• 프롬프트를 집요하게 테스트하고 개선해보신 분
+--PREFERRED--
+• Redis, Elasticsearch 등 데이터 스토어 운영 경험이 있으신 분
+• 대화 메모리 또는 에이전트 컨텍스트 관리 시스템을 설계해보신 분
+• LLM 토큰 비용 최적화(캐싱, 모델 분기 등) 경험이 있으신 분
+• AWS 클라우드 인프라 운영 경험이 있으신 분
+• 스스로 동기부여가 되고 자신의 생각을 논리적으로 표현할 수 있으신 분
+• AI로 사람의 외로움을 해결한다는 저희 비전에 깊이 공감하시는 분
+
+=====ID:363893=====
+COMPANY: 바로팜
+TITLE: AI 엔지니어
+SKILLS: 
+ADDRESS: 서울 동작구 동작대로 77
+--MAIN_TASKS--
+• LLM 및 생성형 AI 기반 서비스 설계 및 개발
+• AI 기반 사내 업무 자동화 시스템 개발
+• AI 서비스 품질 향상을 위한 데이터 파이프라인 구축 및 운영
+• 개발 생산성 향상을 위한 내부 플랫폼 구축
+--REQUIREMENTS--
+• 유관 경력 5년 이상 또는 이에 준하는 AI/백엔드 개발 역량 보유 
+• REST API 및 DB 설계/운영 경험
+• 생성형 AI 및 LLM 기반 서비스 개발·운영 경험 
+• AI Agent, Workflow 기반 자동화 시스템 구축 경험 
+• AWS 등 클라우드 환경 및 데이터 파이프라인 구축·운영 경험
+--PREFERRED--
+
+
+=====ID:365465=====
+COMPANY: 더게임
+TITLE: AI 엔지니어, 데이터 사이언티스트
+SKILLS: 
+ADDRESS: 서울 성동구 연무장5가길 7, W동 908호
+--MAIN_TASKS--
+• STT(음성 인식) 시스템 개발 및 최적화
+• 음성 데이터를 활용한 WAV 파일 분석 및 처리
+• TTS(텍스트 음성 변환) 기술을 활용한 게임 내 음성 인터페이스 개발
+• LLM(대규모 언어 모델)을 활용한 게임 내 대화 시스템 개선
+• 데이터 분석을 통한 게임 플레이어 행동 패턴 연구
+--REQUIREMENTS--
+• 컴퓨터 공학, 데이터 과학 또는 관련 분야 학사 이상
+• STT, TTS, LLM 관련 프로젝트 경험
+• Python, TensorFlow, PyTorch 등 머신러닝 프레임워크 사용 경험
+• 데이터 분석 및 처리에 대한 깊은 이해
+• 팀 협업 및 커뮤니케이션 능력
+--PREFERRED--
+업무에대한 이해와 열정
+• 음성 처리 및 WAV 파일 관련 경험
+• 대규모 데이터 세트 처리 경험
+• 최신 머신러닝 기술 트렌드에 대한 관심
+• 다양한 문화적 배경의 팀과의 협업 경험
+
+=====ID:366126=====
+COMPANY: 팀워크
+TITLE: AI 엔지니어 (AI Engineer), 2년 이상
+SKILLS: , , , , 
+ADDRESS: 서울시 강서구 마곡중앙로 161-8, A동 1018호
+--MAIN_TASKS--
+• LLM, RAG, GraphRAG 기반 검색 및 추론 시스템 설계·개발
+• 단순 Vector Search를 넘어 멀티홉 추론이 가능한 AI Agent 개발
+• 도메인 특화 온톨로지 및 지식그래프 스키마 설계·구축
+• 비정형 문서로부터 자동 그래프를 생성하는 파이프라인 개발
+• Document AI: 도면·기술문서 등 복잡한 구조의 문서에서 엔티티·관계 추출 및 cross-document 연결
+• 임베딩 모델 활용·파인튜닝 및 retrieval 성능(정확도/latency) 최적화
+• AI 모델의 웹서비스 배포 및 데이터 공급 파이프라인 구축
+• MLOps 기반 학습·평가·운영 환경 구축 및 관리
+--REQUIREMENTS--
+• 스스로 문제를 정의하고 해결할 수 있는 AI 모델링 역량을 보유하신 분
+• Python 프로그래밍에 능숙하신 분
+• 딥러닝 기본기(Gradient Descent, Attention 등)에 대한 이해가 있으신 분
+• LLM 및 NLP 핵심 개념(Tokenization, Embedding, Transformer)에 대한 이해가 있으신 분
+• RAG 파이프라인(Chunking, Vector DB, Re-ranking)에 대한 이해와 구현 경험이 있으신 분
+• LLM 애플리케이션 개발 경험(프롬프트 설계, 함수 호출, 구조화 출력 등)이 있으신 분
+• 모델 개발부터 배포 및 운영까지 전체 사이클을 경험해보신 분
+• 최신 AI 기술 동향을 빠르게 학습하고 문제 해결에 적용할 수 있는 분
+• 원활한 커뮤니케이션을 기반으로 협업할 수 있는 능력이 있으신 분
+--PREFERRED--
+• Neo4j, Cypher, RDF/OWL, SPARQL 등 지식그래프 및 온톨로지 구축 경험이 있으신 분
+• GraphRAG 및 멀티홉 Retrieval·추론 시스템 구축 경험이 있으신 분
+• OCR, Document AI, 문서 레이아웃 분석 경험이 있으신 분
+• 임베딩 모델 파인튜닝 및 검색 품질 최적화 경험이 있으신 분
+• Computer Vision 또는 Image Processing 경험(도면·이미지 기반 정보 추출)이 있으신 분
+• 건설, 제조, 엔지니어링 등 B2B 산업에 AI를 적용해본 경험이 있으신 분
+• 클라우드(AWS, GCP), 컨테이너(Docker, K8s) 기반 서비스 운영 경험이 있으신 분
+• MLOps 환경 구축 경험이 있으신 분
+• 논문 게재, 오픈소스 기여, Kaggle·DACON 수상 경력이 있으신 분
+
+=====ID:366978=====
+COMPANY: 이노바이드
+TITLE: AI 엔지니어
+SKILLS: 
+ADDRESS: 서울 마포구 마포대로 92, 효성해링턴스퀘어 A동 7층
+--MAIN_TASKS--
+• AI 기반 리메이크율 개선 과제 전담 개발 및 운영
+• 고객 대면 AI 제품 기능 설계 및 구현
+• AI 데이터 파이프라인 및 품질 운영 체계 구축
+• 주문·디자인 파일·링크톡·피드백 로그 기반 데이터 분석
+• 제품팀·백엔드·운영 조직과의 협업
+--REQUIREMENTS--
+• 언어 무관, AI/ML 기반 서비스의 개발·운영 경험
+• LLM API, RAG, Prompt Engineering 등 생성형 AI 기술 활용 경험
+• Agent / RAG 프레임워크(LangGraph, LangChain, LlamaIndex 등) 또는 그에 준하는 직접 구현 경험
+• Embedding, Vector DB, Semantic Search를 활용한 검색·추천 기능 개발 경험
+• API 서버, 데이터베이스, SQL 등 백엔드/데이터 처리에 대한 충분한 이해
+• 고객 문제를 기술적으로 정의하고 제품 기능으로 구현해낸 경험
+    • Git 기반 협업 및 다양한 직군과의 커뮤니케이션 경험
+--PREFERRED--
+• 머신러닝·딥러닝의 학습·추론·평가 과정에 대한 이해 및 모델 개발 경험
+• Computer Vision 경험
+• PyTorch, TensorFlow, scikit-learn 등 ML/DL 프레임워크 사용 경험
+• MLOps / LLMOps 및 AI 기능 운영·모니터링 경험
+• B2B SaaS, 커머스, 헬스케어/의료/덴탈 도메인 경험
+• 스타트업 또는 빠르게 변화하는 환경에서 문제를 주도적으로 해결한 경험
+
+=====ID:368660=====
+COMPANY: 심플랫폼
+TITLE: [병역특례]AI Agent & LLM 엔지니어링 연구 및 개발
+SKILLS: 
+ADDRESS: 서울특별시 금천구 가산디지털1로 226
+--MAIN_TASKS--
+• 제조, 반도체, 로봇 등 다양한 산업 도메인의 AI Agent 서비스를 함께 개발하고 운영을 지원합니다.
+• AI Agent Orchestration 플랫폼을 구현합니다.
+• 오픈소스 LLM(Llama, Gemma, GPT-OSS 등)의 파인튜닝 및 도메인 특화 모델 개발에 참여합니다.
+• RAG, MCP, A2A 등 LLM 응용 기술을 실제 서비스에 적용합니다.
+• AI Agent를 개발하며 마주하는 다양한 실전적 문제를 연구하고 해결합니다.
+• 소프트웨어 개발 생산성 향상을 위한 Coding AI Agent 적용 방안을 만듭니다.
+• 각 팀과 협업하여 AI Agent가 산업용 AIoT 서비스에 실질적으로 적용될 수 있도록 협업합니다.
+--REQUIREMENTS--
+• 병역 특례 (전문연구요원) 신규 편입 및 전직 희망자만 지원 가능합니다.
+• 컴퓨터공학, 데이터과학 관련 학과 석·박사 과정(6개월 이내 졸업 예정자 포함) 또는 학위 소지하신 분.
+• 최신 AI Agent 및 LLM 기술 발전 트렌드에 민감하고, 빠르게 습득하고 적응할 수 있는 분.
+• Claude Code, Codex 등 코딩 에이전트(Coding Agent) 사용에 능숙하신 분.
+• LLM(GPT, Claude, 오픈소스 LLM 등) API나 프레임워크를 다뤄 본 분.
+• 원활한 의사소통을 위해 업무 수행이 가능한 수준의 한국어 능력.
+• 논리적으로 문제를 해결하고 원활한 커뮤니케이션이 가능한 분.
+--PREFERRED--
+• Claude Agent SDK, OpenAI Agents SDK 사용 경험이 있으면 좋아요.
+• LLM을 파인튜닝한 경험이 있으면 좋아요.
+• LLMOps 도구(Langfuse, LangSmith, Dify, Flowise 등) 활용 경험이 있으면 좋아요.
+• MLOps 도구(MLflow, DVC, Kubeflow 등) 및 Kubernetes 기반 서비스 경험이 있으면 좋아요.
+• 영어 회화가 가능하면 좋아요.
+
+=====ID:369433=====
+COMPANY: 뉴런소프트
+TITLE: LLM 평가·문항생성 파이프라인 AI 엔지니어
+SKILLS: 
+ADDRESS: 서울 관악구 봉천로 545, 관악창업센터
+--MAIN_TASKS--
+평가·검증 파이프라인 설계 및 개선 (생성  검산  기호검증  패러프레이즈  최종검수)
+단계별 퍼널·reject 사유 분석, 게이트 정책·임계값 튜닝
+반복 퇴화·정답 불일치 등 병목 타겟 개선 (salvage 로직 포함)
+Baseline A/B 실험 및 품질·수율 리포트
+재현 가능한 실험 체계 구축 (코드·설정·입출력·로그)
+사람 검수 연동 및 통과율 KPI 관리
+Python·GPU 환경 배치 파이프라인 운영
+--REQUIREMENTS--
+Python 기반 ML/LLM·데이터 파이프라인 3년 이상 실무
+LLM 생성 품질을 지표로 측정·개선한 경험
+다단계 파이프라인(생성검증필터) 설계·운영 경험
+실험 재현성(config, 로그, 스냅샷) 실무 감각
+Linux·GPU 서버 운영·디버깅 경험
+--PREFERRED--
+교육 콘텐츠·문항 출제·평가 경험 (수학 우대)
+수학 reasoning 모델 검산·verifier 구축
+HuggingFace Transformers, LoRA
+SymPy 등 기호·수식 검증
+한국어 LLM fine-tuning
+multi-GPU batch 운영
+
+=====ID:371041=====
+COMPANY: 소너비스
+TITLE: AI 엔지니어 (2년~7년)
+SKILLS: 
+ADDRESS: 서울 서초구 강남대로 327, 13층, 1301호
+--MAIN_TASKS--
+소너비스의 AI 엔지니어는 산업 현장에서 발생하는 다양한 문제를 해결하기 위한 AI 기발 솔루션을 연구하고 개발합니다.
+
+단순한 모델 연구에 그치지 않고 실제 현장에서 활용되는 제품화 중심의 AI 시스템을 구축하며 산업 현장을 혁신하는 것을 목표로 합니다.
+
+소너비스의 AI 엔지니어는 산업 현장에서 발생하는 다양한 문제를 해결하기 위한 AI 기반 솔루션을 연구하고 개발합니다. 단순한 모델 연구에 그치지 않고, 실제 현장에서 활용되는 제품화 중심의 AI 시스템을 구축하여 산업 현장을 혁신하는 것을 목표로 합니다.
+
+구체적으로는 다음과 같은 업무를 담당하게 됩니다.
+
+• 센서 데이터 기반 AI 모델 개발 : 진동, 음향, 압력 등 다양한 산업 센서의 시계열·스펙트럼 데이터를 분석하고, 이상 감지·분류·예측 모델을 설계·학습·검증합니다.
+• 신호 처리 파이프라인 구축 : 원시 센서 신호의 노이즈 제거, 특징 추출(FFT, STFT, mel-spectrogram 등), 데이터 증강 등 AI 학습에 최적화된 전처리 파이프라인을 개발합니다.
+• 현장 협업 및 도메인 내재화 : 현장 엔지니어 및 고객과 협업하며 실제 문제를 정의하고, 도메인 지식을 AI 솔루션 설계에 반영합니다.
+--REQUIREMENTS--
+• 관련 분야 2년 이상 7년 이하의 경력, 또는 이에 준하는 역량 보유자 (학력 무관)
+• PyTorch, TensorFlow 등 딥러닝 프레임워크를 실무 수준으로 활용할 수 있는 분
+• AI 모델의 설계·학습·검증·배포 전 과정을 경험하고 실제 문제 해결에 기여한 이력이 있는 분
+• 다양한 AI 도구와 최신 연구 트렌드를 적극적으로 탐색하며, 문제 해결의 범위와 영향력을 넓히는 것을 즐기는 분
+--PREFERRED--
+• Edge 환경 또는 임베디드 시스템에서의 AI 모델 경량화·배포 경험자 (TensorRT, ONNX, TFLite 등)
+• 실험실 단계를 넘어 실제 제품 또는 서비스로 AI를 출시한 경험자
+• 산업 안전, 설비 이상 감지, 예지 보전(Predictive Maintenance) 관련 프로젝트 경험자
+• 이상 탐지(Anomaly Detection), 고장 진단(Fault Diagnosis) 관련 논문을 구현하거나 적용해본 경험자
+
+=====ID:371739=====
+COMPANY: 디에스
+TITLE: AI 엔지니어(개발자)
+SKILLS: 
+ADDRESS: 인천 연수구 송도과학로84번길 24
+--MAIN_TASKS--
+ㆍ반도체 도메인의 비전 AI 알고리즘 및 딥러닝 모델 설계·구현·검증
+ㆍC#/WPF 기반 비전 소프트웨어의 실시간 멀티모델 추론 파이프라인 설계 및 최적화
+ㆍ연구·개발 성과의 특허 출원 및 학회·논문 발표, 기술 문서화
+ㆍ고전 영상처리와 딥러닝을 결합해 현장 변수에 강건한 알고리즘 개발 및 성능 개선
+ㆍ비전 검사를 넘어 에이전틱 AI 등 차세대 AI 기능으로의 솔루션 확장
+--REQUIREMENTS--
+ㆍ컴퓨터비전/컴퓨터공학/전자공학 또는 관련 전공 석사 학위 이상
+ㆍPython 기반 모델 개발과 C#/.NET 기반 소프트웨어 개발을 모두 수행할 수 있는 역량
+ㆍ해외출장에 결격사유가 없는 분
+--PREFERRED--
+ㆍ컴퓨터비전 관련 학술대회/저널 논문 게재 경험
+ㆍAnomaly Detection, Few-shot Learning, Semantic Segmentation 등 최신 비전 기법 적용 경험
+ㆍRule-Based 알고리즘 및 기하학적 측정에 대한 이해와 구현 경험
+ㆍHalcon/OpenCV 등 상용·오픈소스 영상처리 라이브러리 활용 경험
+ㆍ반도체·전장·디스플레이 등 산업용 비전 시스템/검사장비 구축·양산 적용 경험
+ㆍPyTorch 등 딥러닝 프레임워크로 모델 학습·추론을 직접 설계부터 구현까지 해 본 경험
+ㆍ실시간·저지연 추론 환경에서의 모델 경량화·최적화 경험
+
+=====ID:371755=====
+COMPANY: 두핸즈(품고)
+TITLE: Physical AI 엔지니어
+SKILLS: 
+ADDRESS: 서울 성동구 왕십리로 115, 헤이그라운드 서울숲점 G508,509
+--MAIN_TASKS--
+두핸즈는 물류 포장 자동화(Packaging Automation)를 목표로, 싱글암 및 양팔 로봇에 적용 가능한 Physical AI 모델과 Robot Action Policy를 연구·개발합니다. 본 포지션은 Hugging Face의 LeRobot 오픈소스 생태계를 기반으로, 포장 시나리오에 특화된 Vision-Action(VA) 모델과 모방학습(Imitation Learning) 기반 작업 학습 모델을 설계하고 개선하는 역할을 담당합니다.
+
+단순 연구 데모를 넘어, 실제 물류센터 환경에서 물체 인지  Pick  Wrapping  Box Insert  Box Push 로 이어지는 장기 시퀀스(Long-horizon Task)를 자율 수행하는 현장 적용형 Physical AI 시스템을 구현하는 것이 핵심 과제입니다.
+
+로봇 행동 모델(Action Policy) 설계 및 학습
+• 포장 5단계 시나리오에 특화된 Robot Action Policy 설계 및 학습
+• 단계별 스킬 정책(인지 · Pick · Wrapping · Insert · Push)을 정의하고, 하나의 연속 작업 흐름으로 연결하는 오케스트레이션 구조 설계
+• Imitation Learning, Behavior Cloning, Diffusion Policy, ACT(Action Chunking with Transformers) 기반 싱글암/양팔 로봇 행동 모델 설계 및 학습
+• Pi0Policy 기반 자연어 행동 모델(VLA 정책) 설계 및 학습
+
+멀티모달 데이터 파이프라인 구축 및 자산화
+• LeRobot 프레임워크 기반 시연 데이터 수집 · 정제 · 라벨링 및 LeRobotDataset 포맷의 멀티모달 데이터셋 구축
+• 데이터 품질 관리와 재현성 확보를 KPI로 하는 데이터 자산화 파이프라인 개발
+• RGB-D, 멀티뷰 카메라(전면 · 손목 · 상단), 로봇 관절 상태, 엔드이펙터 상태, 작업 결과 등 멀티모달 데이터 기반 정책 학습
+• LeRobot 외 타 오픈소스 프레임워크 기반 경험도 동등하게 인정
+
+시스템 구현 및 엔지니어링
+• 학습된 정책의 Inference 모듈 개발
+• Perception(물체 인지 · 파지점 추정), Sequencing, Control 시스템과의 안정적 연동 및 최적화
+
+성능 평가 및 Sim-to-Real 개선
+• 시뮬레이션 및 실제 로봇 환경에서 단계별 progress score 기반 성능 평가
+• 실환경 적용 시 발생하는 실패 케이스 분석 및 Sim-to-Real 격차 개선
+
+크로스오버 협업
+• 로봇 SW · 제어 · 하드웨어 엔지니어 및 PM과의 긴밀한 협업을 통해 현장 적용 가능한 수준의 Physical AI 시스템 완성
+--REQUIREMENTS--
+학력
+• 로봇공학, 컴퓨터공학, 인공지능 등 관련 전공 석사 학위 이상
+• 학사 학위 소지자도 LeRobot 프레임워크 활용 및 실로봇 조작 학습 분야에서 뚜렷한 프로젝트 실적 또는 포트폴리오가 있다면 지원 가능
+
+경력
+• 관련 분야 연구 및 개발 경력 2년 이상
+
+핵심 역량
+• Python 및 PyTorch 기반 머신러닝/딥러닝 모델 개발 및 최적화 경험
+• Imitation Learning, Behavior Cloning, Diffusion Policy, Transformer 기반 시퀀스 모델 중 하나 이상에 대한 깊은 이해 또는 직접 구현 경험
+• 로봇 조작(Manipulation), 로봇 러닝, 멀티모달 데이터 학습, 시뮬레이션 기반 학습 중 하나 이상의 프로젝트를 주도적으로 수행한 경험
+• 실제 로봇 또는 시뮬레이션 환경에서 모델 성능을 정량적으로 평가하고 한계를 분석하여 개선한 경험
+• 로봇 SW · 제어 · 하드웨어 엔지니어 및 PM 등 다양한 직군과 협업하여 현장 문제를 해결한 경험
+
+기술 스택
+• AI & 딥러닝: Python, PyTorch, LeRobot, Hugging Face
+• 로보틱스 & 시뮬레이션: ROS 2, NVIDIA Isaac Sim, Isaac Lab, MuJoCo
+• 컴퓨터 비전: OpenCV, Open3D
+• MLOps & 배포: Docker, Git, WandB, TensorRT, ONNX
+--PREFERRED--
+• Hugging Face LeRobot 생태계(데이터셋 기록, ACT/Diffusion Policy 학습, Hub 활용, 실로봇 배포) 실사용 경험
+ — 본 포지션의 핵심 우대 요건
+• SO-100/SO-101, ALOHA, Koch 등 LeRobot 지원 하드웨어로 pick-and-place 또는 멀티스텝 조작 정책을 직접 학습·배포한 경험
+• 피스피킹, 패킹, 팔레타이징/디팔레타이징 등 물류 로봇 태스크 경험, 또는 박스 인서트·컨베이어 연계 작업 경험
+• 천·필름·포장재 등 변형 물체 조작을 데이터 기반으로 다룬 경험 — 포장지 감기 단계와 직결
+• 장기 시퀀스 작업을 단계별 스킬로 분절하고 연결한 경험, 또는 멀티스텝 조작 정책 설계 경험
+• Isaac Sim/Lab, MuJoCo 등 물리 시뮬레이터 활용 및 Domain Randomization, Sim-to-Real 개선 경험
+• RGB-D, 2D/3D 비전, Pose Estimation, Grasp Planning 경험
+• 대규모 로봇 시연 데이터셋 구축·정제·품질 관리 파이프라인 개발 경험
+
+=====ID:372099=====
+COMPANY: 라텔앤드파트너즈
+TITLE: [Cre8orClub] AI 엔지니어
+SKILLS: 
+ADDRESS: 서울 중구 필동로 16
+--MAIN_TASKS--
+• 멀티모달 AI 검색 시스템 설계 및 개발 (텍스트/이미지/오디오/비디오)
+• 유사도 기반 크리에이터·콘텐츠 추천 시스템 개발
+• 임베딩 파이프라인 구축 및 벡터 검색 최적화
+• AI 모델 PoC 및 프로덕션 적용 (모델 검증, 검색 품질 개선 등)
+• 다른 개발 팀원들과 협업하여 프로덕트 성장 목표 달성
+--REQUIREMENTS--
+• AI/ML 신기술을 적극적으로 스터디하고 빠르게 적용해본 경험이 있는 분
+• LLM, 임베딩 모델 등 AI 모델을 활용한 서비스 또는 프로젝트 경험
+• 백엔드 개발 경험
+• 팀원과 적극적으로 소통하고, 기술 결정에 책임감을 갖는 분
+--PREFERRED--
+• 멀티모달 AI 모델(CLIP, SigLIP, CLAP, Gemini Embedding 등) 활용 경험이 있는 분
+• 추천 시스템 또는 유사도 기반 매칭 시스템 개발 경험
+• 벡터 DB(Qdrant, Pinecone 등) 또는 임베딩 기반 검색 시스템 구축 경험
+• AWS 인프라 경험
+• 스타트업 초기 멤버 또는 초기 제품 개발 경험
+
+=====ID:372470=====
+COMPANY: 씨메스로보틱스
+TITLE: Physical AI 엔지니어 (전문연구요원 가능)
+SKILLS: 
+ADDRESS: 서울 강남구 도산대로 318, 7층 1,2호 8층 1,2호
+--MAIN_TASKS--
+• 물류·제조 시나리오에 특화된 Robot Action Policy, Robot Foundation Model, World Model 설계 및 학습, 데이터 구축 및 품질 관리
+• 시연/실험 데이터 수집, 정제, 라벨링, 멀티모달 데이터셋 구성 및 학습 파이프라인 플랫폼 개발
+• VLA, Imitation Learning, Behavior Cloning, Diffusion Policy 기반 싱글암/양팔로봇 행동 모델 설계·학습
+• 학습된 모델의 Inference 모듈 개발 및 Perception, Planning, Control 시스템과의 연동
+• 시뮬레이션 및 실제 로봇 환경에서 모델 성능 평가, 실패 케이스 분석, Sim-to-Real 개선
+• RGB-D, 멀티뷰 카메라, 로봇 상태, 엔드이펙터 상태, 작업 결과 등 멀티모달 데이터 기반 모델 학습
+• 로봇 SW, 제어, 하드웨어, PM과 협업하여 현장 적용 가능한 Physical AI 시스템 구현
+--REQUIREMENTS--
+• 학력: 관련 전공 석사 이상
+• 경력: 무관 (신입 지원 가능)
+• Python 및 PyTorch/JAX 기반 ML/DL 모델 개발 경험이 있는 분
+• Imitation Learning, Reinforcement Learning, Diffusion Policy, Transformer 기반 시퀀스 모델 중 하나 이상의 이해 또는 구현 경험이 있는 분
+• 로봇 조작, 로봇 러닝, 멀티모달 학습, 시뮬레이션 기반 학습 중 하나 이상의 경험이 있는 분
+• 실제 로봇 또는 시뮬레이션 환경에서 모델 성능을 평가하고 개선한 경험이 있는 분
+• 로봇 SW, 제어, 하드웨어 등 여러 직군과 협업하여 문제를 능동적으로 해결할 수 있는 분
+--PREFERRED--
+• VLA, Robot Action Policy, Robot Foundation Model, World Model 연구·개발 경험이 있으신 분
+• 대규모 로봇 시연 데이터셋 구축, 정제, 학습 파이프라인 개발 경험이 있으신 분
+• 싱글암/양팔로봇 기반 조작 태스크 개발 또는 피스피킹, 패킹, 팔레타이징/디팔레타이징 등 물류·제조 로봇 태스크 경험이 있으신 분
+• Isaac Sim/Lab, MuJoCo, Gazebo 등 물리 시뮬레이터 활용 경험이 있으신 분
+• Domain Randomization, System Identification, Sim-to-Real 개선 경험이 있으신 분
+• RGB-D, 2D/3D 비전, Pose Estimation, Grasp Planning 경험이 있으신 분
+• AMR/AGV와 로봇암을 연계한 자동화 시스템 경험이 있으신 분
+
+=====ID:372990=====
+COMPANY: 한국딥러닝
+TITLE: AI 엔지니어 3년 이상(전문연구요원 포함)
+SKILLS: 
+ADDRESS: 서초구 강남대로89길 30
+--MAIN_TASKS--
+• VLM 및 Document AI 모델 고도화: VLM 모델의 내부 구조를 깊이 이해하고, KDL의 핵심 Vision AI 기술(OCR, Document Parser, KIE)에 맞춘 최적화된 파인튜닝, 모듈 결합 및 고도화를 주도하여 솔루션의 성능을 극한으로 끌어올립니다.
+• 모델 최적화 및 서빙 주도: ONNX, TensorRT, Quantization 등을 활용하여 Latency 및 메모리를 최적화하고, Triton Inference Server 등을 활용한 실시간 고성능 추론 엔진 구축 및 모듈형 API 개발을 담당합니다.
+• 고객사 도메인 맞춤 고도화: 고객사 도메인에 맞춘 데이터셋 분석 및 하이퍼파라미터 최적화를 통해 성능을 개선합니다.
+--REQUIREMENTS--
+1. Computer Vision 또는 Deep Learning 분야 실무/연구 경력 3년 이상.
+2. Vision-Language Model (VLM) 연구/개발 및 상용화 프로젝트 경험 (파인튜닝/모듈 결합 포함).
+3. VLM 모델의 내부 동작 원리 및 Document Understanding 구조에 대한 깊은 이해를 바탕으로, 기존 모델 구조의 성능을 극한으로 고도화해 본 경험이 있는 분.
+4. Deep Learning 프레임워크 (PyTorch) 능숙자, 대규모 이미지/텍스트 데이터 기반 모델링 경험.
+5. Vision Transformer(ViT), CNN, VLM 구조에 대한 깊은 이해를 보유하신 분.
+--PREFERRED--
+• TensorRT, ONNX 등을 적용하여 Inference 속도를 획기적으로 개선해 본 실무 경험.
+• SaaS 서비스 또는 상용 소프트웨어 라이프사이클 전반을 경험해 보신 분.
+• Qwen-VL, Donut 등 최신 VLM 또는 문서 이해에 특화된 모델을 다뤄본 경험.
+• 본인이 설계한 모델과 실험 결과를 논리적으로 설명하고 체계적으로 문서화할 수 있는 능력.
+
+=====ID:373941=====
+COMPANY: 텔레픽스
+TITLE: 3D Vision AI 엔지니어
+SKILLS: 
+ADDRESS: 영등포구 국제금융로8길 2, 18층
+--MAIN_TASKS--
+1. 위성 영상 기하보정 기술 연구
+• 위성 센서 모델(RPC 등) 분석 및 정밀 기하보정 알고리즘 연구
+• 정밀 지상기준점(GCP) 자동 추출 및 정합(Matching) 기술 연구
+• 위성 영상 간의 정밀 정합 및 정사 보정(Orthorectification) 기술 연구
+
+2. 위성 영상 기반 3D 재구성 (3D Reconstruction) 기술 연구
+• 멀티뷰 위성 영상을 활용한 Depth/Disparity 추정 및 고정밀 3D 모델 생성
+• NeRF, 3D Gaussian Splatting 등 최신 AI 기술을 활용한 지형·지물 복원 및 최적화
+• 대규모 공간 데이터 처리를 위한 3D 파이프라인 구축
+
+3. 비주얼 오도메트리 및 위치 추정 (Visual Odometry & Localization)
+• 연속 영상 기반 특징점 트래킹 및 카메라 모션(Trajectory) 추정 알고리즘 연구
+• 다양한 환경에서의 기하학적 일관성 확보 및 SLAM 알고리즘 연구
+• 시뮬레이션 환경을 통한 데이터 합성 및 위치 추정 모델 성능 검증
+--REQUIREMENTS--
+• 유관 경력 3년 이상이신 분
+• 전공 : Computer Vision, AI, Computer Science, 원격탐사, 공간정보공학 또는 관련 분야 전공
+• 기술 역량 : Python, PyTorch, TensorFlow 등 딥러닝 프레임워크 활용이 능숙하신 분
+• 도메인 지식 : 아래 항목 중 하나 이상의 핵심 개념을 이해하고 계신 분
+• Geometry : 에피폴라 기하학 (Epipolar Geometry). 좌표계 변환, 카메라 모델링
+• 3D Vision : MVS, SfM, Point Cloud 처리 또는 NeRF/3DGS
+• Naviagation : Visual Odometry, SLAM
+• 연구 역량 : 영어로 된 기술 논문을 읽고 구현하거나, 실험 결과를 논리적으로 문서화할 수 있는 분
+--PREFERRED--
+• 원격탐사 전문성 : 위성 영상의 특성(RPC, 센서 모델, 다중 분광 데이터)에 대한 이해도가 높으신 분
+• 오픈소스 활용 : COLMAP, OpenMVG, OpenCV, GDAL/Proj4 등 관련 라이브러리 사용 경험
+• 데이터셋 경험 : US3D, DFC 등 위성/항공 이미지 데이터셋 활용 프로젝트 수행 경험
+• 대회 참여 : 관련 분야 경진대회(Kaggle, DAC 등) 수상 또는 주요 컨퍼런스 논문 투고 경험 이력
+
+=====ID:374497=====
+COMPANY: 플래티어
+TITLE: [AI CX사업부문] AI 엔지니어
+SKILLS: 
+ADDRESS: 서울시 송파구 법원로9길 26  H Business Park D동 6층
+--MAIN_TASKS--
+• 텍스트·이미지 임베딩 모델의 학습·평가 및 벡터 검색·리랭킹 기반 검색 시스템 개발
+• 오픈소스 언어모델(Qwen, Gemma, Llama 등)을 활용한 분류, 개체 인식, 속성·키워드 추출 등 ML 태스크 설계 및 파인튜닝
+• 대규모 상품 데이터의 전처리·정규화 및 검색 인덱스 구축 파이프라인 개발·운영
+• VLM 기반 이미지 캡셔닝·속성 추출 등 멀티모달 데이터 처리 및 이미지 기반 검색·추천 기능 개발
+• 검색·추천 품질에 대한 정량 평가 체계(오프라인 평가셋, 자동 평가 파이프라인) 구축 및 운영
+• 온프레미스 등 다양한 고객 환경을 위한 자체 모델 서빙·경량화(양자화, LoRA 등) 및 상용 API 대체 검증
+--REQUIREMENTS--
+• 컴퓨터공학, 인공지능, 통계학 등 관련 전공 또는 3년 이상의 관련 업무 경력 보유자
+• 영문 기술 문서 독해 가능자
+--PREFERRED--
+• CLIP 계열 등 멀티모달 임베딩 또는 VLM 활용 서비스 개발 경험
+• vLLM 등 GPU 서버 환경에서의 오픈소스 모델 서빙·최적화 경험
+• 상용 LLM API를 자체 모델로 전환·검증한 경험
+• 검색/추천 시스템의 오프라인·온라인(A/B) 평가 체계 구축 경험
+• 커머스 도메인 데이터(상품, 리뷰 등) 처리 경험
+
+=====ID:375147=====
+COMPANY: 디아이랩
+TITLE: 기후환경 데이터 분석·AI 엔지니어
+SKILLS: 
+ADDRESS: 경기도 고양시 덕양구 청초로 66, 덕은리버워크 B동
+--MAIN_TASKS--
+• 이상기후로 인한 산업의 다양한 기후 리스크 문제를 데이터 기반으로 정의하고 분석합니다.
+• 기상관측, 위성, 레이더, 수치모델, IoT센서 등 다양한 기후환경 데이터를 분석하고 활용합니다.
+• 데이터 특성과 도메인 지식을 기반으로 AI·머신러닝 적용 가능성을 검토하고 모델을 개발합니다.
+• 분석 및 AI 모델을 실제 서비스에 적용하기 위한 데이터 처리 및 추론 엔진을 개발합니다.
+--REQUIREMENTS--
+• 기후위기 문제 해결에 대한 관심이 있는 분
+• 대기·기후·환경 관련 분야를 전공했거나 이에 준하는 실무 경험이 있는 분
+• 데이터를 기반으로 문제를 정의하고 분석 결과를 도출한 경험이 있는 분
+• AI·머신러닝 모델 개발 프로젝트를 직접 수행한 경험이 있는 분
+• 새로운 기술을 학습하고 실제 도메인 문제에 적용하는 데 관심이 있는 분
+• 다양한 직무의 구성원과 원활하게 협업하고, 기술적·도메인적 내용을 상대방의 관점에 맞게 명확하게 설명할 수 있는 분
+• 프로젝트의 목표와 진행 상황, 분석 결과 및 이슈를 적극적으로 공유하고 커뮤니케이션할 수 있는 분
+--PREFERRED--
+• 대기·기후·환경 분야 석사학위 또는 이에 준하는 기후환경 분야 연구 경험이 있는 분
+• 주어진 요구사항을 수행하는 것을 넘어, 문제를 정의하고 데이터 분석부터 해결 방법 도출까지 프로젝트의 주요 과정을 주도한 경험이 있는 분
+• 기상관측, 수치예보, 위성, 레이더, IoT 센서 등 다양한 기후환경 데이터를 활용한 경험이 있는 분
+• 고객 또는 외부 협력기관의 요구사항을 이해하고, 이를 데이터 분석이나 기술적 문제로 구체화한 경험이 있는 분
+• Git, Linux, Docker 등 실제 개발 및 협업 환경에 익숙한 분
+• MLOps 또는 클라우드 환경 경험이 있는 분
+
+=====ID:375149=====
+COMPANY: 디아이랩
+TITLE: 기후환경 데이터 분석·AI 엔지니어(3년 이상)
+SKILLS: 
+ADDRESS: 경기도 고양시 덕양구 청초로 66, 덕은리버워크 B동
+--MAIN_TASKS--
+• 이상기후로 인한 산업의 다양한 기후 리스크 문제를 데이터 기반으로 정의하고 분석합니다.
+• 기상관측, 위성, 레이더, 수치모델, IoT센서 등 다양한 기후환경 데이터를 분석하고 활용합니다.
+• 데이터 특성과 도메인 지식을 기반으로 AI·머신러닝 적용 가능성을 검토하고 모델을 개발합니다.
+• 분석 및 AI 모델을 실제 서비스에 적용하기 위한 데이터 처리 및 추론 엔진을 개발합니다.
+--REQUIREMENTS--
+• 기후위기 문제 해결에 대한 관심이 있는 분
+• 대기·기후·환경 관련 분야를 전공했거나 이에 준하는 실무 경험이 있는 분
+• 데이터를 기반으로 문제를 정의하고 분석 결과를 도출한 경험이 있는 분
+• AI·머신러닝 모델 개발 프로젝트를 직접 수행한 경험이 있는 분
+• 새로운 기술을 학습하고 실제 도메인 문제에 적용하는 데 관심이 있는 분
+• 다양한 직무의 구성원과 원활하게 협업하고, 기술적·도메인적 내용을 상대방의 관점에 맞게 명확하게 설명할 수 있는 분
+• 프로젝트의 목표와 진행 상황, 분석 결과 및 이슈를 적극적으로 공유하고 커뮤니케이션할 수 있는 분
+--PREFERRED--
+• 대기·기후·환경 분야 석사학위 또는 이에 준하는 기후환경 분야 연구 경험이 있는 분
+• 주어진 요구사항을 수행하는 것을 넘어, 문제를 정의하고 데이터 분석부터 해결 방법 도출까지 프로젝트의 주요 과정을 주도한 경험이 있는 분
+• 기상관측, 수치예보, 위성, 레이더, IoT 센서 등 다양한 기후환경 데이터를 활용한 경험이 있는 분
+• 고객 또는 외부 협력기관의 요구사항을 이해하고, 이를 데이터 분석이나 기술적 문제로 구체화한 경험이 있는 분
+• Git, Linux, Docker 등 실제 개발 및 협업 환경에 익숙한 분
+• MLOps 또는 클라우드 환경 경험이 있는 분
+
+=====ID:375845=====
+COMPANY: 링크알파(LinqAlpha)
+TITLE: Applied AI Researcher (LLM)
+SKILLS: 
+ADDRESS: 서울 서초구 강남대로51길 1, 11층
+--MAIN_TASKS--
+• 연구 어젠다를 정의하고 우선순위를 정합니다. 풀어야 할 문제를 발굴해, 가설 수립부터 실험, 발표, 제품 반영까지 이어지는 과정을 책임지고 이끕니다.
+• 금융 리서치 에이전트의 충실성과 근거성을 연구합니다. 환각을 억제하고, 인용이 실제 근거를 지지하는지(citation fidelity), 날짜와 기준 시점, 수치가 뒤바뀌거나 왜곡되지 않았는지, 출처 귀속이 정확한지를 정량적으로 다룹니다.
+• 에이전트 출력 품질을 측정하는 평가 방법론을 설계합니다. LLM을 평가자로 쓸 때의 편향을 통제하고, 복합적인 판단을 검증 가능한 단위로 분해해 평가하며, 재현 가능한 벤치마크와 회귀 게이트로 품질 저하를 배포 전에 막습니다.
+• 콜 트랜스크립트, 공시, 뉴스 같은 비정형 금융 텍스트에서 검색과 멀티홉 추론, 수치 추론 문제를 연구합니다. 장문 문서에 흩어진 근거를 모아 정확한 답으로 잇는 일을 다룹니다.
+• 공개할 수 있는 결과는 arXiv 프리프린트나 관련 학회, 금융·퀀트 분야 학술지로 정리해 발표합니다. 회사로서도 초기 외부 연구 발표 중 하나가 될 수 있어, 무엇을 어디에 낼지부터 함께 정합니다.
+• 연구가 실제 제품 품질로 이어지는지 끝까지 확인합니다. 새 평가 방법과 가드레일이 제품의 충실성과 정확성 개선으로 연결되는지 직접 점검합니다.
+• 가설을 빠르게 검증할 연구용 프로토타입을 구현합니다. 평가 인프라와 실험 코드는 직접 만들고, 제품화가 필요한 부분은 엔지니어링 팀과 함께 안정적인 기능으로 옮깁니다.
+• 고객 데이터와 라이선스 데이터, 내부 로그를 다룰 때 공개 가능 범위와 익명화, 재현성, 보안 제약을 함께 설계합니다.
+--REQUIREMENTS--
+• 머신러닝과 LLM의 기초가 탄탄한 분. 단순 API 사용을 넘어, LLM의 동작 원리와 실패 양상(환각, 근거 이탈 등)을 구조적으로 설명할 수 있어야 합니다.
+• 정량 평가를 설계할 수 있는 분. "좋아 보인다"가 아니라 "어떤 지표로 무엇이 얼마나 나아졌는가"로 말하는 사람을 찾습니다.
+• Python에 능숙하고, 논문의 핵심 기법을 직접 구현해 실제 문제에 적용하며, 복잡한 실험을 재현 가능한 코드로 돌릴 수 있는 분.
+• 노이즈가 많은 실제 데이터, 정형과 비정형이 섞인 데이터를 직접 다뤄 본 분. 신호와 노이즈를 구분하고, 그럴듯한 결과를 의심하며 사후 합리화를 경계합니다.
+• 연구 결과를 엔지니어와 비기술 담당자 모두에게 명료하게 설명할 수 있는 분.
+--PREFERRED--
+• NeurIPS, ICML, ICLR, ACL, EMNLP 등 관련 학회나 워크숍에서 발표한 경험.
+• 금융, 퀀트, 금융 텍스트 도메인에서 연구하거나 일해 본 경험. 콜 트랜스크립트와 공시, 장문 금융 문서를 다뤄 본 경험.
+• 검색 증강 생성(RAG), 검색 시스템, 멀티홉 추론을 연구하거나 프로덕션 수준으로 구현해 본 경험.
+• LLM 평가와 LLM-as-a-judge, 환각 탐지, 사실 일관성(factual consistency)을 직접 다뤄 본 경험.
+• 비정형 텍스트에서 정량 신호를 추출하는 시그널 리서치 경험. 백테스트의 함정(미래 정보 참조, 생존 편향, 과적합)을 알고 일해 본 분.
+• 통계적 엄밀성을 갖춘 분. 가설 검정, 다중 검정 보정, 표본 외 검증, 과적합 같은 함정을 알고 피해 갑니다.
+• 정보 추출(개체명·티커 인식), 텍스트 임베딩, 도메인 적응과 파인튜닝(DAPT, SFT, LoRA) 같은 NLP 기법을 적용해 본 경험.
+• 에이전트 프레임워크를 써 보거나 도구 호출 루프를 직접 설계해 본 경험.
+• 오픈소스나 재현 가능한 연구 코드를 공개해 본 경험.
+• 석사 학위가 있거나 그에 준하는 연구 트랙레코드를 갖춘 분. 학위 자체보다 직접 끌고 간 연구의 깊이를 봅니다. 머신러닝이나 자연어처리(NLP), 인접 정량 분야에서 주저자 논문이나 그에 준하는 성과가 있으면 됩니다.
+• Claude Code, Cursor 같은 코딩 에이전트를 활용해 연구와 실험 속도를 높여 본 경험.
+
+[이런 분이면 잘 맞습니다!]
+• 발표 자체보다, 연구가 실제 제품 임팩트로 이어지는 데서 보람을 느끼는 분.
+• 지적으로 정직한 분. 틀렸을 때 솔직하게 인정하고, 자기 결과부터 의심하며, 한 번의 행운을 신호로 착각하지 않는 분.
+• 0에서 1을 만드는 일을 즐기는 분. 정해진 연구 어젠다가 없는 상태에서 무엇을 연구할지 스스로 정하는 일에 설레는 분.
+• 금융과 시장에 호기심이 있는 분. 숫자 뒤에 있는 사람과 그 의사결정이 궁금한 분.
+• 자기 연구를 끝까지 책임지는 분. 가설부터 제품 반영까지 직접 챙깁니다.
+
+=====ID:375857=====
+COMPANY: 링크알파(LinqAlpha)
+TITLE: Applied AI Engineer (Search & Integration)
+SKILLS: 
+ADDRESS: 서울 서초구 강남대로51길 1, 11층
+--MAIN_TASKS--
+• API에서 출발해 AI 서비스(Search, Chat, Analytics)를 거쳐 그 너머의 데이터까지, 제품을 E2E(끝에서 끝까지) 관점으로 바라보며 유지·최적화합니다.
+• Core Product를 API화합니다. 내부 Skill·도구 시스템을 고도화하고 외부에서 쓸 수 있는 형태로 만듭니다.
+• 고객사 요구에 맞춰 Core Product 위에 R&D해 새로운 기능을 제공합니다. (예: Quant Analytics, Portfolio Skill 등)
+• AI 서비스와 데이터 사이의 거리를 좁힙니다. 분석 제품에 맞는 형태로 데이터 레이어를 근본적으로 개선합니다.
+• 프롬프트·도구·에이전트 워크플로를 설계하고, 외부 시스템·API 연동과 백엔드까지 직접 구현합니다.
+• 코딩 에이전트를 적극 활용해 개발합니다.
+--REQUIREMENTS--
+• Python 또는 TypeScript로 백엔드를 직접 만들 수 있는 분.
+• 하나의 기능에 머무르지 않고 API -＞ AI 서비스 -＞ 데이터까지 시스템 전체를 가로지르며 이해하고 책임지는 데 익숙한 분.
+• 직접 실험해보고 데이터로 확인하는 방식에 익숙한 분.
+• 실험에서 그치지 않고 실제로 동작하는 시스템까지 만들어본 분.
+• LLM·에이전트를 다뤄봤거나, 빠르게 익혀 적용할 수 있는 분.
+• 모호한 요구를 스스로 정리하고 빠르게 만들어보는 추진력이 있는 분.
+• Claude Code, Cursor 같은 코딩 에이전트를 깊이 써본 분.
+--PREFERRED--
+• 금융·시장에 대한 관심. 데이터를 들여다보는 걸 즐기는 분.
+• LLM 앱·에이전트를 직접 만들어본 경험, 프롬프트나 모델 API를 써본 경험.
+• 여러 시스템(API·서비스·데이터)을 연결해 E2E로 책임져본 경험.
+• 평가·모니터링 체계를 만들어본 경험.
+• 외부 시스템 연동, Connector, 데이터 파이프라인 경험.
+• 통계·데이터 분석이나 NLP·ML 경험.
+• AWS, Azure, GCP 같은 클라우드 실무 경험.
+
+=====ID:376018=====
+COMPANY: 엔닷라이트
+TITLE: AI 엔지니어 (3D Graphics)
+SKILLS: 
+ADDRESS: 경기도 성남시 분당구 성남대로 331번길 8, 킨스타워 1802호
+--MAIN_TASKS--
+• 3D Generative AI 모델(Text-to-3D, Image-to-3D) 연구 및 개발
+• SimReady Asset 생성 연구 및 개발
+• 생성 모델 파인튜닝 및 성능 최적화
+• 생성된 3D 데이터 품질 검증 및 후처리 자동화
+--REQUIREMENTS--
+• 2년 이상의 AI 관련 개발 경력 (또는 관련 분야 석사 학위)
+• Generative AI(Text-to-3D, Image-to-3D 등) 연구 또는 개발 경험
+• 3D Graphics 도메인 지식 (렌더링 파이프라인, 좌표계, 3D 데이터에 대한 이해 등)
+• PyTorch 기반 딥러닝 모델 구현, 학습 및 파인튜닝 경험
+--PREFERRED--
+• 3D Reconstruction / 3D Vision 프로젝트 경험
+• SimReady 데이터 관련 이해
+• 대규모 3D 데이터셋 구축 및 전처리 경험
+• AI 분야 논문 게재 또는 벤치마크 리더보드 경험
+
+=====ID:376149=====
+COMPANY: 헥토
+TITLE: Applied AI Engineer 8년 이상
+SKILLS: 
+ADDRESS: 서울특별시 강남구 테헤란로 223
+--MAIN_TASKS--
+• 다양한 비즈니스 도메인별 문제를 정의하고, ML/DL 모델을 설계·검증하는 전 과정을 주도
+• 국내외 오픈소스·상용 LLM의 체계적인 벤치마크 평가 수행 (멀티모달·Vision 기술 연계 포함)
+• LLM·멀티모달 기반 핵심 모델의 엔터프라이즈 솔루션화 및 API 패키징
+• 데이터 분석 인사이트를 기반으로 기술 제안서 작성 및 프로젝트 마일스톤 관리
+• 데이터 엔지니어, 인프라 조직 및 비즈니스 유관 부서와 협업하여 확장 가능한 AI API 플랫폼 아키텍처와 기술 표준을 설계
+• 모델 성능 모니터링, 데이터 변화에 따른 재학습 및 데이터 플라이휠 구축을 통한 안정적인 솔루션 운영
+--REQUIREMENTS--
+• Python 기반 데이터 분석, 머신러닝 및 딥러닝(NLP/LLM 중심) 모델링 실무 경험 5년 이상 (Computer Vision 경험 우대)
+• PyTorch 기반 딥러닝 프레임워크를 활용한 최신 SOTA 알고리즘 커스텀 및 코어 아키텍처 수정·최적화 경험
+• 오픈소스 LLM을 비롯한 다양한 AI 모델의 인프라 연동, 서빙 최적화(vLLM, Triton 등 활용) 및 엔터프라이즈 솔루션화 실무 경험
+• 피처 설계 ＞ 모델 학습 ＞ 성능 평가 ＞ 프로덕션 배포까지 End-to-End 개발 경험, 비즈니스 지표와 연계한 평가 설계 능력
+• 데이터 분석 및 모델링 결과를 문서, 테크니컬 리포트, 기술 제안서 형태로 논리적으로 정리하고 설명할 수 있는 역량
+• 모호한 비즈니스 문제를 명확한 기술 프레임으로 정의하고, 다양한 직군과의 협업을 이끄는 논리적 커뮤니케이션 역량
+--PREFERRED--
+• 대규모 트랜잭션, 사용자 행동 로그 및 불균형 데이터 처리와 비즈니스 목적에 맞는 정교한 평가지표 설계 경험이 있으신 분
+• 온라인/오프라인 실험(A/B 테스트) 설계, 시뮬레이션 및 데이터 기반의 서비스 인사이트 도출 경험이 있으신 분
+• 데이터/인프라 유관 부서와의 원활한 협업을 위한 MLOps(MLflow, Airflow 등) 및 컨테이너(K8s) 환경에 대한 높은 이해도가 있으신 분
+• RFP 분석, 국가 R&D 과제 계획서 작성 및 대형 프로젝트 테크 리딩을 주도적으로 수행한 경험이 있으신 분
+• AI 분야 논문 게재 또는 글로벌 오픈소스 프로젝트 기여 경험이 있으신 분
+
+=====ID:376687=====
+COMPANY: 데이터드리븐
+TITLE: AI 엔지니어
+SKILLS: 
+ADDRESS: 서울 관악구 봉천로 456, 7층
+--MAIN_TASKS--
+[주요업무]
+이 포지션의 핵심 미션은 아이디어를 빠르게 제품과 파이프라인으로 만드는 것입니다.
+
+• LLM 기반 목업·프로토타입 구현, 채점·평가 파이프라인의 신규 기능 구축
+• 신규 아이디어에 대한 PoC(Proof of Concept) 선행 실행
+• 연구·개발·운영에 필요한 내부 툴·유틸리티 제작, 반복 작업 자동화
+• API 연동·데이터 흐름 연결 등 파이프라인 glue 작업
+• 리서처가 검증한 모델·프롬프트 개선을 실제 파이프라인에 반영
+• 빠른 프로토타이핑과 안정적 운영을 잇는 내부 개발 기반 강화
+
+[합류 후 첫 분기]
+첫 분기에는 현재 반복 수작업이 많은 채점 검증 또는 운영 흐름 하나를 골라 내부 툴로 자동화하고, 신규 채점 전략 또는 AI 조교 관련 아이디어 1개를 PoC로 구현해 실제 데이터로 먼저 검증하는 일부터 시작하게 됩니다. 이후 리서처와 협업해 검증된 개선안을 운영 파이프라인에 반영하는 경험까지 이어가게 됩니다.
+--REQUIREMENTS--
+• LLM 활용 기본기 — LLM API를 이용한 애플리케이션·파이프라인 구현 경험 또는 이에 준하는 이해
+• 동작하는 결과물을 직접 만들어 낼 수 있는 구현 능력
+• 불완전한 요구사항 속에서도 빠르게 시제품을 만들어 검증하는 추진력
+• 기획자·도메인 전문가 등 다른 직군과 협업하며 문제를 함께 풀어가는 태도
+• 모호한 문제를 구조로 분해하고 우선순위를 세우는 능력
+
+신입과 주니어도 환영합니다. 경력의 길이보다 기본기, 배우는 속도, 끝까지 만들어 내는 힘을 더 중요하게 봅니다.
+--PREFERRED--
+[우대사항]
+• Python 실무 능숙
+• LLM 애플리케이션·파이프라인 구축 실무 경험
+• 프롬프트 엔지니어링, RAG, structured output 등 LLM 응용 패턴 경험
+• 평가 · 채점 · 교육(EdTech) 도메인 경험
+• 클라우드·컨테이너 환경 경험 (AWS/GCP, Docker 등)
+• 여러 도구·API를 빠르게 조합해 본 사이드 프로젝트, 해커톤 경험
+
+[이런 분과 잘 맞습니다]
+• 가설을 빨리 세우고, 빠르게 목업을 만들어 검증하는 흐름을 즐기는 분
+• 불완전한 요구사항 속에서도 제품적으로 필요한 핵심을 먼저 구현할 수 있는 분
+• 낯선 코드베이스나 툴에도 빠르게 적응하고, 필요하면 직무 경계를 넘어 문제를 끝까지 푸는 분
+
+=====ID:376871=====
+COMPANY: 한국딥러닝
+TITLE: AI 엔지니어 7년 이상[전문연구요원 포함]
+SKILLS: 
+ADDRESS: 서초구 강남대로89길 30
+--MAIN_TASKS--
+• 기술 로드맵 수립 및 리딩: KDL의 Document AI 기술 로드맵을 수립하고 리딩하며, 문명 단위의 정보 인식·해석·운영 구조를 혁신하는 메가 AI 소프트웨어 기업 2으로의 성장을 위한 선행 연구를 주도합니다.
+• VLM 아키텍처 혁신 및 설계 리딩: Vision-Language Model (VLM) 및 Document Understanding 아키텍처에 대한 깊은 이해를 바탕으로, KDL에 최적화된 독자적인 모델 구조를 제안하고, 대규모 학습/서빙 파이프라인을 리딩합니다.
+• R&D 및 엔지니어 멘토링: 주니어/미드 레벨 엔지니어의 기술적 성장을 돕고, 클린 코드/논리적 사고 중심의 개발 문화를 리딩합니다.
+• 기술 심층 분석 및 표준화: 신규 AI 기술 도입을 검토하고 사내 기술 표준을 정립합니다.
+--REQUIREMENTS--
+• Computer Vision, VLM 분야 실무/연구 경력 7년 이상 및 팀 리딩 또는 프로젝트 리딩 경험.
+• Vision-Language Model (VLM) 및 Document Understanding 아키텍처에 대한 근본적인 이해를 바탕으로, 새로운 구조를 제안하고 검증해 본 경험.
+• 대규모 이미지/텍스트 데이터 기반 모델링 및 학습 최적화(Infra 포함) 경험.
+• 논리적 사고와 뛰어난 문서화 능력을 보유하신 분.
+--PREFERRED--
+• Document Understanding/VLM 아키텍처의 혁신적인 구조를 설계하고 상용화까지 성공시킨 경험.
+• 특허 출원 경험 (Document AI, Vision-Language Model 등 KDL 핵심 기술 분야).
+• GPU 인프라 구축 및 운영 경험.
+• 다수의 AI 프로젝트를 리드하고 성공적으로 상용화(SaaS 포함)한 경험.
+
+=====ID:377049=====
+COMPANY: 네오와이즈
+TITLE: AI 엔지니어
+SKILLS: 
+ADDRESS: 경기도 성남시 수정구 대왕판교로815, 745호
+--MAIN_TASKS--
+강점에 따라 아래 중 한 축을 주도하고 나머지에 기여합니다.
+
+· 자율비행 인지·제어 — 장애물 회피, GPS-denied 항법, 센서퓨전, 실기체 검증 등
+· 시뮬레이션 환경 —시뮬레이터 개발, 3D 실사 지형 생성, Edge-case 학습 데이터 시뮬레이터 구축 등
+· 영상·비전 AI — 탐지·추적 모델 제품 적용, 저조도 화질 복원, 엣지 디바이스 경량화 등
+--REQUIREMENTS--
+· 관련 개발 경력 5년 이상
+· C++ 또는 Python 중 하나 이상 능숙
+· 좌표계·변환 등 기본 수학기, 실시간/실험 시스템에 대한 이해
+· Git 기반 등 협업 및 설계·실험을 기록으로 남기는 습관
+--PREFERRED--
+· 제품 또는 과제를 끝까지 완성해 본 경험
+· LLM 응용 경험 (에이전트·RAG, 자연어 기반 제어 등)
+· 팀이 쓸 도구·파이프라인·API를 직접 만들어 본 경험
+· 해커톤 수상, 오픈소스 기여 등 빠르게 많이 만들어 본 기록
+· 국방·항공 등 고신뢰 도메인 경험
+
+=====ID:377300=====
+COMPANY: 피에프씨테크놀로지스
+TITLE: Product Engineer (프로덕트 엔지니어) - Applied AI Team
+SKILLS: 
+ADDRESS: 서울 서초구 서초대로50길 35, 3~7층 (서초동, 근정빌딩)
+--MAIN_TASKS--
+합류하면 이런 일을 해요
+• 해결해야 할 비즈니스 문제를 이해하고, 범용적 사용성과 확장성을 고려해 기능 요건을 구체화하고 설계·기획해요.
+• AI 하네스를 활용해 AIRPACK 제품군의 기능을 빠르게 개발·배포하고, 안정적으로 운영해요.
+• 대규모 트래픽과 방대한 여신 데이터를 리소스 효율적으로 처리하는 기능을 설계·개발하고, 성능과 비용 효율을 직접 검증해요.
+• 운영 중인 기능의 안정성을 모니터링하고, 장애나 이슈에 신속하게 대응하며 재발을 방지해요.
+• 신규 고객사의 도입·연동 과정에서 요건을 빠르게 반영하고 검증을 지원하며, 필요할 때는 고객사와 직접 소통해 현장에서 문제를 해결해요.
+--REQUIREMENTS--
+저희는 이런 분을 찾고 있어요
+• 소프트웨어 엔지니어링 경력 2년 이상으로, 서비스 기능을 설계·개발부터 배포까지 직접 담당해 본 경험이 있는 분
+• 해결할 비즈니스 문제를 이해해 요건을 구체화하고, 범용적 사용성과 확장성을 고려해 서비스를 설계·기획해 본 경험이 있는 분
+• 대규모 트래픽 또는 대용량 데이터를 다루며, 리소스 효율성을 고려한 기능을 설계·개발하고 검증해 본 경험이 있는 분
+• 문제 정의부터 배포까지 전 과정을 소유하며 결과에 책임져 본 경험이 있는 분
+• AI 하네스와 루프 엔지니어링으로 에이전틱 개발 워크플로우를 직접 설계·구성해 본 경험이 있는 분
+
+문제를 정의하고 끝까지 소유해 해결해 온 분이라면 위 요건과 정확히 일치하지 않더라도 지원 가능합니다!
+--PREFERRED--
+이런 경험을 가진 분이면 더 좋아요
+• Python·FastAPI 기반 백엔드와 Next.js·React·TypeScript 기반 프론트엔드를 함께 다루며, MySQL과 Docker 환경에• 서 서비스를 개발·운영해 본 경험이 있는 분
+• 핀테크·신용평가·금융 데이터 등 금융 도메인 경험이 있는 분
+• 신용평가·리스크 도메인의 머신러닝 모델을 폭넓게 이해하고, 모델 서빙·추론 최적화나 실시간 스코어링·의사결정 시스템을 운영해 본 경험이 있는 분
+• 에이전트·툴 콜링, human-in-the-loop 등 에이전틱 애플리케이션을 설계하고, 신뢰성이 중요한 환경에서 LLM 기능을 프로덕션에 적용해 본 경험이 있는 분
+• 해외 금융 고객사를 포함한 B2B 제품의 도입·납품·고객 대응 경험이 있거나, 영어 커뮤니케이션이 가능한 분
+

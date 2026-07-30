@@ -1,0 +1,477 @@
+{
+  "message": "포지션 리스트가 조회되었습니다.",
+  "status": 200,
+  "code": "P004",
+  "result": {
+    "totalCount": 367,
+    "page": 1,
+    "keyword": "생성형AI",
+    "keywordType": "company",
+    "positions": [
+      {
+        "id": 54576019,
+        "jobCategory": "인공지능/머신러닝",
+        "logo": "https://cdn.jumpit.co.kr/images/jnyoon_106/20252816142827733_189_189.png",
+        "imagePath": "https://cdn.jumpit.co.kr/images/company/3038155460/20252428222421332/sabbfr_17w1-ya7cq3_workenv-bg.jpg",
+        "title": "LLM Developer",
+        "companyName": "씨어스테크놀로지",
+        "techStacks": [
+          "AWS",
+          "MachineLearning",
+          "AI/인공지능",
+          "GCP",
+          "AZURE",
+          "NLP"
+        ],
+        "viewCount": 0,
+        "newcomer": false,
+        "minCareer": 5,
+        "maxCareer": 20,
+        "locations": [
+          "경기 성남시 분당구"
+        ],
+        "alwaysOpen": false,
+        "closedAt": "2026-08-27T23:59:59",
+        "serialNumber": "3038155460",
+        "encodedSerialNumber": "MzAzODE1NTQ2MA==",
+        "celebration": 50,
+        "scraped": false,
+        "applied": false
+      },
+      {
+        "id": 54576008,
+        "jobCategory": "devops/시스템 엔지니어",
+        "logo": "https://cdn.jumpit.co.kr/images/jnyoon_106/20252816142827733_189_189.png",
+        "imagePath": "https://cdn.jumpit.co.kr/images/company/3038155460/20252428222421332/sabbfr_17w1-ya7cq3_workenv-bg.jpg",
+        "title": "MLOps Engineer",
+        "companyName": "씨어스테크놀로지",
+        "techStacks": [
+          "Kubernetes",
+          "Python",
+          "DeepLearning",
+          "MachineLearning",
+          "AI/인공지능",
+          "Airflow",
+          "Kubeflow"
+        ],
+        "viewCount": 0,
+        "newcomer": false,
+        "minCareer": 5,
+        "maxCareer": 20,
+        "locations": [
+          "경기 성남시 분당구"
+        ],
+        "alwaysOpen": false,
+        "closedAt": "2026-08-27T23:59:59",
+        "serialNumber": "3038155460",
+        "encodedSerialNumber": "MzAzODE1NTQ2MA==",
+        "celebration": 50,
+        "scraped": false,
+        "applied": false
+      },
+      {
+        "id": 54575941,
+        "jobCategory": "빅데이터 엔지니어",
+        "logo": "https://cdn.jumpit.co.kr/images/jnyoon_106/20252816142827733_189_189.png",
+        "imagePath": "https://cdn.jumpit.co.kr/images/company/3038155460/20252428222421332/sabbfr_17w1-ya7cq3_workenv-bg.jpg",
+        "title": "Data Engineer",
+        "companyName": "씨어스테크놀로지",
+        "techStacks": [
+          "Flask",
+          "Pandas",
+          "Python",
+          "MachineLearning",
+          "AI/인공지능",
+          "SQL",
+          "FastAPI",
+          "PySpark"
+        ],
+        "viewCount": 0,
+        "newcomer": false,
+        "minCareer": 3,
+        "maxCareer": 20,
+        "locations": [
+          "경기 성남시 분당구"
+        ],
+        "alwaysOpen": false,
+        "closedAt": "2026-08-27T23:59:59",
+        "serialNumber": "3038155460",
+        "encodedSerialNumber": "MzAzODE1NTQ2MA==",
+        "celebration": 50,
+        "scraped": false,
+        "applied": false
+      },
+      {
+        "id": 54584467,
+        "jobCategory": "HW/임베디드",
+        "logo": "https://cdn.jumpit.co.kr/lg/images/jnyoon_106/20250113150113547_189_189.webp",
+        "imagePath": "https://cdn.jumpit.co.kr/lg/images/320212/20255615165626133/profile-image.webp",
+        "title": "제어팀 FW개발",
+        "companyName": "제이브이엠",
+        "techStacks": [
+          "Embedded",
+          "MCU"
+        ],
+        "viewCount": 0,
+        "newcomer": false,
+        "minCareer": 3,
+        "maxCareer": 20,
+        "locations": [
+          "대구"
+        ],
+        "alwaysOpen": false,
+        "closedAt": "2026-08-27T23:59:59",
+        "serialNumber": "5038131016",
+        "encodedSerialNumber": "NTAzODEzMTAxNg==",
+        "celebration": 50,
+        "scraped": false,
+        "applied": false
+      },
+      {
+        "id": 54576032,
+        "jobCategory": "인공지능/머신러닝",
+        "logo": "https://cdn.jumpit.co.kr/images/jnyoon_106/20252816142827733_189_189.png",
+        "imagePath": "https://cdn.jumpit.co.kr/images/company/3038155460/20252428222421332/sabbfr_17w1-ya7cq3_workenv-bg.jpg",
+        "title": "AI Developer/Researcher",
+        "companyName": "씨어스테크놀로지",
+        "techStacks": [
+          "Python",
+          "DeepLearning",
+          "MachineLearning",
+          "AI/인공지능"
+        ],
+        "viewCount": 0,
+        "newcomer": false,
+        "minCareer": 5,
+        "maxCareer": 20,
+        "locations": [
+          "경기 성남시 분당구"
+        ],
+        "alwaysOpen": false,
+        "closedAt": "2026-08-27T23:59:59",
+        "serialNumber": "3038155460",
+        "encodedSerialNumber": "MzAzODE1NTQ2MA==",
+        "celebration": 50,
+        "scraped": false,
+        "applied": false
+      },
+      {
+        "id": 54588315,
+        "jobCategory": "HW/임베디드",
+        "logo": "https://cdn.jumpit.co.kr/lg/images/syyun_26773/20242405092408555_300_300.webp",
+        "imagePath": "https://cdn.jumpit.co.kr/lg/images/jnyoon_106/20250114110128540_567_378.webp",
+        "title": "[NPU]RTL Design Engineer",
+        "companyName": "오픈엣지테크놀로지",
+        "techStacks": [
+          "C",
+          "Python",
+          "Verilog"
+        ],
+        "viewCount": 0,
+        "newcomer": false,
+        "minCareer": 4,
+        "maxCareer": 15,
+        "locations": [
+          "서울 강남구"
+        ],
+        "alwaysOpen": false,
+        "closedAt": "2026-08-26T23:59:59",
+        "serialNumber": "4288101002",
+        "encodedSerialNumber": "NDI4ODEwMTAwMg==",
+        "celebration": 50,
+        "scraped": false,
+        "applied": false
+      },
+      {
+        "id": 54588304,
+        "jobCategory": "HW/임베디드",
+        "logo": "https://cdn.jumpit.co.kr/lg/images/syyun_26773/20242405092408555_300_300.webp",
+        "imagePath": "https://cdn.jumpit.co.kr/lg/images/jnyoon_106/20250114110128540_567_378.webp",
+        "title": "[NPU] RISC-V Processor Design Engineer",
+        "companyName": "오픈엣지테크놀로지",
+        "techStacks": [
+          "C",
+          "C++",
+          "Verilog"
+        ],
+        "viewCount": 0,
+        "newcomer": false,
+        "minCareer": 2,
+        "maxCareer": 15,
+        "locations": [
+          "서울 강남구"
+        ],
+        "alwaysOpen": false,
+        "closedAt": "2026-08-26T23:59:59",
+        "serialNumber": "4288101002",
+        "encodedSerialNumber": "NDI4ODEwMTAwMg==",
+        "celebration": 50,
+        "scraped": false,
+        "applied": false
+      },
+      {
+        "id": 54588278,
+        "jobCategory": "HW/임베디드",
+        "logo": "https://cdn.jumpit.co.kr/lg/images/syyun_26773/20242405092408555_300_300.webp",
+        "imagePath": "https://cdn.jumpit.co.kr/lg/images/jnyoon_106/20250114110128540_567_378.webp",
+        "title": "[Network-on-Chip] Software Engineer",
+        "companyName": "오픈엣지테크놀로지",
+        "techStacks": [
+          "C",
+          "C++",
+          "ES6",
+          "JavaScript",
+          "Python",
+          "EDA"
+        ],
+        "viewCount": 0,
+        "newcomer": false,
+        "minCareer": 10,
+        "maxCareer": 15,
+        "locations": [
+          "서울 강남구"
+        ],
+        "alwaysOpen": false,
+        "closedAt": "2026-08-26T23:59:59",
+        "serialNumber": "4288101002",
+        "encodedSerialNumber": "NDI4ODEwMTAwMg==",
+        "celebration": 50,
+        "scraped": false,
+        "applied": false
+      },
+      {
+        "id": 54588262,
+        "jobCategory": "HW/임베디드",
+        "logo": "https://cdn.jumpit.co.kr/lg/images/syyun_26773/20242405092408555_300_300.webp",
+        "imagePath": "https://cdn.jumpit.co.kr/lg/images/jnyoon_106/20250114110128540_567_378.webp",
+        "title": "[Network-on-Chip]RTL Design Engineer",
+        "companyName": "오픈엣지테크놀로지",
+        "techStacks": [
+          "C",
+          "Python",
+          "Verilog"
+        ],
+        "viewCount": 1,
+        "newcomer": false,
+        "minCareer": 2,
+        "maxCareer": 15,
+        "locations": [
+          "서울 강남구"
+        ],
+        "alwaysOpen": false,
+        "closedAt": "2026-08-26T23:59:59",
+        "serialNumber": "4288101002",
+        "encodedSerialNumber": "NDI4ODEwMTAwMg==",
+        "celebration": 50,
+        "scraped": false,
+        "applied": false
+      },
+      {
+        "id": 54588089,
+        "jobCategory": "HW/임베디드",
+        "logo": "https://cdn.jumpit.co.kr/lg/images/syyun_26773/20242405092408555_300_300.webp",
+        "imagePath": "https://cdn.jumpit.co.kr/lg/images/jnyoon_106/20250114110128540_567_378.webp",
+        "title": "[Verification] IP Verification Engineer",
+        "companyName": "오픈엣지테크놀로지",
+        "techStacks": [
+          "C",
+          "C++",
+          "Perl",
+          "Python",
+          "Verilog"
+        ],
+        "viewCount": 0,
+        "newcomer": false,
+        "minCareer": 4,
+        "maxCareer": 14,
+        "locations": [
+          "서울 강남구"
+        ],
+        "alwaysOpen": false,
+        "closedAt": "2026-08-26T23:59:59",
+        "serialNumber": "4288101002",
+        "encodedSerialNumber": "NDI4ODEwMTAwMg==",
+        "celebration": 50,
+        "scraped": false,
+        "applied": false
+      },
+      {
+        "id": 54587968,
+        "jobCategory": "HW/임베디드",
+        "logo": "https://cdn.jumpit.co.kr/lg/images/syyun_26773/20242405092408555_300_300.webp",
+        "imagePath": "https://cdn.jumpit.co.kr/lg/images/jnyoon_106/20250114110128540_567_378.webp",
+        "title": "[NPU] Application Engineer",
+        "companyName": "오픈엣지테크놀로지",
+        "techStacks": [
+          "C",
+          "C++",
+          "Python",
+          "PyTorch",
+          "TensorFlow",
+          "Verilog"
+        ],
+        "viewCount": 0,
+        "newcomer": false,
+        "minCareer": 2,
+        "maxCareer": 15,
+        "locations": [
+          "서울 강남구"
+        ],
+        "alwaysOpen": false,
+        "closedAt": "2026-08-26T23:59:59",
+        "serialNumber": "4288101002",
+        "encodedSerialNumber": "NDI4ODEwMTAwMg==",
+        "celebration": 50,
+        "scraped": false,
+        "applied": false
+      },
+      {
+        "id": 54588130,
+        "jobCategory": "빅데이터 엔지니어",
+        "logo": "https://cdn.jumpit.co.kr/lg/images/syyun_26773/20225303105331384_400_400.webp",
+        "imagePath": "https://cdn.jumpit.co.kr/lg/images/pmpacompany_53571/20225003105059649_869_616.webp",
+        "title": "데이터 분석가 채용 (경력 1~3년)",
+        "companyName": "퍼플아카데미",
+        "techStacks": [
+          "Python",
+          "AI/인공지능"
+        ],
+        "viewCount": 1,
+        "newcomer": false,
+        "minCareer": 1,
+        "maxCareer": 3,
+        "locations": [
+          "서울 양천구"
+        ],
+        "alwaysOpen": false,
+        "closedAt": "2026-08-26T23:59:59",
+        "serialNumber": "8908701500",
+        "encodedSerialNumber": "ODkwODcwMTUwMA==",
+        "celebration": 50,
+        "scraped": false,
+        "applied": false
+      },
+      {
+        "id": 54585301,
+        "jobCategory": "인공지능/머신러닝,SW/솔루션,서버/백엔드 개발자",
+        "logo": "https://cdn.jumpit.co.kr/images/company/2208855558/20262028152002386/qfwoea_ew5j-1pxxfkn_logo.jpg",
+        "imagePath": "https://cdn.jumpit.co.kr/images/chr_252204/20263828143821826_298_123.png",
+        "title": "AI Product Back-end Engineer",
+        "companyName": "(주)코그넥스코리아",
+        "techStacks": [
+          "Docker",
+          "Kubernetes",
+          "PostgreSQL",
+          "Python",
+          "Redis",
+          "Sass",
+          "REST API",
+          "DeepLearning",
+          "AI/인공지능",
+          "Queue"
+        ],
+        "viewCount": 3,
+        "newcomer": false,
+        "minCareer": 7,
+        "maxCareer": 20,
+        "locations": [
+          "서울 서초구"
+        ],
+        "alwaysOpen": false,
+        "closedAt": "2026-08-26T23:59:59",
+        "serialNumber": "2208855558",
+        "encodedSerialNumber": "MjIwODg1NTU1OA==",
+        "celebration": 50,
+        "scraped": false,
+        "applied": false
+      },
+      {
+        "id": 54555517,
+        "jobCategory": "인공지능/머신러닝",
+        "logo": "https://cdn.jumpit.co.kr/images/hmlee_4/20234718164736750_640_640.png",
+        "imagePath": "https://cdn.jumpit.co.kr/images/jnyoon_106/20260214170208389_860_515.jpg",
+        "title": "Robot Control Engineer (3년 이상)",
+        "companyName": "플라잎",
+        "techStacks": [
+          "C",
+          "C++",
+          "Python",
+          "MachineLearning",
+          "AI/인공지능",
+          "ROS"
+        ],
+        "viewCount": 10,
+        "newcomer": false,
+        "minCareer": 3,
+        "maxCareer": 10,
+        "locations": [
+          "경기 성남시 분당구"
+        ],
+        "alwaysOpen": false,
+        "closedAt": "2026-08-22T23:59:59",
+        "serialNumber": "5968601649",
+        "encodedSerialNumber": "NTk2ODYwMTY0OQ==",
+        "celebration": 50,
+        "scraped": false,
+        "applied": false
+      },
+      {
+        "id": 54586692,
+        "jobCategory": "웹 풀스택 개발자,devops/시스템 엔지니어,서버/백엔드 개발자",
+        "logo": "https://cdn.jumpit.co.kr/lg/images/syyun_26773/20221420171415911_250_250.webp",
+        "imagePath": "https://cdn.jumpit.co.kr/lg/images/syyun_26773/20222121132117479_800_533.webp",
+        "title": "Cloud Architect Arch Lead",
+        "companyName": "메타넷디지털",
+        "techStacks": [
+          "AWS",
+          "AZURE",
+          "MSA"
+        ],
+        "viewCount": 0,
+        "newcomer": false,
+        "minCareer": 3,
+        "maxCareer": 9,
+        "locations": [
+          "서울 마포구"
+        ],
+        "alwaysOpen": false,
+        "closedAt": "2026-08-26T23:59:59",
+        "serialNumber": "1048118820",
+        "encodedSerialNumber": "MTA0ODExODgyMA==",
+        "celebration": 50,
+        "scraped": false,
+        "applied": false
+      },
+      {
+        "id": 54585273,
+        "jobCategory": "SW/솔루션",
+        "logo": "https://cdn.jumpit.co.kr/images/hmlee_4/20224014164046034_442_442.gif",
+        "imagePath": "https://cdn.jumpit.co.kr/images/156793/20232108102101902_1400_933.jpg",
+        "title": "보안 연구소 솔루션 개발자(경력)",
+        "companyName": "위드네트웍스",
+        "techStacks": [
+          "Java",
+          "JavaScript",
+          "Spring",
+          "Spring Boot",
+          "Vue.js"
+        ],
+        "viewCount": 1,
+        "newcomer": false,
+        "minCareer": 1,
+        "maxCareer": 3,
+        "locations": [
+          "서울 강서구"
+        ],
+        "alwaysOpen": false,
+        "closedAt": "2026-08-26T23:59:59",
+        "serialNumber": "1208747765",
+        "encodedSerialNumber": "MTIwODc0Nzc2NQ==",
+        "celebration": 50,
+        "scraped": false,
+        "applied": false
+      }
+    ],
+    "emptyPosition": false
+  }
+}

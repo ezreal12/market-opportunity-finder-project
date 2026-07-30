@@ -1,0 +1,2984 @@
+{
+  "model_status": null,
+  "links": {
+    "prev": null,
+    "next": null
+  },
+  "is_callable_external_job": true,
+  "data_model": null,
+  "data": [
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 26889,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 92.9,
+          "level": "high",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "콕스웨이브"
+      },
+      "annual_to": 7,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/26889/75apv9oo0lqfc0bn__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/26889/75apv9oo0lqfc0bn__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 376834,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_4.20b81430.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_5.20b81430.png"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "영등포구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울 영등포구 여의대방로69길 23, 10층 (07333)",
+        "district_key": "seoul.yeongdeungpo-gu"
+      },
+      "matching_score": null,
+      "position": "[AX AgentX] 데이터 엔지니어(RAG/LLM Pipeline)",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 655
+        }
+      ],
+      "annual_from": 3
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 8794,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 94.02,
+          "level": "high",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "포티투닷(42dot)"
+      },
+      "annual_to": 15,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/8794/pjxas8johmadurbu__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/8794/pjxas8johmadurbu__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 376324,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_4.a2574442.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_5.a2574442.png"
+      },
+      "address": {
+        "location_key": "gyeonggi",
+        "district": "성남시",
+        "country": "한국",
+        "location": "경기",
+        "full_location": "경기 성남시 수정구 창업로40번길 20, A동 42dot ",
+        "district_key": "gyeonggi.seongnam-si"
+      },
+      "matching_score": null,
+      "position": "LLM Engineer (LLM Training)",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 1634
+        }
+      ],
+      "annual_from": 3
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 2141,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 81.62,
+          "level": "normal",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "왓트인스탤리전스"
+      },
+      "annual_to": 10,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/2141/olbeiafvji464eqe__1080_790.png",
+        "thumb": "https://static.wanted.co.kr/images/company/2141/olbeiafvji464eqe__400_400.png"
+      },
+      "compare_country": true,
+      "due_time": "2026-08-20",
+      "like_count": 0,
+      "id": 376258,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_5.9c002682.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_4.9c002682.png"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "강남구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울 강남구 강남대로 464, 6층",
+        "district_key": "seoul.gangnam-gu"
+      },
+      "matching_score": null,
+      "position": "Senior AI Engineer (LLM / NLP / MLOps)",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 1634
+        }
+      ],
+      "annual_from": 5
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 43656,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 6.69,
+          "level": "very_low",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "링크알파(LinqAlpha)"
+      },
+      "annual_to": 5,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/43656/i4wsj9ukq02shvu3__1080_790.png",
+        "thumb": "https://static.wanted.co.kr/images/company/43656/i4wsj9ukq02shvu3__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 375845,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_5.65160e86.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_4.65160e86.png"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "서초구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울 서초구 강남대로51길 1, 11층",
+        "district_key": "seoul.seocho-gu"
+      },
+      "matching_score": null,
+      "position": "Applied AI Researcher (LLM)",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 899
+        },
+        {
+          "parent_id": 518,
+          "id": 1634
+        }
+      ],
+      "annual_from": 1
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 24141,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 97.67,
+          "level": "very_high",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "모레"
+      },
+      "annual_to": 10,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/24141/oc8g6jvgn7ocp1uh__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/24141/oc8g6jvgn7ocp1uh__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 375108,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_4.b843ce02.jpg",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_5.b843ce02.jpg"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "서초구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울시 서초구 서초대로 396, 강남빌딩 20층",
+        "district_key": "seoul.seocho-gu"
+      },
+      "matching_score": null,
+      "position": "LLM Platform Engineer",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 899
+        },
+        {
+          "parent_id": 518,
+          "id": 900
+        },
+        {
+          "parent_id": 518,
+          "id": 1634
+        }
+      ],
+      "annual_from": 2
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 24141,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 97.67,
+          "level": "very_high",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "모레"
+      },
+      "annual_to": 100,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/24141/oc8g6jvgn7ocp1uh__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/24141/oc8g6jvgn7ocp1uh__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 375102,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_4.b843ce02.jpg",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_5.b843ce02.jpg"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "서초구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울시 서초구 서초대로 396, 강남빌딩 20층",
+        "district_key": "seoul.seocho-gu"
+      },
+      "matching_score": null,
+      "position": "LLM Training Engineer",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 1634
+        }
+      ],
+      "annual_from": 3
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 53164,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 86.54,
+          "level": "normal",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "위시"
+      },
+      "annual_to": 8,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/53164/uwg9bgdej72mkskr__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/53164/uwg9bgdej72mkskr__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 375031,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_5.3157729c.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_4.3157729c.png"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "서초구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울 서초구 매헌로8길 47, 희경빌딩 B동 405호",
+        "district_key": "seoul.seocho-gu"
+      },
+      "matching_score": null,
+      "position": "AI (LLM,VLM) 개발자 (주니어~미드시니어급)",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 1634
+        }
+      ],
+      "annual_from": 1
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 57246,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 0.0,
+          "level": "very_low",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "두잇(Do it)"
+      },
+      "annual_to": 13,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/57246/kg1c8ynx4tvvma4s__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/57246/kg1c8ynx4tvvma4s__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 374384,
+      "logo_img": {
+        "origin": null,
+        "thumb": null
+      },
+      "address": {
+        "location_key": "gyeonggi",
+        "district": "남양주시",
+        "country": "한국",
+        "location": "경기",
+        "full_location": "경기 남양주시 강변북로632번길 41-7, 센트럴 01호",
+        "district_key": "gyeonggi.namyangju-si"
+      },
+      "matching_score": null,
+      "position": "AI Engineer (LLM·OpenAI API) — ECHO MVP",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "20만원",
+        "formatted_recommender": "10만원",
+        "formatted_recommendee": "10만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 507,
+          "id": 559
+        },
+        {
+          "parent_id": 507,
+          "id": 564
+        },
+        {
+          "parent_id": 507,
+          "id": 565
+        }
+      ],
+      "annual_from": 6
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 5390,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 93.98,
+          "level": "high",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "디오픽스"
+      },
+      "annual_to": 7,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/5390/ztkt2fuljndi3fwp__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/5390/ztkt2fuljndi3fwp__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 373064,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_4.bc716a7d.jpg",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_5.bc716a7d.jpg"
+      },
+      "address": {
+        "location_key": "gyeonggi",
+        "district": "성남시",
+        "country": "한국",
+        "location": "경기",
+        "full_location": "경기 성남시 분당구 대왕판교로 670, 유스페이스2 B동 605호",
+        "district_key": "gyeonggi.seongnam-si"
+      },
+      "matching_score": null,
+      "position": "머신러닝 엔지니어(LLM, ML, RAG, AI Agent) - 공간 지능 플랫폼",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 1634
+        }
+      ],
+      "annual_from": 3
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 8953,
+        "industry_name": "기타 서비스업",
+        "application_response_stats": {
+          "avg_rate": 75.68,
+          "level": "normal",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "의식주컴퍼니(런드리고)"
+      },
+      "annual_to": 10,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/8953/bcpmxxm8aokqpzsr__1080_790.png",
+        "thumb": "https://static.wanted.co.kr/images/company/8953/bcpmxxm8aokqpzsr__400_400.png"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 372589,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_4.a95bafdf.jpg",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_5.a95bafdf.jpg"
+      },
+      "address": {
+        "location_key": "gyeonggi",
+        "district": "군포시",
+        "country": "한국",
+        "location": "경기",
+        "full_location": "경기 군포시 농심로72번길 3, 런드리고 글로벌캠퍼스",
+        "district_key": "gyeonggi.gunpo-si"
+      },
+      "matching_score": null,
+      "position": "런드리고 풀필먼트 Product Manager (Fulfillment )",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 507,
+          "id": 559
+        },
+        {
+          "parent_id": 507,
+          "id": 565
+        }
+      ],
+      "annual_from": 4
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 55665,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 100.0,
+          "level": "very_high",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "강만아지트"
+      },
+      "annual_to": 100,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/55665/ucuyxrpon43oqgqi__1080_790.png",
+        "thumb": "https://static.wanted.co.kr/images/company/55665/ucuyxrpon43oqgqi__400_400.png"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 372527,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_5.48719496.jpg",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_4.48719496.jpg"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "마포구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울 마포구 양화로 136, SVC 서울",
+        "district_key": "seoul.mapo-gu"
+      },
+      "matching_score": null,
+      "position": "LLM Research Engineer",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 1634
+        }
+      ],
+      "annual_from": 0
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 36,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 77.51,
+          "level": "normal",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "베이글코드(Bagelcode)"
+      },
+      "annual_to": 100,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/36/vujg23gslhoezzbf__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/36/vujg23gslhoezzbf__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 372425,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_4.e4b9ad5a.jpg",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_5.e4b9ad5a.jpg"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "강남구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울특별시 강남구 테헤란로328 (역삼동 708-1) 동우빌딩 16층",
+        "district_key": "seoul.gangnam-gu"
+      },
+      "matching_score": null,
+      "position": "[DATA&AI] LLM Ops Engineer",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 877
+        },
+        {
+          "parent_id": 518,
+          "id": 1634
+        }
+      ],
+      "annual_from": 3
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 14766,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 66.76,
+          "level": "low",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "빙카키즈"
+      },
+      "annual_to": 5,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/14766/1hop5t8yoj2bgoad__1080_790.png",
+        "thumb": "https://static.wanted.co.kr/images/company/14766/1hop5t8yoj2bgoad__400_400.png"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 372076,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_4.b91e3bee.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_5.b91e3bee.png"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "강남구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울 강남구 논현로87길 19, 스퀘어736 10층",
+        "district_key": "seoul.gangnam-gu"
+      },
+      "matching_score": null,
+      "position": "[위프(WHIF)] Tech- LLM Engineer",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 872
+        },
+        {
+          "parent_id": 518,
+          "id": 899
+        },
+        {
+          "parent_id": 518,
+          "id": 1634
+        }
+      ],
+      "annual_from": 1
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 58014,
+        "industry_name": "전문, 과학기술",
+        "application_response_stats": {
+          "avg_rate": 100.0,
+          "level": "very_high",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "세다온"
+      },
+      "annual_to": 3,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/58014/hgqrjptf56kf4oyy__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/58014/hgqrjptf56kf4oyy__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 370021,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_5.430bdd57.jpg",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_4.430bdd57.jpg"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "강남구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울 강남구 봉은사로20길 26",
+        "district_key": "seoul.gangnam-gu"
+      },
+      "matching_score": null,
+      "position": "LLM Serving Engineer(Py/GPU/vLLM AI Infra 개발)",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 899
+        },
+        {
+          "parent_id": 518,
+          "id": 872
+        },
+        {
+          "parent_id": 518,
+          "id": 1634
+        }
+      ],
+      "annual_from": 1
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 54769,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 93.33,
+          "level": "high",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "뉴럼소프트"
+      },
+      "annual_to": 10,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/54769/ozaq05xtwwgg9dw4__1080_790.png",
+        "thumb": "https://static.wanted.co.kr/images/company/54769/ozaq05xtwwgg9dw4__400_400.png"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 369433,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_5.fff4604b.jpg",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_4.fff4604b.jpg"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "관악구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울 관악구 봉천로 545, 관악창업센터",
+        "district_key": "seoul.gwanak-gu"
+      },
+      "matching_score": null,
+      "position": "LLM 평가·문항생성 파이프라인 AI 엔지니어",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 655
+        },
+        {
+          "parent_id": 518,
+          "id": 899
+        },
+        {
+          "parent_id": 518,
+          "id": 1634
+        }
+      ],
+      "annual_from": 0
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 8221,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 89.35,
+          "level": "normal",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "마키나락스"
+      },
+      "annual_to": 100,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/8221/5zq2qgcvuxf2omqv__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/8221/5zq2qgcvuxf2omqv__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 369421,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_5.95dc2f38.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_4.95dc2f38.png"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "서초구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울 서초구 강남대로 343, 12층",
+        "district_key": "seoul.seocho-gu"
+      },
+      "matching_score": null,
+      "position": "Forward Deployed Engineer - LLM (창원)",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 1634
+        }
+      ],
+      "annual_from": 1
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 640,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 85.98,
+          "level": "normal",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "원프레딕트(onepredict)"
+      },
+      "annual_to": 100,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/640/h8axevtlv1xsm7v6__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/640/h8axevtlv1xsm7v6__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 369340,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_4.b284053b.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_5.b284053b.png"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "서초구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울 서초구 강남대로79길 53",
+        "district_key": "seoul.seocho-gu"
+      },
+      "matching_score": null,
+      "position": "LLMOps Engineer",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 10110
+        }
+      ],
+      "annual_from": 3
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 11067,
+        "industry_name": "기타 서비스업",
+        "application_response_stats": {
+          "avg_rate": 78.85,
+          "level": "normal",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "심플랫폼"
+      },
+      "annual_to": 17,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/11067/9lxqdbx89ecxkvzf__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/11067/9lxqdbx89ecxkvzf__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 368678,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_4.788f281d.jpg",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_5.788f281d.jpg"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "금천구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울특별시 금천구 가산디지털1로 226",
+        "district_key": "seoul.geumcheon-gu"
+      },
+      "matching_score": null,
+      "position": "AI Agent & LLM Engineer - 시니어",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 1024
+        },
+        {
+          "parent_id": 518,
+          "id": 1634
+        },
+        {
+          "parent_id": 518,
+          "id": 10110
+        }
+      ],
+      "annual_from": 9
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 11067,
+        "industry_name": "기타 서비스업",
+        "application_response_stats": {
+          "avg_rate": 78.85,
+          "level": "normal",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "심플랫폼"
+      },
+      "annual_to": 5,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/11067/9lxqdbx89ecxkvzf__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/11067/9lxqdbx89ecxkvzf__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 368660,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_4.788f281d.jpg",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_5.788f281d.jpg"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "금천구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울특별시 금천구 가산디지털1로 226",
+        "district_key": "seoul.geumcheon-gu"
+      },
+      "matching_score": null,
+      "position": "[병역특례]AI Agent & LLM 엔지니어링 연구 및 개발",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 1024
+        },
+        {
+          "parent_id": 518,
+          "id": 1634
+        },
+        {
+          "parent_id": 518,
+          "id": 10110
+        }
+      ],
+      "annual_from": 0
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 4169,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 53.91,
+          "level": "low",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "아드리엘(Adriel)"
+      },
+      "annual_to": 11,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/4169/mvqeph2t3gxa9v40__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/4169/mvqeph2t3gxa9v40__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": "2026-07-31",
+      "like_count": 0,
+      "id": 368576,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_4.2b61adb2.jpg",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_5.2b61adb2.jpg"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "종로구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울 종로구 삼봉로 94, 2층 아드리엘",
+        "district_key": "seoul.jongno-gu"
+      },
+      "matching_score": null,
+      "position": "[B2B SaaS] AI Agent Engineer (LLM)",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 895
+        }
+      ],
+      "annual_from": 5
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 23419,
+        "industry_name": "판매, 유통",
+        "application_response_stats": {
+          "avg_rate": 73.89,
+          "level": "low",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "씨제이올리브영(CJ올리브영)"
+      },
+      "annual_to": 100,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/23419/f7aifr54bs6x1m9n__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/23419/f7aifr54bs6x1m9n__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 368448,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_5.9a0666c5.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_4.9a0666c5.png"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "용산구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울특별시 용산구 한강대로 372, 24층 ",
+        "district_key": "seoul.yongsan-gu"
+      },
+      "matching_score": null,
+      "position": "Product Manager - Fulfillment",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 507,
+          "id": 559
+        },
+        {
+          "parent_id": 507,
+          "id": 565
+        }
+      ],
+      "annual_from": 7
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 53927,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 8.96,
+          "level": "very_low",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "비에이블컴퍼니"
+      },
+      "annual_to": 5,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/53927/iwynwt627mgbzvml__1080_790.png",
+        "thumb": "https://static.wanted.co.kr/images/company/53927/iwynwt627mgbzvml__400_400.png"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 368265,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_5.d0bd978e.jpg",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_4.d0bd978e.jpg"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "강남구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울 강남구 테헤란로 123",
+        "district_key": "seoul.gangnam-gu"
+      },
+      "matching_score": null,
+      "position": "AI Engineer / LLM·RAG Agent Lead",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 1634
+        }
+      ],
+      "annual_from": 3
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 57340,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 0.0,
+          "level": "very_low",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "노바인"
+      },
+      "annual_to": 5,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/57340/dduagzjj8qyb2gdt__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/57340/dduagzjj8qyb2gdt__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 366857,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_5.434a0547.jpg",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_4.434a0547.jpg"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "강남구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울 강남구 논현로85길 5-15, 501호",
+        "district_key": "seoul.gangnam-gu"
+      },
+      "matching_score": null,
+      "position": "풀스택 엔지니어 (Django · SvelteKit · AWS · LLM 에이전트)",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 669
+        },
+        {
+          "parent_id": 518,
+          "id": 872
+        },
+        {
+          "parent_id": 518,
+          "id": 899
+        }
+      ],
+      "annual_from": 1
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 16049,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 84.74,
+          "level": "normal",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "업스테이지"
+      },
+      "annual_to": 100,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/16049/kye6pprbfw3f2ir6__1080_790.png",
+        "thumb": "https://static.wanted.co.kr/images/company/16049/kye6pprbfw3f2ir6__400_400.png"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 362629,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_4.3fb0dcb3.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_5.3fb0dcb3.png"
+      },
+      "address": {
+        "location_key": "gyeonggi",
+        "district": null,
+        "country": "한국",
+        "location": "경기",
+        "full_location": "리모트근무",
+        "district_key": ""
+      },
+      "matching_score": null,
+      "position": "[독파모] AI Research Engineer - LLM Eval",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 10110
+        }
+      ],
+      "annual_from": 0
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 16049,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 84.74,
+          "level": "normal",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "업스테이지"
+      },
+      "annual_to": 100,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/16049/kye6pprbfw3f2ir6__1080_790.png",
+        "thumb": "https://static.wanted.co.kr/images/company/16049/kye6pprbfw3f2ir6__400_400.png"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 360497,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_4.3fb0dcb3.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_5.3fb0dcb3.png"
+      },
+      "address": {
+        "location_key": "gyeonggi",
+        "district": null,
+        "country": "한국",
+        "location": "경기",
+        "full_location": "리모트근무",
+        "district_key": ""
+      },
+      "matching_score": null,
+      "position": "AI ResearchEngineer-LLM Inference Optimization",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 1634
+        }
+      ],
+      "annual_from": 3
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 16049,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 84.74,
+          "level": "normal",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "업스테이지"
+      },
+      "annual_to": 1,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/16049/kye6pprbfw3f2ir6__1080_790.png",
+        "thumb": "https://static.wanted.co.kr/images/company/16049/kye6pprbfw3f2ir6__400_400.png"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 360495,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_4.3fb0dcb3.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_5.3fb0dcb3.png"
+      },
+      "address": {
+        "location_key": "gyeonggi",
+        "district": null,
+        "country": "한국",
+        "location": "경기",
+        "full_location": "리모트근무",
+        "district_key": ""
+      },
+      "matching_score": null,
+      "position": "[인턴] AI Engineer - LLM Inference",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 1634
+        },
+        {
+          "parent_id": 518,
+          "id": 872
+        }
+      ],
+      "annual_from": 0
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 16049,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 84.74,
+          "level": "normal",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "업스테이지"
+      },
+      "annual_to": 100,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/16049/kye6pprbfw3f2ir6__1080_790.png",
+        "thumb": "https://static.wanted.co.kr/images/company/16049/kye6pprbfw3f2ir6__400_400.png"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 360493,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_4.3fb0dcb3.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_5.3fb0dcb3.png"
+      },
+      "address": {
+        "location_key": "gyeonggi",
+        "district": null,
+        "country": "한국",
+        "location": "경기",
+        "full_location": "리모트근무",
+        "district_key": ""
+      },
+      "matching_score": null,
+      "position": "AI Engineer - LLM Serving Platform ",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 665
+        },
+        {
+          "parent_id": 518,
+          "id": 872
+        },
+        {
+          "parent_id": 518,
+          "id": 10110
+        }
+      ],
+      "annual_from": 3
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 36199,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 98.57,
+          "level": "very_high",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "어써드"
+      },
+      "annual_to": 8,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/36199/bkwim9sna4ocus1s__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/36199/bkwim9sna4ocus1s__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 358406,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_4.5ac668a6.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_5.5ac668a6.png"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "강남구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울 강남구 강남대로 464, 3층",
+        "district_key": "seoul.gangnam-gu"
+      },
+      "matching_score": null,
+      "position": "Product Engineer (AI/LLM 기반 리서치 프로덕트)",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 872
+        },
+        {
+          "parent_id": 518,
+          "id": 899
+        }
+      ],
+      "annual_from": 3
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 30340,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 0.0,
+          "level": "very_low",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "이그레브"
+      },
+      "annual_to": 20,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/30340/aoaorn1df5ezj0eh__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/30340/aoaorn1df5ezj0eh__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 351776,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_4.274eac36.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_5.274eac36.png"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "강남구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울 마포구 동교로22길 50, 101호",
+        "district_key": "seoul.gangnam-gu"
+      },
+      "matching_score": null,
+      "position": "AI / LLM 개발자",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 899
+        },
+        {
+          "parent_id": 518,
+          "id": 1634
+        }
+      ],
+      "annual_from": 1
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 54539,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 67.21,
+          "level": "low",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "지신"
+      },
+      "annual_to": 8,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/54539/nsjdjxwmst3bhxtr__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/54539/nsjdjxwmst3bhxtr__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 347952,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_5.73c7cde8.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_4.73c7cde8.png"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "강남구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울 강남구 학동로41길 25, THE106",
+        "district_key": "seoul.gangnam-gu"
+      },
+      "matching_score": null,
+      "position": "[ML Application - LLM] LLM 머신러닝 엔지니어",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 1634
+        }
+      ],
+      "annual_from": 2
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 5273,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 0.0,
+          "level": "very_low",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "에이아이칩스"
+      },
+      "annual_to": 4,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/5273/bwls6xchtsdud8l2__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/5273/bwls6xchtsdud8l2__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 346789,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_5.eb26276f.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_4.eb26276f.png"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "송파구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울 송파구 백제고분로41길 42-19, 2~4층",
+        "district_key": "seoul.songpa-gu"
+      },
+      "matching_score": null,
+      "position": "LLM 기반 어플리케이션 엔지니어",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 1634
+        },
+        {
+          "parent_id": 518,
+          "id": 10110
+        }
+      ],
+      "annual_from": 0
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 14366,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 90.53,
+          "level": "high",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "스마트마인드에이아이"
+      },
+      "annual_to": 10,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/14366/nifqx1liscwiwotj__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/14366/nifqx1liscwiwotj__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 345522,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_5.1f7b8623.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_4.1f7b8623.png"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "서초구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울 강남구 개포동 1230, 4층, 스마트마인드 AI",
+        "district_key": "seoul.seocho-gu"
+      },
+      "matching_score": null,
+      "position": "AI/LLM Project Manager (제안·수행 총괄 PM)",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 507,
+          "id": 564
+        },
+        {
+          "parent_id": 507,
+          "id": 565
+        }
+      ],
+      "annual_from": 5
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 18005,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 70.45,
+          "level": "low",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "골든플래닛"
+      },
+      "annual_to": 10,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/18005/rrq5smyg4bdh8ka8__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/18005/rrq5smyg4bdh8ka8__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 345428,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_4.87bab794.jpg",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_5.87bab794.jpg"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "강남구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "강남구 언주로 535",
+        "district_key": "seoul.gangnam-gu"
+      },
+      "matching_score": null,
+      "position": "AI 에이전트 백엔드 개발자 (Langraph/Langchain/LLM)",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 899
+        }
+      ],
+      "annual_from": 3
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 30139,
+        "industry_name": "금융",
+        "application_response_stats": {
+          "avg_rate": 89.1,
+          "level": "normal",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "이자"
+      },
+      "annual_to": 20,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/30139/zdmcvksemf6cb8ew__1080_790.png",
+        "thumb": "https://static.wanted.co.kr/images/company/30139/zdmcvksemf6cb8ew__400_400.png"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 343082,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_5.a32566ca.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_4.a32566ca.png"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "영등포구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울 영등포구 의사당대로 83",
+        "district_key": "seoul.yeongdeungpo-gu"
+      },
+      "matching_score": null,
+      "position": "LLM & RAG 엔지니어",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 655
+        },
+        {
+          "parent_id": 518,
+          "id": 1024
+        }
+      ],
+      "annual_from": 2
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 8418,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 55.0,
+          "level": "low",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "씨에스"
+      },
+      "annual_to": 100,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/8418/metf0taurjsih0oa__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/8418/metf0taurjsih0oa__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 339059,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_5.86f09970.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_4.86f09970.png"
+      },
+      "address": {
+        "location_key": "gyeonggi",
+        "district": "성남시",
+        "country": "한국",
+        "location": "경기",
+        "full_location": "경기도 성남시 분당구 황새울로 246, B동 5층(수내동, 도담빌딩)",
+        "district_key": "gyeonggi.seongnam-si"
+      },
+      "matching_score": null,
+      "position": "LLM Developer",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 655
+        },
+        {
+          "parent_id": 518,
+          "id": 1024
+        },
+        {
+          "parent_id": 518,
+          "id": 1634
+        }
+      ],
+      "annual_from": 5
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 15652,
+        "industry_name": "제조",
+        "application_response_stats": {
+          "avg_rate": 2.72,
+          "level": "very_low",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "대엽"
+      },
+      "annual_to": 8,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/15652/jbjk8xn1lp7ewbwl__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/15652/jbjk8xn1lp7ewbwl__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 337566,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_4.2c8340a0.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_5.2c8340a0.png"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "강남구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울 강남구 봉은사로 640",
+        "district_key": "seoul.gangnam-gu"
+      },
+      "matching_score": null,
+      "position": "[웰다] LLM Engineer 3년 이상",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 655
+        },
+        {
+          "parent_id": 518,
+          "id": 1634
+        }
+      ],
+      "annual_from": 3
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 123,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 60.7,
+          "level": "low",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "와탭랩스(WhaTapLabs)"
+      },
+      "annual_to": 30,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/123/ptb1mjusmnf6jupa__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/123/ptb1mjusmnf6jupa__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 337343,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_4.40ff0c85.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_5.40ff0c85.png"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "서초구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울특별시 서초구 서초대로77길 17, 13층 1303호(스파크플러스강남4호점)",
+        "district_key": "seoul.seocho-gu"
+      },
+      "matching_score": null,
+      "position": "LLM Observability 개발자",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 660
+        },
+        {
+          "parent_id": 518,
+          "id": 872
+        },
+        {
+          "parent_id": 518,
+          "id": 877
+        }
+      ],
+      "annual_from": 7
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 55236,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 38.35,
+          "level": "very_low",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "일레벨"
+      },
+      "annual_to": 8,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/55236/a1lsmenzvlzwimd3__1080_790.png",
+        "thumb": "https://static.wanted.co.kr/images/company/55236/a1lsmenzvlzwimd3__400_400.png"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 330894,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_5.6c2a769b.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_4.6c2a769b.png"
+      },
+      "address": {
+        "location_key": "gyeonggi",
+        "district": "용인시",
+        "country": "한국",
+        "location": "경기",
+        "full_location": "경기 용인시 수지구 광교중앙로 338, A동 828호",
+        "district_key": "gyeonggi.yongin-si"
+      },
+      "matching_score": null,
+      "position": "LLM/AI 엔지니어 (LLM/AI Engineer)",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 1634
+        }
+      ],
+      "annual_from": 3
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 8894,
+        "industry_name": "전문, 과학기술",
+        "application_response_stats": {
+          "avg_rate": 78.57,
+          "level": "normal",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "보로노이"
+      },
+      "annual_to": 10,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/8894/pvt2kuvsxxls9jup__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/8894/pvt2kuvsxxls9jup__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 328202,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_4.bd6670df.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_5.bd6670df.png"
+      },
+      "address": {
+        "location_key": "incheon",
+        "district": "연수구",
+        "country": "한국",
+        "location": "인천",
+        "full_location": "연수구 송도과학로 32 IT센터",
+        "district_key": "incheon.yeonsu-gu"
+      },
+      "matching_score": null,
+      "position": "LLM 추론 인공지능 AI 연구원(석사이상)",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 655
+        },
+        {
+          "parent_id": 518,
+          "id": 899
+        },
+        {
+          "parent_id": 518,
+          "id": 1634
+        }
+      ],
+      "annual_from": 4
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 8221,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 89.35,
+          "level": "normal",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "마키나락스"
+      },
+      "annual_to": 100,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/8221/5zq2qgcvuxf2omqv__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/8221/5zq2qgcvuxf2omqv__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 327404,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_5.95dc2f38.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_4.95dc2f38.png"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "서초구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울 서초구 강남대로 343, 12층",
+        "district_key": "seoul.seocho-gu"
+      },
+      "matching_score": null,
+      "position": "Forward Deployed Engineer - LLM Quantization",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 1634
+        }
+      ],
+      "annual_from": 3
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 54795,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 94.64,
+          "level": "high",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "클레이디스코리아"
+      },
+      "annual_to": 100,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/54795/lpb6lsk6is7zazpk__1080_790.png",
+        "thumb": "https://static.wanted.co.kr/images/company/54795/lpb6lsk6is7zazpk__400_400.png"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 322458,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_5.3b5258db.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_4.3b5258db.png"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "강남구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울 강남구 테헤란로 302",
+        "district_key": "seoul.gangnam-gu"
+      },
+      "matching_score": null,
+      "position": "풀스택 AI Engineer (LLM Application)",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 895
+        },
+        {
+          "parent_id": 518,
+          "id": 1634
+        }
+      ],
+      "annual_from": 3
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 16049,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 84.74,
+          "level": "normal",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "업스테이지"
+      },
+      "annual_to": 1,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/16049/kye6pprbfw3f2ir6__1080_790.png",
+        "thumb": "https://static.wanted.co.kr/images/company/16049/kye6pprbfw3f2ir6__400_400.png"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 321007,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_4.3fb0dcb3.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_5.3fb0dcb3.png"
+      },
+      "address": {
+        "location_key": "gyeonggi",
+        "district": null,
+        "country": "한국",
+        "location": "경기",
+        "full_location": "리모트근무",
+        "district_key": ""
+      },
+      "matching_score": null,
+      "position": "[인턴] AI Research Engineer - LLM Post-training",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 1024
+        },
+        {
+          "parent_id": 518,
+          "id": 1634
+        },
+        {
+          "parent_id": 518,
+          "id": 10110
+        }
+      ],
+      "annual_from": 0
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 16049,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 84.74,
+          "level": "normal",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "업스테이지"
+      },
+      "annual_to": 1,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/16049/kye6pprbfw3f2ir6__1080_790.png",
+        "thumb": "https://static.wanted.co.kr/images/company/16049/kye6pprbfw3f2ir6__400_400.png"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 320993,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_4.3fb0dcb3.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_5.3fb0dcb3.png"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "강남구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울 강남구 테헤란로7길 22, 한국과학기술회관 2관 8층",
+        "district_key": "seoul.gangnam-gu"
+      },
+      "matching_score": null,
+      "position": "[전문연구요원] AIRE LLM Post-training",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 1634
+        },
+        {
+          "parent_id": 518,
+          "id": 10110
+        }
+      ],
+      "annual_from": 0
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 45809,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 80.0,
+          "level": "normal",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "옵트에이아이"
+      },
+      "annual_to": 10,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/45809/kjeadfqn5ebeccku__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/45809/kjeadfqn5ebeccku__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 319135,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_5.094d32ca.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_4.094d32ca.png"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "강서구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울 강서구 마곡동로 55, 마카스빌딩 1102호",
+        "district_key": "seoul.gangseo-gu"
+      },
+      "matching_score": null,
+      "position": "(전문연 가능) LLM/VLM 연구원",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 899
+        }
+      ],
+      "annual_from": 0
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 54696,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 100.0,
+          "level": "very_high",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "메크랩"
+      },
+      "annual_to": 100,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/54696/tclrqbshj8hqoim5__1080_790.png",
+        "thumb": "https://static.wanted.co.kr/images/company/54696/tclrqbshj8hqoim5__400_400.png"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 316484,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_5.ac0daa50.jpg",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_4.ac0daa50.jpg"
+      },
+      "address": {
+        "location_key": "incheon",
+        "district": "미추홀구",
+        "country": "한국",
+        "location": "인천",
+        "full_location": "인천 미추홀구 인하로 100, 1관 214에이호(용현동, 인하대 인하 드림센터)",
+        "district_key": "incheon.michuhol-gu"
+      },
+      "matching_score": null,
+      "position": "CAD/Simulation 특화 LLM  파인튜닝 엔지니어",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 655
+        },
+        {
+          "parent_id": 518,
+          "id": 1024
+        },
+        {
+          "parent_id": 518,
+          "id": 1634
+        }
+      ],
+      "annual_from": 2
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 8221,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 89.35,
+          "level": "normal",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "마키나락스"
+      },
+      "annual_to": 1,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/8221/5zq2qgcvuxf2omqv__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/8221/5zq2qgcvuxf2omqv__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 290607,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_5.95dc2f38.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_4.95dc2f38.png"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "서초구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울 서초구 강남대로 343, 12층",
+        "district_key": "seoul.seocho-gu"
+      },
+      "matching_score": null,
+      "position": "[병역특례 전문연구요원] Forward Deployed Engineer - LLM",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 1634
+        }
+      ],
+      "annual_from": 0
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 8221,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 89.35,
+          "level": "normal",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "마키나락스"
+      },
+      "annual_to": 1,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/8221/5zq2qgcvuxf2omqv__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/8221/5zq2qgcvuxf2omqv__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 284807,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_5.95dc2f38.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_4.95dc2f38.png"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "서초구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울 서초구 강남대로 343, 12층",
+        "district_key": "seoul.seocho-gu"
+      },
+      "matching_score": null,
+      "position": "[신입] Forward Deployed Engineer - LLM",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 1634
+        }
+      ],
+      "annual_from": 0
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 8894,
+        "industry_name": "전문, 과학기술",
+        "application_response_stats": {
+          "avg_rate": 78.57,
+          "level": "normal",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "보로노이"
+      },
+      "annual_to": 10,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/8894/pvt2kuvsxxls9jup__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/8894/pvt2kuvsxxls9jup__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 233704,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_4.bd6670df.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_5.bd6670df.png"
+      },
+      "address": {
+        "location_key": "incheon",
+        "district": "연수구",
+        "country": "한국",
+        "location": "인천",
+        "full_location": "연수구 송도과학로 32 IT센터",
+        "district_key": "incheon.yeonsu-gu"
+      },
+      "matching_score": null,
+      "position": "LLM 지식검색 인공지능 AI 연구원(석사이상)",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 655
+        },
+        {
+          "parent_id": 518,
+          "id": 899
+        },
+        {
+          "parent_id": 518,
+          "id": 1634
+        }
+      ],
+      "annual_from": 4
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 8221,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 89.35,
+          "level": "normal",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "마키나락스"
+      },
+      "annual_to": 8,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/8221/5zq2qgcvuxf2omqv__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/8221/5zq2qgcvuxf2omqv__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 225016,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_5.95dc2f38.png",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_4.95dc2f38.png"
+      },
+      "address": {
+        "location_key": "seoul",
+        "district": "서초구",
+        "country": "한국",
+        "location": "서울",
+        "full_location": "서울 서초구 강남대로 343, 12층",
+        "district_key": "seoul.seocho-gu"
+      },
+      "matching_score": null,
+      "position": "Forward Deployed Engineer - LLM",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 1634
+        }
+      ],
+      "annual_from": 2
+    },
+    {
+      "status": "active",
+      "hidden": false,
+      "is_like": false,
+      "score": null,
+      "is_bookmark": false,
+      "company": {
+        "id": 43545,
+        "industry_name": "IT, 캐튼츠",
+        "application_response_stats": {
+          "avg_rate": 50.0,
+          "level": "low",
+          "delayed_count": 0,
+          "avg_day": null,
+          "remained_count": 0,
+          "type": "applied_reply_done"
+        },
+        "name": "제로원에이아이"
+      },
+      "annual_to": 10,
+      "title_img": {
+        "origin": "https://static.wanted.co.kr/images/company/43545/fssj0hfxfmifcbyg__1080_790.jpg",
+        "thumb": "https://static.wanted.co.kr/images/company/43545/fssj0hfxfmifcbyg__400_400.jpg"
+      },
+      "compare_country": true,
+      "due_time": null,
+      "like_count": 0,
+      "id": 166685,
+      "logo_img": {
+        "origin": "https://static.wanted.co.kr/images/wdes/0_4.87af5312.jpg",
+        "thumb": "https://static.wanted.co.kr/images/wdes/0_5.87af5312.jpg"
+      },
+      "address": {
+        "location_key": "gyeonggi",
+        "district": "성남시",
+        "country": "한국",
+        "location": "경기",
+        "full_location": "성남시 창업로 43, ZeroOneAI 판교 AI Labs 기업부설연구소",
+        "district_key": "gyeonggi.seongnam-si"
+      },
+      "matching_score": null,
+      "position": "LLMOps Ops / AI 모델 개발 엔지니어",
+      "is_recommended": false,
+      "reward": {
+        "formatted_total": "100만원",
+        "formatted_recommender": "50만원",
+        "formatted_recommendee": "50만원"
+      },
+      "category_tags": [
+        {
+          "parent_id": 518,
+          "id": 674
+        }
+      ],
+      "annual_from": 3
+    }
+  ],
+  "is_score": true
+}

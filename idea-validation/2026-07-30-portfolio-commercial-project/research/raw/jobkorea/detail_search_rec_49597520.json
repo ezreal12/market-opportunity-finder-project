@@ -1,0 +1,8 @@
+{
+  "giNo": "49597520",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/49597520",
+  "page_title": "㈜씨엠엔피 채용 - [경력] AI 개발자 (AI Engineer) 채용 | 잡코리아",
+  "fetch_method": "curl GET https://www.jobkorea.co.kr/Recruit/GI_Read_Comt_Ifrm?Gno={gino}&isHiringCenter=false&hideMapView=false (iframe endpoint containing 상세요강)",
+  "extracted_text": "포지션 및 자격요건\n \n \n \n \n \n \n \n AI 개발자 (AI Engineer) ( 1명 ) \n \n \n \n \n \n \n \n 담당업무\n ㆍAI/ML 모델 연구 개발: AICC 및 자사 서비스에 적용될 자연어 처리(NLP), 음성 인식(STT/TTS) 등 인공지능 모델 설계 및 학습\n ㆍ생성형 AI 모델<span style=\"font-family: \"맑은 고딕\"; letter-spacing: 0px; font-variant-numeric: tabular-nums; color: rgb(0, 0, 0); backgroun",
+  "extraction_format": "A"
+}

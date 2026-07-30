@@ -1,0 +1,14 @@
+{
+  "company": "네이버(NAVER Corp)",
+  "isListed": true,
+  "market": "KOSPI",
+  "ticker": "035420",
+  "dartCorpCik": "00266961",
+  "fiscalYear": "2025 (2026년 3월 제출 사업보고서 추정)",
+  "avgPayPerEmployeeKRW": 146000000,
+  "avgPayPerEmployeeDisplay": "1억 4,600만원",
+  "reportUrl": "https://dart.fss.or.kr/navi/searchNavi.do?naviCrpCik=00266961&naviCrpNm=%EB%84%A4%EC%9D%B4%EB%B2%84&naviCode=A002",
+  "sourceUsed": "https://www.greened.kr/news/articleView.html?idxno=341599 (녹색경제신문, 2026.05.29, 정보통신업체 50곳 2025년 사업보고서 기재 임직원 1인당 평균연봉 조사 인용)",
+  "confidence": "medium - DART 원문 뷰어(JS 렌더링)를 WebFetch로 직접 열람하지 못해 사업보고서를 인용한 뉴스기사를 2차 출처로 사용함. 사업보고서 원문 대조 필요.",
+  "note": "DART 통합검색/navi 페이지 접속은 확인했으나 사업보고서 본문(직원현황 섹션) 자체는 WebFetch로 렌더링되지 않아 수치를 직접 발췌하지 못함. 신뢰할 수 있는 언론 보도(2025 사업보고서 인용)로 대체 기록."
+}

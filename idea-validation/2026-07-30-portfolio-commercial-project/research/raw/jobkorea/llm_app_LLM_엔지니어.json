@@ -1,0 +1,32 @@
+{
+  "source": "jobkorea",
+  "category": "llm_app",
+  "keyword": "LLM 엔지니어",
+  "url": "https://www.jobkorea.co.kr/Search/?stext=LLM%20%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4",
+  "fetchedAt": "2026-07-29",
+  "note": "WebFetch로 HTML 검색결과 페이지를 조회 후 텍스트 추출한 결과.",
+  "totalCountText": "총 332건의 검색결과",
+  "totalCount": 332,
+  "items": [
+    {"rank":1,"company":"㈜에이치시스템즈","title":"Graph RAG 플랫폼 구축 전문가","region":"서울 금천구","career":"경력무관","giNo":"49668156"},
+    {"rank":2,"company":"한국비앤에스시스템(주)","title":"ISP 컨설팅 AA 인력","region":"서울 강남구","career":"경력 15년↑","giNo":"49664777"},
+    {"rank":3,"company":"㈜시에리텍","title":"Embedded Linux 개발자 경력직","region":"서울 강서구","career":"경력 2년↑","giNo":"49634009"},
+    {"rank":4,"company":"㈜팝콘사","title":"AI Agent · LLM 기반 SDV 플랫폼 개발자","region":"서울 강남구","career":"경력무관","giNo":"49579356"},
+    {"rank":5,"company":"㈜휴먼교육센터","title":"AI인공지능/빅데이터/풀스택 부트캠프","region":"충남 천안시 외","career":"신입·경력","giNo":"49572243"},
+    {"rank":6,"company":"㈜브릿지코드","title":"AI 인프라 & LLM 엔지니어","region":"경기 성남시","career":"경력 3년↑","giNo":"49432929"},
+    {"rank":7,"company":"㈜카카오","title":"Multimodal LLM Research Engineer","region":"경기 성남시","career":"경력","giNo":"49454779"},
+    {"rank":8,"company":"지에스에프솔루션","title":"AI/ML·LLM 엔지니어 (신입)","region":"경기 성남시","career":"신입","giNo":"49585325"},
+    {"rank":9,"company":"지에스에프솔루션","title":"AI/ML·LLM 엔지니어 (경력)","region":"경기 성남시","career":"경력 5년↑","giNo":"49585294"},
+    {"rank":10,"company":"㈜카카오","title":"LLM Research Engineer (Pre-training)","region":"경기 성남시","career":"신입·경력","giNo":"49474841"},
+    {"rank":11,"company":"㈜핀노드","title":"ML/LLM 엔지니어 선임연구원","region":"서울 서초구","career":"경력 3년↑","giNo":"49452135"},
+    {"rank":12,"company":"미래융합교육원","title":"커스텀 AI 시스템 개발자 과정 부트캠프","region":"대전 서구 외","career":"신입·경력","giNo":"49356945"},
+    {"rank":13,"company":"㈜이자(eZar Inc.)","title":"LLM & RAG 엔지니어","region":"서울 영등포구 외","career":"경력 2년↑","giNo":"49340060"},
+    {"rank":14,"company":"㈜시선아이티","title":"AI Agent Engineer LLM","region":"서울 금천구","career":"경력무관","giNo":"49647026"},
+    {"rank":15,"company":"아드리엘","title":"AI Agent Engineer (LLM)","region":"서울 종로구","career":"경력 5년↑","giNo":"49393516"},
+    {"rank":16,"company":"몬드리안에이아이","title":"AI/LLM Agent Engineer","region":"인천 연수구","career":"경력 4년↑","giNo":"49491013"},
+    {"rank":17,"company":"컴앤휴먼","title":"생성형 AI(LLM) 엔지니어","region":"서울 서초구","career":"경력무관","giNo":"49501900"},
+    {"rank":18,"company":"휴먼교육센터","title":"LLM-SLM-VLM 모델 튜닝 강사","region":"서울 영등포구","career":"경력 3년↑","giNo":"49571382"},
+    {"rank":19,"company":"㈜씨에스리","title":"AI에이전트/로보틱스 ML 엔지니어","region":"서울 마포구","career":"경력 2년↑","giNo":"49663604"},
+    {"rank":20,"company":"㈜모베이스전자","title":"연구기획/AI 엔지니어","region":"경기 수원시","career":"경력 3년↑","giNo":"49413584"}
+  ]
+}

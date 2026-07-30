@@ -1,0 +1,8 @@
+{
+  "giNo": "49531403",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/49531403",
+  "page_title": "㈜이모셔널씨어터 채용 - AI 엔지니어 | 잡코리아",
+  "fetch_method": "curl GET https://www.jobkorea.co.kr/Recruit/GI_Read_Comt_Ifrm?Gno={gino}&isHiringCenter=false&hideMapView=false (iframe endpoint containing 상세요강)",
+  "extracted_text": "포지션 및 자격요건\n \n \n \n \n \n \n \n AI 엔지니어 ( ○명 ) \n \n \n \n 우리 회사는 최신 생성형 AI 기술을 단순히 테스트하는 것을 넘어, 이를 유기적으로 통합하고 연동하여 실제 업무와 서비스를 혁신할 `AI 엔지니어`를 찾고 있습니다. 텍스트, 이미지, 오디오 등 다양한 AI API를 다루는 데 능숙하며, 여러 AI 에이전트가 협력하는 파이프라인을 설계해 본 경험이 있는 분이라면 대환영입니다. 흩어진 프롬프트와 지식을 체계적으로 자산화할 수 있는 꼼꼼함까지 갖춘 분을 기다립니다.",
+  "extraction_format": "A"
+}

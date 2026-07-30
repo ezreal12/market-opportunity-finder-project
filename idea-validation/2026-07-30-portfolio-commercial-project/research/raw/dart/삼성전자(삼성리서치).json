@@ -1,0 +1,15 @@
+{
+  "company": "삼성전자(삼성리서치)",
+  "isListed": true,
+  "market": "KOSPI",
+  "ticker": "005930",
+  "fiscalYear": "2025 (2026년 3월 제출 사업보고서)",
+  "avgPayPerEmployeeKRW": 158000000,
+  "avgPayPerEmployeeDisplay": "1억 5,800만원",
+  "employeeCount": 128881,
+  "avgTenureYears": 13.7,
+  "reportUrl": "https://dart.fss.or.kr/dsab001/main.do?autoSearch=true&textCrpNM=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90",
+  "sourceUsed": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202603110712268750684 (대한경제, 2026.03.11, 삼성전자 사업보고서 기준 보도)",
+  "confidence": "medium-high - 언론 보도가 사업보고서를 명시적으로 인용, 전년대비 증가율(21.5%)까지 일치하는 구체적 수치. DART 원문 직접 대조는 실패.",
+  "note": "'삼성리서치'는 삼성전자 DX부문 산하 사내 연구조직으로 별도 법인이 아니며 별도 사업보고서를 제출하지 않음. 따라서 삼성전자 전사(전체 사업부문 통합) 1인평균급여액을 기재함. 삼성리서치 조직 단위의 급여만 별도로 공시되지 않음."
+}

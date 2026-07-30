@@ -1,0 +1,16 @@
+{
+  "company": "크래프톤",
+  "isListed": true,
+  "market": "KOSPI",
+  "ticker": "259960",
+  "fiscalYear": "2025 (2026년 3월 제출 사업보고서 추정)",
+  "avgPayPerEmployeeKRW": 129000000,
+  "avgPayPerEmployeeDisplay": "1억 2,900만원",
+  "reportUrl": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20260316002104",
+  "sourceUsed": [
+    "https://www.greened.kr/news/articleView.html?idxno=341599 (2026.05.29, 2025사업연도 인용)",
+    "https://kr.aving.net/news/articleView.html?idxno=1808756 (2026년 게임사 실적/연봉 기사, 1억1200만원~1.3억 수준 언급, 다소 상이)"
+  ],
+  "confidence": "medium - 복수 언론이 1.2~1.3억원대로 유사하게 보도. 정확한 소수점 원 단위는 DART 원문 대조 필요.",
+  "note": "2025.08 반기보고서(krafton.com PDF) 및 2026.03 사업보고서(KIND acptno 20260316002104) 존재 확인, 원문 렌더링은 실패."
+}

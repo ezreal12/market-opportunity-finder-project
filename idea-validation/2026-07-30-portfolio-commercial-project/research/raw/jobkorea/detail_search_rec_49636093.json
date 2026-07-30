@@ -1,0 +1,8 @@
+{
+  "giNo": "49636093",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/49636093",
+  "page_title": "솔트웨어㈜ 채용 - [경력] AI/LLM 엔지니어 채용 | 잡코리아",
+  "fetch_method": "curl GET https://www.jobkorea.co.kr/Recruit/GI_Read_Comt_Ifrm?Gno={gino}&isHiringCenter=false&hideMapView=false (iframe endpoint containing 상세요강)",
+  "extracted_text": "style=\"font-size: 10pt;\">부문\n 담당업무\n 필요 역량 우대사항\n 채용인원\n \n \n \n \n \n\n \n AI/LLM 엔지니어 채용\n(경력)\n\n \n \n ●  LLM 기반  RAG 파이프라인  설계  및  개발●   데이터  전처리  및  검색  고도화●   Vector DB 구축  및  운영● LLM 파인튜닝(Fine-Tuning) 및 프롬프트 엔지니어링●   AI 서비스  API 연동  및  배포\n \n \n \n \n ●   AI/ML 엔지니어링  또는  백엔드/소프트웨어  개발  실무  경력  5년  이상 ●  LLM 관련  라이브러리(LangChain, LlamaIndex, Hugging Face 등) 실무  활용●   RAG 아키텍처에  대한  깊은  이해도를  바탕으로, 실제  프로덕션 환경에  RAG 기반  시스템을  구축  운영경험●   Vector DB 활용  경험  및  관계형/비관계형  데이터베이스(MySQL, PostgreSQL, MongoDB 등) 사용  경험\n \n \n ●   대용량  트래픽  환경  또는  MAU가  높은  B2C/B2B 실서비스에  AI 모델을  배포하고  최적화해  본  경험자●   MLflow, Kubeflow, Ray, vLLM 등을  활용한  AI 모델의  생애주기  관리 및  서빙  최적화  경험자●   Clustering,Classification, 이상탐지 등 ML/DL 모델 학습 경험●   NLP/자연어  처리  관련  석/박사  학위를  보유하시거나, 최신  논문리서치  및  오픈소스  생태계(GitHub 등) 기여  경험자\n\n \n 경력\n 0명\n \n \n\n \n\n \n\n \n\n \n \n\n \n \n\n \n\n \n \n \n \n \n \n \n \n 근무 조건ㆍ근무 형태 : 정규직 (수습기간 3개월)\n\n ㆍ근무 요일 : 주 5일제 (월 ~ 금)\n ㆍ급여 : 회사 내규에 따름\n \n \n \n \n \n \n \n\n \n\n \n \n \n \n공통 요건\n ㆍ학력 무관\n ㆍ나이/성별 무관\n ㆍ해외 여행에 결격 사유가 없는 자ㆍ포트폴리오  또는  GitHub 링크  필수 제출\n\n \n\n 기타 사항\n ㆍ입사지원 서류에 허위 사실이 발견될 경우 채용확정 이후라도 채용이 취소될 수 있습니다.\n\n \n \n \n \n \n \n \n\n \n\n \n \n \n \n \n \n \n 지원 방법\n ㆍ접수 방법 : 잡코리아 입사 지원\n ㆍ제출 서류 : 이력서, 경력기술서, 자기소개서 제출",
+  "extraction_format": "B"
+}

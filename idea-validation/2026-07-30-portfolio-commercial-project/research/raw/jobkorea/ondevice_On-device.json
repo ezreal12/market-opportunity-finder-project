@@ -1,0 +1,32 @@
+{
+  "source": "jobkorea",
+  "category": "ondevice",
+  "keyword": "On-device",
+  "url": "https://www.jobkorea.co.kr/Search/?stext=On-device",
+  "fetchedAt": "2026-07-29",
+  "note": "WebFetch로 HTML 검색결과 페이지를 조회 후 텍스트 추출한 결과. 검색어와 무관한 결과(제약/의료기기 영업 등)가 다수 섞여 노출됨.",
+  "totalCountText": "총 74건",
+  "totalCount": 74,
+  "items": [
+    {"rank":1,"company":"㈜플랜티넷","title":"AI 개발 (병특, 전문연구요원 석사)","region":"경기 성남시","career":"신입·경력1년↑","giNo":"49564265"},
+    {"rank":2,"company":"존슨앤드존슨","title":"의료기기 영업 - Electrophysiology(서울)","region":"서울 용산구","career":"신입·경력1년↑","giNo":"49595569"},
+    {"rank":3,"company":"한국애보트㈜","title":"HF Therapy Development Specialist","region":"서울 강남구","career":"경력3년↑","giNo":"49590324"},
+    {"rank":4,"company":"한국애보트㈜","title":"진단사업부 RA Specialist","region":"서울 강남구","career":"경력3년↑","giNo":"49470987"},
+    {"rank":5,"company":"존슨앤드존슨","title":"Commercial Excellence & Operation Specialist","region":"대구 중구","career":"경력2년↑","giNo":"49551080"},
+    {"rank":6,"company":"㈜이스트소프트","title":"일본 사업개발 및 Product PM","region":"서울 서초구","career":"경력2년↑","giNo":"49499408"},
+    {"rank":7,"company":"존슨앤드존슨","title":"Commercial Coordinator - Heart Recovery","region":"대구 중구","career":"경력1년↑","giNo":"49515946"},
+    {"rank":8,"company":"페블스퀘어","title":"Edge AI Model Optimization Engineer","region":"경기 성남시","career":"경력3년↑","giNo":"49386751"},
+    {"rank":9,"company":"㈜오토시스","title":"AIoT HW-펌웨어 개발 연구원 채용","region":"서울 금천구","career":"경력3년↑","giNo":"49639654"},
+    {"rank":10,"company":"㈜디밀리언","title":"비젼&로봇 개발자(경력/신입) 모집","region":"경기 광명시","career":"경력3년↑","giNo":"49551001"},
+    {"rank":11,"company":"㈜휴먼비젼","title":"B2G, 공공기관 영업","region":"충남 예산군","career":"경력5년↑","giNo":"49450494"},
+    {"rank":12,"company":"딥파인","title":"AI Agent 개발","region":"서울 용산구","career":"경력5년↑","giNo":"49374651"},
+    {"rank":13,"company":"㈜오디에스오","title":"의료 AI 및 디지털 진단/치료기기 개발 CTO 채용","region":"경기 성남시","career":"신입·경력","giNo":"49495938"},
+    {"rank":14,"company":"㈜메쥬","title":"의료기기 임베디드 펌웨어 개발자 채용","region":"강원 원주시","career":"경력무관","giNo":"49531405"},
+    {"rank":15,"company":"인포비정보기술","title":"차세대 산업용 시스템/플랫폼 및 R&D 개발자 대규모 채용","region":"대전 서구 외 5","career":"경력3년↑","giNo":"49428179"},
+    {"rank":16,"company":"삼원FA㈜","title":"기술연구소 하드웨어(H/W) 엔지니어 경력 채용","region":"부산 해운대구 외 14","career":"경력3년↑","giNo":"49326881"},
+    {"rank":17,"company":"㈜메쥬","title":"하드웨어 엔지니어 (필드 불량 분석 및 수리 담당)","region":"강원 원주시","career":"경력무관","giNo":"49505799"},
+    {"rank":18,"company":"㈜스텔라비전","title":"Vision AI 엔지니어","region":"서울 강서구","career":"경력무관","giNo":"49327156"},
+    {"rank":19,"company":"㈜메쥬","title":"MEZOO 정부과제(R&D/비R&D) 기획(박사급)","region":"강원 원주시","career":"경력5년↑","giNo":"49308501"},
+    {"rank":20,"company":"㈜초이스테크코리아","title":"AI / 컴퓨터 비전 주니어 개발자 (외국인)","region":"경기 용인시","career":"신입·경력2년↑","giNo":"49662596"}
+  ]
+}

@@ -1,0 +1,188 @@
+[
+  {
+    "id": 54576008,
+    "title": "MLOps Engineer",
+    "company": "씨어스테크놀로지",
+    "stacks": null
+  },
+  {
+    "id": 54575941,
+    "title": "Data Engineer",
+    "company": "씨어스테크놀로지",
+    "stacks": null
+  },
+  {
+    "id": 54567865,
+    "title": "AI 소프트웨어 풀스택 개발자",
+    "company": "로이드케이",
+    "stacks": null
+  },
+  {
+    "id": 54508194,
+    "title": "Frontend Engineer (MLOps, Vision AI Platform)",
+    "company": "아이벡스",
+    "stacks": null
+  },
+  {
+    "id": 54508179,
+    "title": "[전문연구요원]로봇 제어 플랫폼 개발 엔지니어",
+    "company": "아이벡스",
+    "stacks": null
+  },
+  {
+    "id": 54408524,
+    "title": "로봇핸드 AI 기술개발",
+    "company": "원익로보틱스",
+    "stacks": null
+  },
+  {
+    "id": 54519901,
+    "title": "데이터 사이언티스트 (Lead)",
+    "company": "핀다",
+    "stacks": null
+  },
+  {
+    "id": 54517432,
+    "title": "쿠버네티스(Kubernetes) 엔지니어",
+    "company": "오픈소스컨설팅",
+    "stacks": null
+  },
+  {
+    "id": 54488790,
+    "title": "런드리24 백엔드 개발자",
+    "company": "의식주컴퍼니(런드리고)",
+    "stacks": null
+  },
+  {
+    "id": 54474392,
+    "title": "AI개발자(LLM/VLM) 채용 [신입지원가능]",
+    "company": "(주)위시",
+    "stacks": null
+  },
+  {
+    "id": 54474590,
+    "title": "AI개발자(컴퓨터 비전) 채용",
+    "company": "(주)위시",
+    "stacks": null
+  },
+  {
+    "id": 54485682,
+    "title": "[AI CX사업부문] 데이터 엔지니어",
+    "company": "플래티어",
+    "stacks": null
+  },
+  {
+    "id": 54483607,
+    "title": "[AI 학습플랫폼] 데이터 엔지니어/Mid-Senior(재택근무 가능)",
+    "company": "캐치잇플레이",
+    "stacks": null
+  },
+  {
+    "id": 54483531,
+    "title": "자율주행 알고리즘 개발자",
+    "company": "에이스웍스코리아",
+    "stacks": null
+  },
+  {
+    "id": 54483599,
+    "title": "[AI 학습플랫폼] ML 엔지니어 (재택근무 가능)",
+    "company": "캐치잇플레이",
+    "stacks": null
+  },
+  {
+    "id": 54462523,
+    "title": "FDE (AI Engineering)",
+    "company": "에스투더블유",
+    "stacks": null
+  },
+  {
+    "id": 54462530,
+    "title": "FDE (AI Platform Engineering)",
+    "company": "에스투더블유",
+    "stacks": null
+  },
+  {
+    "id": 54470210,
+    "title": "Energy AI Team/FullStack AI Engineer",
+    "company": "브이젠",
+    "stacks": null
+  },
+  {
+    "id": 54394541,
+    "title": "[전문연구요원]로봇 시스템 비전 소프트웨어 엔지니어",
+    "company": "아이벡스",
+    "stacks": null
+  },
+  {
+    "id": 54405169,
+    "title": "생성형 AI 플랫폼 및 에이전트 개발 풀스택 개발자",
+    "company": "브릭에이아이",
+    "stacks": null
+  },
+  {
+    "id": 54427093,
+    "title": "풀스택 개발자 채용",
+    "company": "이네이블러",
+    "stacks": null
+  },
+  {
+    "id": 54384491,
+    "title": "광학 어플리케이션 엔지니어 (Optical Application Engineer)",
+    "company": "아이벡스",
+    "stacks": null
+  },
+  {
+    "id": 54382766,
+    "title": "MLOps 엔지니어 (3~10년)",
+    "company": "WATA Inc.",
+    "stacks": null
+  },
+  {
+    "id": 54360335,
+    "title": "R&BD사업본부 피지컬 AI 데이터 처리 연구개발자",
+    "company": "캠틱종합기술원",
+    "stacks": null
+  },
+  {
+    "id": 54366019,
+    "title": "[VISION AI 솔루션] AI개발자",
+    "company": "에이아이썸",
+    "stacks": null
+  },
+  {
+    "id": 54363223,
+    "title": "SW 플랫폼·데이터 파이프라인 엔지니어",
+    "company": "긴트",
+    "stacks": null
+  },
+  {
+    "id": 54360680,
+    "title": "AI 엔지니어 (거제)",
+    "company": "아이제라",
+    "stacks": null
+  },
+  {
+    "id": 54334105,
+    "title": "2D Vision & Foundation Model Engineer(전문연구요원 가능)",
+    "company": "씨메스",
+    "stacks": null
+  },
+  {
+    "id": 54326604,
+    "title": "AI Artist / LLM Engineer(3~5년)",
+    "company": "블루개러지",
+    "stacks": null
+  },
+  {
+    "id": 54326600,
+    "title": "AI Artist / LLM Engineer(9년~)",
+    "company": "블루개러지",
+    "stacks": null
+  },
+  {
+    "id": 54326597,
+    "title": "AI Artist / LLM Engineer(6~8년)",
+    "company": "블루개러지",
+    "stacks": null
+  }
+]

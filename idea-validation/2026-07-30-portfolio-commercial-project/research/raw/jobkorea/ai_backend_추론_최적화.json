@@ -1,0 +1,32 @@
+{
+  "source": "jobkorea",
+  "category": "ai_backend",
+  "keyword": "추론 최적화",
+  "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%B6%94%EB%A1%A0%20%EC%B5%9C%EC%A0%81%ED%99%94",
+  "fetchedAt": "2026-07-29",
+  "note": "WebFetch로 HTML 검색결과 페이지를 조회 후 텍스트 추출한 결과.",
+  "totalCountText": "총 150건의 검색결과",
+  "totalCount": 150,
+  "items": [
+    {"rank":1,"company":"웍스피어(유)","title":"AI 매칭 엔진 PO","region":"서울 서초구","career":"경력 5년↑","giNo":"49524543"},
+    {"rank":2,"company":"㈜비상교육","title":"Backend 및 AI 플랫폼 개발자","region":"경기 과천시","career":"경력 10년↑","giNo":"49443434"},
+    {"rank":3,"company":"㈜엑셈","title":"Data Scientist, AI Engineer, FDE","region":"서울 강서구","career":"경력 2년↑","giNo":"49649759"},
+    {"rank":4,"company":"㈜사이버텔브릿지","title":"AI 개발 경력자 채용","region":"서울 구로구","career":"경력 3년↑","giNo":"49425161"},
+    {"rank":5,"company":"원스토어","title":"ML Engineer (Machine Learning)","region":"경기 성남시","career":"경력 5년↑","giNo":"49655929"},
+    {"rank":6,"company":"삼일회계법인","title":"LLMOps Engineer 채용","region":"서울 용산구","career":"경력 3년↑","giNo":"49548165"},
+    {"rank":7,"company":"엔에이치엔클라우드","title":"AX컨설팅(정규직 전환형 인턴)","region":"경기 성남시","career":"신입","giNo":"49472701"},
+    {"rank":8,"company":"㈜카카오","title":"LLM Research Engineer (Pre-training)","region":"경기 성남시","career":"신입·경력","giNo":"49474841"},
+    {"rank":9,"company":"㈜빅밸류","title":"AI 에이전트 연구원 채용","region":"서울 성동구","career":"신입","giNo":"49554338"},
+    {"rank":10,"company":"㈜누리미디어","title":"AI 서비스 백엔드 개발자","region":"서울 마포구","career":"경력 6년↑","giNo":"49636454"},
+    {"rank":11,"company":"메가존클라우드㈜","title":"AIR 부문 AI 전문 Engineer","region":"경기 과천시","career":"신입·경력 1년↑","giNo":"49327201"},
+    {"rank":12,"company":"㈜비상교육","title":"GPU 최적화 엔지니어 (DevOps)","region":"경기 과천시","career":"경력 10년↑","giNo":"49442825"},
+    {"rank":13,"company":"한국정보공학㈜","title":"AI 엔지니어 경력직 채용","region":"경기 성남시","career":"경력 3년↑","giNo":"49494965"},
+    {"rank":14,"company":"㈜플랜티넷","title":"AI 개발 (병특, 전문연구요원)","region":"경기 성남시","career":"신입·경력 1년↑","giNo":"49564265"},
+    {"rank":15,"company":"넷마블","title":"AI 엔지니어(VLM/음성 에이전트)","region":"서울 구로구","career":"경력 2년↑","giNo":"49500612"},
+    {"rank":16,"company":"베스핀글로벌㈜","title":"AI 기획 담당자 영입","region":"서울 서초구","career":"경력 7년↑","giNo":"49313958"},
+    {"rank":17,"company":"㈜웹젠","title":"게임용 SDK 및 앱 개발","region":"경기 성남시","career":"경력 3년↑","giNo":"49512060"},
+    {"rank":18,"company":"㈜네오랩컨버전스","title":"풀스택 개발자","region":"서울 구로구","career":"경력 10년↑","giNo":"49396604"},
+    {"rank":19,"company":"㈜씨어스","title":"MLOps Engineer","region":"경기 성남시","career":"경력 5년↑","giNo":"49482118"},
+    {"rank":20,"company":"㈜누리미디어","title":"주니어 AI 개발자","region":"서울 마포구","career":"경력무관","giNo":"49507265"}
+  ]
+}

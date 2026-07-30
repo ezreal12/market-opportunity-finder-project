@@ -1,0 +1,32 @@
+{
+  "source": "jobkorea",
+  "category": "llm_app",
+  "keyword": "GenAI",
+  "url": "https://www.jobkorea.co.kr/Search/?stext=GenAI",
+  "fetchedAt": "2026-07-29",
+  "note": "WebFetch로 HTML 검색결과 페이지를 조회 후 텍스트 추출한 결과.",
+  "totalCountText": "총 39건",
+  "totalCount": 39,
+  "items": [
+    {"rank":1,"company":"한영회계법인","title":"Customer 팀 (Data Scientist, AI 서비스 기획/구현) 컨설턴트 경력직","region":"서울 영등포구","career":"경력10년↑","giNo":"49473629"},
+    {"rank":2,"company":"동국시스템즈㈜","title":"RPA 프로젝트 PL, 개발자 모집","region":"서울 중구","career":"경력5년↑","giNo":"49660256"},
+    {"rank":3,"company":"두산","title":"AI 프로젝트 개발/구축 경력사원 수시채용","region":"서울 중구","career":"경력","giNo":"49388622"},
+    {"rank":4,"company":"한국오라클(유)","title":"MySQL 솔루션 엔지니어","region":"서울 강남구","career":"경력5년↑","giNo":"49538672"},
+    {"rank":5,"company":"메가존클라우드㈜","title":"클라우드 보안 컨설턴트 채용 (GRC/금융/거버넌스)","region":"경기 과천시","career":"신입·경력1년↑","giNo":"49429520"},
+    {"rank":6,"company":"㈜포티투마루","title":"AI Engineer 채용","region":"서울 서초구","career":"경력무관","giNo":"49469683"},
+    {"rank":7,"company":"두산","title":"디지털이노베이션 경력사원 수시채용","region":"서울 중구","career":"경력","giNo":"49388582"},
+    {"rank":8,"company":"㈜비즈테크아이","title":"AI 엔지니어(PM/PL) 모집","region":"서울 강서구","career":"경력8년↑","giNo":"49494438"},
+    {"rank":9,"company":"메가존클라우드㈜","title":"AIR Platform Backend Developer, 플랫폼 기획 채용","region":"경기 과천시","career":"경력3년↑","giNo":"49656849"},
+    {"rank":10,"company":"베스핀글로벌㈜","title":"AI 기획 담당자 영입","region":"서울 서초구","career":"경력7년↑","giNo":"49313958"},
+    {"rank":11,"company":"메가존클라우드㈜","title":"AIR 부문 AI 전문 Engineer 채용","region":"경기 과천시","career":"신입·경력1년↑","giNo":"49327201"},
+    {"rank":12,"company":"㈜아이티아이즈","title":"기술연구소 AI Engineer 개발자 채용","region":"서울 영등포구","career":"경력","giNo":"49496714"},
+    {"rank":13,"company":"㈜소다라이브","title":"생성형 AI 영상 크리에이터 모집","region":"서울 강남구","career":"경력무관","giNo":"49562491"},
+    {"rank":14,"company":"㈜나노아이티","title":"AI/AX 기반 SaaS 서비스 기획 및 사업관리 PM 모집","region":"대구 수성구","career":"경력3년↑","giNo":"49416576"},
+    {"rank":15,"company":"㈜유엔파인","title":"2026년 하반기 AI사업팀 신입/경력 사원 채용","region":"서울 성동구","career":"신입·경력2년↑","giNo":"49587974"},
+    {"rank":16,"company":"안진회계법인","title":"딜로이트 컨설팅 AI 전문 컨설턴트 경력직","region":"서울 영등포구","career":"경력3년↑","giNo":"49285995"},
+    {"rank":17,"company":"㈜이노션","title":"AI 엔지니어 (Data/Analytics) 상시채용 인재풀","region":"서울 강남구","career":"경력1년↑","giNo":"49645235"},
+    {"rank":18,"company":"㈜딥오토","title":"Backend Engineer (AI Platform)","region":"서울 강남구","career":"신입·경력1년↑","giNo":"49434191"},
+    {"rank":19,"company":"에너자이","title":"AI 최적화 Researcher","region":"서울 강남구","career":"경력무관","giNo":"49541598"},
+    {"rank":20,"company":"에너자이","title":"AI 컴파일러 엔지니어","region":"서울 강남구","career":"경력무관","giNo":"49483067"}
+  ]
+}

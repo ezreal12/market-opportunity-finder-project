@@ -1,0 +1,11 @@
+{
+  "company": "아이제라",
+  "found": false,
+  "searched_at": "2026-07-29",
+  "note": "잡코리아(jobkorea.co.kr)에서 '아이제라' 또는 'AIXERA' 명의의 연봉정보/기업정보 페이지를 찾지 못함. WebSearch로 '아이제라 잡코리아 연봉', '아이제라 AIXERA 잡코리아 연봉' 등 다수 쿼리 시도했으나 동명이 아닌 유사 상호(아이아, 아이즈원, 아이리스코리아 등)만 검색됨. 아이제라는 제조 AI 플랫폼(AIXERA Factory OS) 스타트업으로 언론 보도는 확인되나 잡코리아에 연봉 데이터가 등록되어 있지 않은 것으로 판단됨.",
+  "queries_tried": [
+    "아이제라 잡코리아 연봉 site:jobkorea.co.kr",
+    "아이제라 IZERA 로봇 채용 회사",
+    "아이제라 AIXERA 잡코리아 연봉 site:jobkorea.co.kr"
+  ]
+}

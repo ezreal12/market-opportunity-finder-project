@@ -1,0 +1,772 @@
+<!DOCTYPE html><html lang="ko" data-sentry-component="RootLayout" data-sentry-source-file="layout.tsx"><head data-locator-hook-status-message="loading: No valid renderers found." translate="no"><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"/><link rel="stylesheet" href="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/css/868396d4d0a9941d.css" data-precedence="next"/><link rel="stylesheet" href="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/css/3d153221300d2904.css" data-precedence="next"/><link rel="stylesheet" href="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/css/8deda6b19d7f8eed.css" data-precedence="next"/><link rel="stylesheet" href="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/css/94931280c4b7aab5.css" data-precedence="next"/><link rel="stylesheet" href="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/css/40da05388f10c535.css" data-precedence="next"/><link rel="stylesheet" href="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/css/9300080e5dc06717.css" data-precedence="next"/><link rel="stylesheet" href="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/css/9bc1ffd3896e0178.css" data-precedence="next"/><link rel="preload" as="script" fetchPriority="low" href="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/chunks/webpack-bff9920424539d2e.js"/><script src="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/chunks/28066e38-e32c490b6a638511.js" async=""></script><script src="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/chunks/2032-00aa405c2134d53d.js" async=""></script><script src="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/chunks/main-app-8bc65a959baada71.js" async=""></script><script src="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/chunks/715f4ff8-402b7b1b94ca7249.js" async=""></script><script src="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/chunks/5476-5f0820f39b5b3b10.js" async=""></script><script src="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/chunks/6388-055c176fc1ff8b19.js" async=""></script><script src="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/chunks/8041-a00da3d7f366b27c.js" async=""></script><script src="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/chunks/3087-01b7a93b8484edee.js" async=""></script><script src="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/chunks/6352-9a91eb4633b4d832.js" async=""></script><script src="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/chunks/1964-bb5aafe7fb3f71b4.js" async=""></script><script src="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/chunks/533-6184b621839d7d34.js" async=""></script><script src="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/chunks/app/layout-c268ce5d9a646d12.js" async=""></script><script src="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/chunks/182-d70bca0b0bd0a232.js" async=""></script><script src="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/chunks/9163-09c354c20304184a.js" async=""></script><script src="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/chunks/app/error-9e813a9fd7889152.js" async=""></script><script src="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/chunks/app/not-found-fe3deb7ae1a381d5.js" async=""></script><script src="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/chunks/12f8fac4-aff5c83c6b313fe4.js" async=""></script><script src="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/chunks/9602-42e1bbd4740d955f.js" async=""></script><script src="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/chunks/8805-28ce396a28c7f845.js" async=""></script><script src="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/chunks/8391-26acac9d2ee4d285.js" async=""></script><script src="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/chunks/9679-e24f68d8bc835323.js" async=""></script><script src="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/chunks/app/Recruit/GI_Read_Comt_Ifrm/page-5bb11953a6f6b18b.js" async=""></script><script data-sentry-component="EnvScript" data-sentry-source-file="index.tsx">window.process = {env: {}};window.process.env = {"NEXT_PUBLIC_SHORT_ENV":"PRD","NEXT_PUBLIC_BUILD_ID":"CZ3-xtm9vxNAVDllR9_Hk","NEXT_PUBLIC_JOBKOREA_URL":"https://www.jobkorea.co.kr","NEXT_PUBLIC_JOBKOREA_IMAGE_URL":"https://imgs.jobkorea.co.kr","NEXT_PUBLIC_JOBKOREA_TEXT_IMAGE_URL":"https://img.jobkorea.co.kr","NEXT_PUBLIC_JOBKOREA_IMAGE_FILE_SERVER_URL":"https://file1.jobkorea.co.kr","NEXT_PUBLIC_ALBAMON_URL":"https://www.albamon.com","NEXT_PUBLIC_GAMEJOB_URL":"https://www.gamejob.co.kr","NEXT_PUBLIC_NINEHIRE_URL":"https://www.ninehire.com","NEXT_PUBLIC_CLICK_URL":"https://www.klik.co.kr/?utm_source=jk_pc&utm_medium=banner&utm_campaign=fam_site","NEXT_PUBLIC_AUTH_URL":"https://www.jobkorea.co.kr/Login/M_Login_Layer3?Re_Url=%2fRecruit%2fHome%2f_LayerLogin2%3fhome_domain%3dwww%26reUrl%3d%26funcId%3de4dd44a4-37c9-5d04-8744-0ab39d4922db&type=1","NEXT_PUBLIC_AD_BANNER_URL":"https://ads.jobkorea.co.kr","NEXT_PUBLIC_ASSETS_CF":"https://assets.jobkorea.co.kr","NEXT_PUBLIC_GA_ID":"G-GQWHSF87P4","NEXT_PUBLIC_GTM_ID":"GTM-WL56D3L","NEXT_PUBLIC_SENTRY_DSN":"https://f05e37a54b0cbfa1fb382857260dbc20@alog2.jobkorea.co.kr/8","NEXT_PUBLIC_JOBKOREA_MICT_URL":"https://mict.jobkorea.co.kr","NEXT_PUBLIC_DISPLAY_API_URL_JOBS":"https://display.jobkorea.co.kr","NEXT_PUBLIC_JOBKOREA_IMG_URL":"https://i.jobkorea.kr","NEXT_PUBLIC_IMAGE_FILE_SERVER_URL":"http://file2.jobkorea.co.kr","NEXT_PUBLIC_NAVER_MAP":"https://map.naver.com","NEXT_PUBLIC_BRAZE_API_KEY":"b9795c74-cdce-4881-a000-eb185c0d072e","NEXT_PUBLIC_BRAZE_ENDPOINT":"sdk.iad-05.braze.com","NEXT_PUBLIC_DISPLAY_API_URL_CPC":"https://pointmeter.jobkorea.co.kr","NEXT_PUBLIC_DISPLAY_PARTNER_API_URL":"https://display-partner.jobkorea.co.kr","NEXT_PUBLIC_CODE_S3_API_URL":"https://assets.jobkorea.co.kr/code/origin","NEXT_PUBLIC_DOTNET_API_URL":"https://www.jobkorea.co.kr","NEXT_PUBLIC_NEW_ASSETS_CF":"https://cdn-assets.jobkorea.co.kr","NEXT_PUBLIC_BFF_DISPLAY_API_URL":"https://jk-bff-display-api.jobkorea.co.kr","NEXT_PUBLIC_OTEL_ENABLED":"true","NEXT_PUBLIC_OTEL_METRIC_EXPORT_INTERVAL":"30000","NEXT_PUBLIC_OTEL_SERVICE_NAME":"jk-jobs-fe-web","NEXT_PUBLIC_OTEL_PROJECT_NAME":"jk-jobs","NEXT_PUBLIC_STATSIG_CLIENT_KEY":"client-at9ERrdqZg6jttX6vmSnFpo9qsXUNXsmmttv85JXQml","NEXT_PUBLIC_ASSETS_PREFIX":"https://frontend-app-cdn.jobkorea.co.kr/recruit/web"};</script><script src="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/chunks/polyfills-42372ed130431b0a.js" noModule=""></script></head><body><div hidden=""><!--$--><!--/$--></div><div class="section-content w-full bg-white [grid-area:content]" data-sentry-component="HtmlAutoResizeWrapperWidget" data-sentry-source-file="index.tsx"><div id="detail-content-header"></div><div class="flex items-center justify-center" id="details-section"><table class="w-full" style="table-layout:fixed" data-sentry-component="HtmlViewer" data-sentry-source-file="index.tsx"><tbody><tr><td class="detailTable"><div data-security-mode="restricted" id="detail-content" class="w-full html-viewer-content-reset select-none invisible opacity-0"><style>
+    /*
+      HBAI / JobKorea reusable draft template
+      - 잡코리아 상세요약형 템플릿 구조를 유지했습니다.
+      - 본문은 Senior AI Engineer(LLM Application) 공고 컨텍스트를 기준으로 작성했습니다.
+      - 잡코리아 에디터에 넣을 때는 필요 시 #dev-template-v2-root 전체를 복사해서 사용하세요.
+    */
+    :root {
+        --jk-primary: #3157dd;
+        --jk-primary-dark: #1f3da8;
+        --jk-text: #222222;
+        --jk-muted: #666666;
+        --jk-border: #e5e7eb;
+        --jk-soft: #f7f9ff;
+        --jk-bg: #ffffff;
+    }
+    * {
+        box-sizing: border-box;
+    }
+    body {
+        margin: 0;
+        padding: 32px 0;
+        background: #f3f4f6;
+        color: var(--jk-text);
+        font-family:
+            Pretendard,
+            -apple-system,
+            BlinkMacSystemFont,
+            "Segoe UI",
+            "Malgun Gothic",
+            "Apple SD Gothic Neo",
+            Arial,
+            sans-serif;
+        line-height: 1.65;
+        word-break: keep-all;
+    }
+    #dev-template-v2-root {
+        width: 887px;
+        max-width: 100%;
+        margin: 0 auto;
+        background: var(--jk-bg);
+        border: 1px solid var(--jk-border);
+        border-radius: 18px;
+        overflow: hidden;
+        box-shadow: 0 14px 40px rgba(15, 23, 42, 0.08);
+        font-size: 15px;
+    }
+    .detailed-summary-header {
+        background: linear-gradient(
+            135deg,
+            var(--jk-primary-dark),
+            var(--jk-primary)
+        );
+        color: #ffffff;
+    }
+    .header-wrap {
+        padding: 42px 44px;
+    }
+    .header p,
+    .corp-name p,
+    .subtitle p,
+    .description p {
+        margin: 0;
+    }
+    .corp-name {
+        margin-bottom: 10px;
+        opacity: 0.88;
+        font-size: 15px;
+    }
+    .subtitle p {
+        font-size: 30px;
+        line-height: 1.3;
+        letter-spacing: -0.03em;
+    }
+    .summary-pills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 18px;
+    }
+    .summary-pill {
+        display: inline-flex;
+        align-items: center;
+        min-height: 28px;
+        padding: 4px 11px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.16);
+        border: 1px solid rgba(255, 255, 255, 0.28);
+        font-size: 13px;
+        font-weight: 700;
+    }
+    .description-wrap {
+        display: none;
+    }
+    .detailed-summary-contents {
+        padding: 36px 44px 44px;
+    }
+    .detailed-summary-content {
+        margin-top: 34px;
+    }
+    .detailed-summary-content:first-child {
+        margin-top: 0;
+    }
+    .content-table {
+        width: 100%;
+        border-collapse: collapse;
+        border-spacing: 0;
+    }
+    .content-table td {
+        padding: 0;
+        vertical-align: top;
+    }
+    .heading {
+        margin: 0 0 18px;
+        padding: 0 0 12px;
+        border-bottom: 2px solid var(--jk-primary);
+        color: var(--jk-primary-dark);
+        font-size: 21px;
+        line-height: 1.35;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+    }
+    .icon-header {
+        display: inline-block;
+        width: 8px;
+        height: 8px;
+        margin-right: 8px;
+        border-radius: 50%;
+        background: var(--jk-primary);
+        vertical-align: 3px;
+    }
+    .recruitment {
+        border: 1px solid var(--jk-border);
+        border-radius: 14px;
+        overflow: hidden;
+        background: #ffffff;
+    }
+    .dev-list-type {
+        width: 100%;
+        border-collapse: collapse;
+        border-spacing: 0;
+    }
+    .dev-list-type > tbody > tr > td {
+        padding: 28px 30px;
+        vertical-align: top;
+        border-left: 1px solid var(--jk-border);
+    }
+    .dev-list-type > tbody > tr > td:first-child {
+        border-left: 0;
+    }
+    .dev-list-type td.header {
+        width: 210px;
+        background: var(--jk-soft);
+        color: var(--jk-primary-dark);
+        text-align: center;
+        font-size: 18px;
+        line-height: 1.45;
+        letter-spacing: -0.02em;
+    }
+    .dev-list-type td.header p {
+        margin: 0;
+    }
+    .recruitment-item p {
+        margin: 0 0 8px;
+    }
+    .recruitment-item p b,
+    .content p b {
+        color: #111827;
+        font-size: 16px;
+    }
+    ul.clean-list {
+        margin: 0 0 8px !important;
+        padding: 0 !important;
+        list-style: none !important;
+        color: var(--jk-text) !important;
+        font-size: 14px !important;
+        background: transparent !important;
+    }
+    ul.clean-list li {
+        position: relative !important;
+        margin: 0 !important;
+        padding: 0 0 8px 18px !important;
+        line-height: 1.65 !important;
+    }
+    ul.clean-list li::before {
+        content: "";
+        position: absolute;
+        left: 2px;
+        top: 0.78em;
+        width: 5px;
+        height: 5px;
+        border-radius: 50%;
+        background: var(--jk-primary);
+    }
+    .content p {
+        margin: 0 0 8px;
+    }
+    .info-grid {
+        display: grid;
+        grid-template-columns: 150px 1fr;
+        border: 1px solid var(--jk-border);
+        border-radius: 14px;
+        overflow: hidden;
+    }
+    .info-label,
+    .info-value {
+        padding: 13px 16px;
+        border-bottom: 1px solid var(--jk-border);
+    }
+    .info-label {
+        background: var(--jk-soft);
+        color: var(--jk-primary-dark);
+        font-weight: 800;
+    }
+    .info-value {
+        background: #fff;
+    }
+    .info-grid div:nth-last-child(-n + 2) {
+        border-bottom: 0;
+    }
+    .section__lead {
+        margin: 0 0 16px !important;
+        color: var(--jk-text) !important;
+        background: transparent !important;
+        font-size: 14px !important;
+    }
+    .subsection {
+        margin: 20px 0 0 !important;
+        color: var(--jk-text) !important;
+        background: transparent !important;
+        font-size: 14px !important;
+    }
+    .subsection__title {
+        margin: 0 0 10px !important;
+        color: var(--jk-primary-dark) !important;
+        font-size: 16px !important;
+        font-weight: 800 !important;
+    }
+    .note-box {
+        margin: 16px 0 12px !important;
+        padding: 16px 18px !important;
+        border-left: 4px solid var(--jk-primary) !important;
+        border-radius: 12px !important;
+        background: var(--jk-soft) !important;
+        color: var(--jk-text) !important;
+        font-size: 14px !important;
+    }
+    .note-box p {
+        margin: 0 0 8px !important;
+    }
+    .note-box p:last-child {
+        margin-bottom: 0 !important;
+    }
+    @media (max-width: 720px) {
+        body {
+            padding: 0;
+        }
+        #dev-template-v2-root {
+            width: 100%;
+            border-radius: 0;
+            border-left: 0;
+            border-right: 0;
+        }
+        .header-wrap {
+            padding: 34px 24px;
+        }
+        .subtitle p {
+            font-size: 24px;
+        }
+        .detailed-summary-contents {
+            padding: 28px 22px 36px;
+        }
+        .dev-list-type,
+        .dev-list-type tbody,
+        .dev-list-type tr,
+        .dev-list-type td {
+            display: block;
+            width: 100% !important;
+        }
+        .dev-list-type > tbody > tr > td {
+            border-left: 0;
+            border-top: 1px solid var(--jk-border);
+            padding: 22px 20px;
+        }
+        .dev-list-type > tbody > tr > td:first-child {
+            border-top: 0;
+        }
+        .info-grid {
+            grid-template-columns: 110px 1fr;
+        }
+    }
+</style>
+
+<div id="dev-template-v2-root" class="tempate-detailed-summary-root pc dev-case-type case1">
+    <div class="detailed-summary-header">
+        <div class="header-wrap dev-case-type case1">
+            <div class="header">
+                <div class="corp-name dev-corp-name">
+                    <p>㈜비인텔리전스글로벌 · HumbleBeeAI</p>
+                </div>
+                <div class="subtitle">
+                    <p>
+                        <b>시니어 AI 엔지니어 (LLM Application) (영어 필수)</b>
+                    </p>
+                </div>
+                <div class="summary-pills">
+                    <span class="summary-pill">채용인원 1명</span>
+                    <span class="summary-pill">정규직 / 계약직</span>
+                    <span class="summary-pill">경력 5년 이상</span>
+                    <span class="summary-pill">영어 업무 가능자</span>
+                </div>
+            </div>
+        </div>
+        <div class="description-wrap"><div class="description"></div></div>
+    </div>
+    <div class="detailed-summary-contents">
+        <div class="detailed-summary-content" id="dev-template-v2-part">
+            <table class="content-table">
+                <tbody>
+                    <tr>
+                        <td>
+                            <p class="heading">
+                                <i class="icon-header dev-case-type case1"></i>포지션 및 자격요건
+                            </p>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="recruitment">
+                <table class="__se_tbl __se_tbl_noresize dev-list-type">
+                    <tbody>
+                        <tr>
+                            <td class="header">
+                                <p>
+                                    <b>시니어 AI 엔지니어</b><br class="default">LLM Application<br>(
+                                    1명 )
+                                </p>
+                            </td>
+                            <td>
+                                <div class="recruitment-items">
+                                    <div class="recruitment-item">
+                                        <table class="content-table">
+                                            <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <p><b>담당업무</b></p>
+                                                        <ul class="clean-list">
+                                                            <li>
+                                                                LLM 기반 제품 기능,
+                                                                RAG 시스템,
+                                                                에이전트형 워크플로
+                                                                설계 및 구현
+                                                            </li>
+                                                            <li>
+                                                                프롬프트, 도구 호출,
+                                                                구조화 출력, 메모리,
+                                                                retrieval 전략 설계
+                                                            </li>
+                                                            <li>
+                                                                hybrid search(BM25 +
+                                                                embeddings), reranking,
+                                                                metadata filtering,
+                                                                caching 기반 검색
+                                                                파이프라인 구축
+                                                            </li>
+                                                            <li>
+                                                                필요 시 SFT, DPO,
+                                                                RLHF, preference tuning
+                                                                등 목적에 맞는
+                                                                파인튜닝과 데이터셋
+                                                                구성
+                                                            </li>
+                                                            <li>
+                                                                문서, 고객 데이터,
+                                                                내부 지식베이스를
+                                                                활용한 검색·응답
+                                                                파이프라인 구축
+                                                            </li>
+                                                            <li>
+                                                                답변 품질, retrieval
+                                                                품질, hallucination,
+                                                                safety, regression
+                                                                test를 위한 LLM 평가
+                                                                체계 설계
+                                                            </li>
+                                                            <li>
+                                                                FastAPI, streaming,
+                                                                WebSocket, SSE 등을
+                                                                활용한 LLM API 및
+                                                                모델 서빙 시스템 구축
+                                                            </li>
+                                                            <li>
+                                                                latency, token cost,
+                                                                throughput, GPU 사용량,
+                                                                API 비용 최적화
+                                                            </li>
+                                                            <li>
+                                                                OpenTelemetry,
+                                                                structured logging,
+                                                                dashboard, 자동화된
+                                                                regression eval을
+                                                                활용한 관측성과 품질
+                                                                관리
+                                                            </li>
+                                                            <li>
+                                                                prompt injection 방어,
+                                                                PII redaction, RBAC,
+                                                                접근 제어, 로그 관리,
+                                                                정책 위반 대응,
+                                                                민감정보 처리 설계
+                                                            </li>
+                                                            <li>
+                                                                제품, 데이터 사이언스,
+                                                                소프트웨어 팀과
+                                                                협업해 LLM 기능을
+                                                                실제 서비스에 적용
+                                                            </li>
+                                                            <li>
+                                                                운영 중 발생하는 장애,
+                                                                품질 저하, 데이터
+                                                                드리프트, edge case를
+                                                                분석하고 시스템 개선
+                                                            </li>
+                                                            <li>
+                                                                주니어 엔지니어
+                                                                멘토링 및 LLM
+                                                                엔지니어링 표준 정리
+                                                            </li>
+                                                        </ul>
+                                                        <p><br></p>
+                                                        <p><b>스킬</b></p>
+                                                        <p>
+                                                            ㆍLLMOps, RAG, Cloud,
+                                                            NLP
+                                                        </p>
+                                                        <p><br></p>
+                                                        <p><b>핵심역량</b></p>
+                                                        <p>
+                                                            ㆍ윤리의식, 적응성,
+                                                            협동심, 성실성,
+                                                            계획성, 메타인지
+                                                        </p>
+                                                        <p><br></p>
+                                                        <p><b>자격요건</b></p>
+                                                        <p>ㆍ학력 : 대졸이상</p>
+                                                        <p>ㆍ경력 : 경력5년↑</p>
+                                                        <ul class="clean-list">
+                                                            <li>
+                                                                모든 업무를 영어로
+                                                                진행 가능한 분
+                                                            </li>
+                                                            <li>
+                                                                LLM, NLP, Applied ML,
+                                                                ML Engineering
+                                                                분야에서 3년 이상
+                                                                실무 경험이 있는 분
+                                                            </li>
+                                                            <li>
+                                                                LLM 또는 NLP 모델을
+                                                                실제 서비스나
+                                                                프로덕션 환경에
+                                                                배포해 본 경험
+                                                            </li>
+                                                            <li>
+                                                                Python 역량이
+                                                                탄탄하고 PyTorch,
+                                                                Hugging Face 생태계
+                                                                활용 경험이 있는 분
+                                                            </li>
+                                                            <li>
+                                                                RAG 시스템을 설계하고
+                                                                구축해 본 경험
+                                                            </li>
+                                                            <li>
+                                                                embeddings, vector
+                                                                database, reranking,
+                                                                chunking, retrieval
+                                                                evaluation에 대한 이해
+                                                            </li>
+                                                            <li>
+                                                                SFT, DPO, RLHF,
+                                                                preference tuning 중
+                                                                하나 이상의 파인튜닝
+                                                                경험 또는 이에 준하는
+                                                                LLM 데이터 개선 경험
+                                                            </li>
+                                                            <li>
+                                                                LLM 평가, 안전성,
+                                                                hallucination 완화,
+                                                                prompt regression
+                                                                test에 대한 이해
+                                                            </li>
+                                                            <li>
+                                                                FastAPI, Docker, Git
+                                                                기반 협업 및 모델
+                                                                서빙 환경 활용 경험
+                                                            </li>
+                                                            <li>
+                                                                AWS, GCP, Azure 등
+                                                                클라우드 플랫폼 중
+                                                                하나 이상 활용 경험
+                                                            </li>
+                                                            <li>
+                                                                제품팀, 데이터팀,
+                                                                백엔드팀과 기술
+                                                                내용을 명확히 소통할
+                                                                수 있는 분
+                                                            </li>
+                                                            <li>
+                                                                팀 협업 및
+                                                                커뮤니케이션 능력이
+                                                                능숙한 분
+                                                            </li>
+                                                            <li>
+                                                                복잡한 문제를
+                                                                구조적으로 해결할 수
+                                                                있는 분
+                                                            </li>
+                                                            <li>
+                                                                해외여행에 결격사유가
+                                                                없는 분
+                                                            </li>
+                                                        </ul>
+                                                        <p><br></p>
+                                                        <p><b>우대사항</b></p>
+                                                        <ul class="clean-list">
+                                                            <li>
+                                                                LangChain, LangGraph,
+                                                                LlamaIndex, Haystack,
+                                                                DSPy 등 LLM
+                                                                애플리케이션
+                                                                프레임워크 사용 경험
+                                                            </li>
+                                                            <li>
+                                                                OpenAI, Anthropic,
+                                                                Gemini, vLLM, Ollama,
+                                                                TGI, SGLang 등 모델
+                                                                API 또는 서빙 도구
+                                                                활용 경험
+                                                            </li>
+                                                            <li>
+                                                                Pinecone, Weaviate,
+                                                                Qdrant, Milvus, FAISS,
+                                                                pgvector 등 vector
+                                                                database 운영 경험
+                                                            </li>
+                                                            <li>
+                                                                hybrid search,
+                                                                reranking, metadata
+                                                                filtering, query
+                                                                rewriting, caching을
+                                                                실제 제품에 적용해 본
+                                                                경험
+                                                            </li>
+                                                            <li>
+                                                                structured output,
+                                                                function calling,
+                                                                tool use, agent
+                                                                workflow를 제품에
+                                                                적용해 본 경험
+                                                            </li>
+                                                            <li>
+                                                                evaluation harness,
+                                                                synthetic test set,
+                                                                human evaluation,
+                                                                A/B test 설계 경험
+                                                            </li>
+                                                            <li>
+                                                                OpenTelemetry,
+                                                                Prometheus, Grafana,
+                                                                ELK 등 관측성·모니터링
+                                                                도구 활용 경험
+                                                            </li>
+                                                            <li>
+                                                                MLOps 또는 LLMOps
+                                                                파이프라인 구축 경험
+                                                            </li>
+                                                            <li>
+                                                                quantization,
+                                                                speculative decoding,
+                                                                caching, batching 등
+                                                                추론 최적화 경험
+                                                            </li>
+                                                            <li>
+                                                                prompt injection 방어,
+                                                                PII redaction, RBAC,
+                                                                policy enforcement 등
+                                                                LLM 보안·안전성 설계
+                                                                경험
+                                                            </li>
+                                                            <li>
+                                                                multimodal LLM, OCR,
+                                                                speech-to-text, TTS,
+                                                                Computer Vision 모델과
+                                                                LLM을 연결한 경험
+                                                            </li>
+                                                            <li>
+                                                                Kubernetes, GitHub
+                                                                Actions, IaC 등 운영
+                                                                자동화 경험. 다만 이
+                                                                역할의 핵심은 인프라
+                                                                전담이 아니라 LLM
+                                                                애플리케이션
+                                                                엔지니어링과 제품화
+                                                                역량입니다.
+                                                            </li>
+                                                            <li>
+                                                                오픈소스 기여, 논문
+                                                                구현, GitHub 또는
+                                                                포트폴리오로 확인
+                                                                가능한 LLM 프로젝트
+                                                                보유
+                                                            </li>
+                                                            <li>
+                                                                글로벌 팀과
+                                                                협업하거나 영어로
+                                                                기술 커뮤니케이션을
+                                                                해 본 경험
+                                                            </li>
+                                                        </ul>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <p><br></p>
+        <div class="detailed-summary-content">
+            <div class="content">
+                <table class="content-table">
+                    <tbody>
+                        <tr>
+                            <td>
+                                <p class="heading">
+                                    <i class="icon-header dev-case-type case1"></i>전형절차
+                                </p>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <div class="detailed-summary-content">
+            <div class="content">
+                <div class="info-grid">
+                    <div class="info-label">접수기간</div>
+                    <div class="info-value">
+                        2026-07-03 10시 ~ 2026-08-02 24시
+                    </div>
+                    <div class="info-label">제출서류</div>
+                    <div class="info-value">
+                        잡코리아 온라인 이력서, 이력서, GitHub 등의 개인
+                        프로젝트나 포트폴리오
+                    </div>
+                    <div class="info-label">접수방법</div>
+                    <div class="info-value">잡코리아 입사지원</div>
+                    <div class="info-label">전형절차</div>
+                    <div class="info-value">
+                        서류전형 → 1차면접 → 2차면접 → 최종합격
+                    </div>
+                </div>
+                <p style="margin-top: 12px">
+                    ㆍ면접일정은 서류 합격자에게 개별 안내드립니다.
+                </p>
+            </div>
+        </div>
+        <p><br></p>
+        <div class="detailed-summary-content">
+            <div class="content">
+                <table class="content-table">
+                    <tbody>
+                        <tr>
+                            <td>
+                                <p class="heading">
+                                    <i class="icon-header dev-case-type case1"></i>지원서 작성 방법
+                                </p>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p class="section__lead">
+                    <b>이력서</b>는 실제 수행한 프로젝트를 중심으로 작성해
+                    주세요.<br>프로젝트명이나 사용한 모델 이름만 나열하기보다,
+                    <b>본인이 어떤 문제</b>를 맡았고 <b>어떤 기술적 판단</b>을
+                    했는지 보여주는 방식이 좋습니다.
+                </p>
+                <div class="subsection">
+                    <p class="subsection__title">
+                        가능하면 아래 내용을 포함해 주세요
+                    </p>
+                    <ul class="clean-list">
+                        <li>해결하려던 문제와 LLM을 사용한 이유</li>
+                        <li>
+                            RAG, 파인튜닝, 프롬프트, 도구 호출, 평가 체계 중
+                            직접 설계하거나 개선한 부분
+                        </li>
+                        <li>
+                            chunking, reranking, metadata filtering, caching,
+                            query rewriting 등 검색 품질 개선 경험
+                        </li>
+                        <li>사용한 데이터의 형태와 데이터 품질 관리 방식</li>
+                        <li>
+                            모델 품질, latency, 비용, 안정성, 안전성 개선 경험
+                        </li>
+                        <li>
+                            실제 서비스 또는 고객 환경에 적용한 경험과 결과.
+                            가능한 경우 공유 가능한 범위에서 수치로 표현해 주세요.
+                        </li>
+                        <li>
+                            운영 중 발생한 hallucination, retrieval 오류,
+                            regression, 비용 증가, 보안 이슈 등을 어떻게
+                            해결했는지
+                        </li>
+                        <li>
+                            GitHub, 논문 구현, 개인 프로젝트, 포트폴리오 등 실무
+                            역량을 확인할 수 있는 자료
+                        </li>
+                    </ul>
+                </div>
+                <div class="note-box">
+                    <p>
+                        외부 공개가 어려운 프로젝트는 회사명, 고객명, 데이터
+                        세부 정보, 민감한 비즈니스 정보를 공개하지 않아도
+                        됩니다.
+                    </p>
+                    <p>
+                        대신 본인의 역할, 기술적 판단, 문제 해결 과정을 중심으로
+                        작성해 주세요.
+                    </p>
+                    <p>
+                        <strong>GitHub 등의 개인 프로젝트나 포트폴리오</strong>가 있다면 함께 첨부해 주세요. 실무 경험과 역량을
+                        이해하는 데 도움이 됩니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <p><br></p>
+        <div class="detailed-summary-content">
+            <div class="content">
+                <table class="content-table">
+                    <tbody>
+                        <tr>
+                            <td>
+                                <p class="heading">
+                                    <i class="icon-header dev-case-type case1"></i>유의사항
+                                </p>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <ul class="clean-list">
+                    <li>서류 합격자에게 수시로 연락드립니다.</li>
+                    <li>
+                        본 채용은 수시 진행이며, 적합한 인재 채용 시 조기 마감될
+                        수 있습니다.
+                    </li>
+                    <li>
+                        입사지원 서류에 허위 사실이 발견될 경우 채용 확정
+                        이후라도 채용이 취소될 수 있습니다.
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <p><br></p>
+    </div>
+</div>                </div></td></tr></tbody></table></div></div><!--$--><!--/$--><section aria-label="Notifications alt+T" tabindex="-1" aria-live="polite" aria-relevant="additions text" aria-atomic="false"></section><script src="https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/chunks/webpack-bff9920424539d2e.js" id="_R_" async=""></script><script>(self.__next_f=self.__next_f||[]).push([0])</script><script>self.__next_f.push([1,"1:\"$Sreact.fragment\"\n3:I[10784,[],\"\"]\n4:I[87142,[],\"\"]\n6:I[30445,[],\"OutletBoundary\"]\n8:I[4344,[],\"AsyncMetadataOutlet\"]\na:I[30445,[],\"ViewportBoundary\"]\nc:I[30445,[],\"MetadataBoundary\"]\nd:\"$Sreact.suspense\"\nf:I[35932,[],\"\"]\n11:I[901,[\"5590\",\"static/chunks/715f4ff8-402b7b1b94ca7249.js\",\"5476\",\"static/chunks/5476-5f0820f39b5b3b10.js\",\"6388\",\"static/chunks/6388-055c176fc1ff8b19.js\",\"8041\",\"static/chunks/8041-a00da3d7f366b27c.js\",\"3087\",\"static/chunks/3087-01b7a93b8484edee.js\",\"6352\",\"static/chunks/6352-9a91eb4633b4d832.js\",\"1964\",\"static/chunks/1964-bb5aafe7fb3f71b4.js\",\"533\",\"static/chunks/533-6184b621839d7d34.js\",\"7177\",\"static/chunks/app/layout-c268ce5d9a646d12.js\"],\"AppProvider\"]\n12:I[60978,[\"5590\",\"static/chunks/715f4ff8-402b7b1b94ca7249.js\",\"5476\",\"static/chunks/5476-5f0820f39b5b3b10.js\",\"6388\",\"static/chunks/6388-055c176fc1ff8b19.js\",\"182\",\"static/chunks/182-d70bca0b0bd0a232.js\",\"1964\",\"static/chunks/1964-bb5aafe7fb3f71b4.js\",\"9163\",\"static/chunks/9163-09c354c20304184a.js\",\"8039\",\"static/chunks/app/error-9e813a9fd7889152.js\"],\"default\"]\n13:I[20659,[\"4345\",\"static/chunks/app/not-found-fe3deb7ae1a381d5.js\"],\"default\"]\n"])</script><script>self.__next_f.push([1,"14:I[56458,[\"5590\",\"static/chunks/715f4ff8-402b7b1b94ca7249.js\",\"4598\",\"static/chunks/12f8fac4-aff5c83c6b313fe4.js\",\"5476\",\"static/chunks/5476-5f0820f39b5b3b10.js\",\"6388\",\"static/chunks/6388-055c176fc1ff8b19.js\",\"182\",\"static/chunks/182-d70bca0b0bd0a232.js\",\"9602\",\"static/chunks/9602-42e1bbd4740d955f.js\",\"8041\",\"static/chunks/8041-a00da3d7f366b27c.js\",\"8805\",\"static/chunks/8805-28ce396a28c7f845.js\",\"1964\",\"static/chunks/1964-bb5aafe7fb3f71b4.js\",\"9163\",\"static/chunks/9163-09c354c20304184a.js\",\"533\",\"static/chunks/533-6184b621839d7d34.js\",\"8391\",\"static/chunks/8391-26acac9d2ee4d285.js\",\"9679\",\"static/chunks/9679-e24f68d8bc835323.js\",\"1396\",\"static/chunks/app/Recruit/GI_Read_Comt_Ifrm/page-5bb11953a6f6b18b.js\"],\"Toaster\"]\n"])</script><script>self.__next_f.push([1,":HL[\"https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/css/868396d4d0a9941d.css\",\"style\"]\n:HL[\"https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/css/3d153221300d2904.css\",\"style\"]\n:HL[\"https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/css/8deda6b19d7f8eed.css\",\"style\"]\n:HL[\"https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/css/94931280c4b7aab5.css\",\"style\"]\n:HL[\"https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/css/40da05388f10c535.css\",\"style\"]\n:HL[\"https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/css/9300080e5dc06717.css\",\"style\"]\n:HL[\"https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/css/9bc1ffd3896e0178.css\",\"style\"]\n"])</script><script>self.__next_f.push([1,"0:{\"P\":null,\"b\":\"CZ3-xtm9vxNAVDllR9_Hk\",\"p\":\"https://frontend-app-cdn.jobkorea.co.kr/recruit/web\",\"c\":[\"\",\"Recruit\",\"GI_Read_Comt_Ifrm?Gno=49508383\u0026isHiringCenter=false\u0026hideMapView=false\"],\"i\":false,\"f\":[[[\"\",{\"children\":[\"Recruit\",{\"children\":[\"GI_Read_Comt_Ifrm\",{\"children\":[\"__PAGE__?{\\\"Gno\\\":\\\"49508383\\\",\\\"isHiringCenter\\\":\\\"false\\\",\\\"hideMapView\\\":\\\"false\\\"}\",{}]}]}]},\"$undefined\",\"$undefined\",true],[\"\",[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/css/868396d4d0a9941d.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\"1\",{\"rel\":\"stylesheet\",\"href\":\"https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/css/3d153221300d2904.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\"2\",{\"rel\":\"stylesheet\",\"href\":\"https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/css/8deda6b19d7f8eed.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\"3\",{\"rel\":\"stylesheet\",\"href\":\"https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/css/94931280c4b7aab5.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\"4\",{\"rel\":\"stylesheet\",\"href\":\"https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/css/40da05388f10c535.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}]],\"$L2\"]}],{\"children\":[\"Recruit\",[\"$\",\"$1\",\"c\",{\"children\":[null,[\"$\",\"$L3\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L4\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]]}],{\"children\":[\"GI_Read_Comt_Ifrm\",[\"$\",\"$1\",\"c\",{\"children\":[null,[\"$\",\"$L3\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L4\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]]}],{\"children\":[\"__PAGE__\",[\"$\",\"$1\",\"c\",{\"children\":[\"$L5\",[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/css/9300080e5dc06717.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\"1\",{\"rel\":\"stylesheet\",\"href\":\"https://frontend-app-cdn.jobkorea.co.kr/recruit/web/_next/static/css/9bc1ffd3896e0178.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}]],[\"$\",\"$L6\",null,{\"children\":[\"$L7\",[\"$\",\"$L8\",null,{\"promise\":\"$@9\"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],[\"$\",\"$1\",\"h\",{\"children\":[null,[[\"$\",\"$La\",null,{\"children\":\"$Lb\"}],null],[\"$\",\"$Lc\",null,{\"children\":[\"$\",\"div\",null,{\"hidden\":true,\"children\":[\"$\",\"$d\",null,{\"fallback\":null,\"children\":\"$Le\"}]}]}]]}],false]],\"m\":\"$undefined\",\"G\":[\"$f\",[]],\"s\":false,\"S\":false}\n"])</script><script>self.__next_f.push([1,"10:T909,"])</script><script>self.__next_f.push([1,"window.process = {env: {}};window.process.env = {\"NEXT_PUBLIC_SHORT_ENV\":\"PRD\",\"NEXT_PUBLIC_BUILD_ID\":\"CZ3-xtm9vxNAVDllR9_Hk\",\"NEXT_PUBLIC_JOBKOREA_URL\":\"https://www.jobkorea.co.kr\",\"NEXT_PUBLIC_JOBKOREA_IMAGE_URL\":\"https://imgs.jobkorea.co.kr\",\"NEXT_PUBLIC_JOBKOREA_TEXT_IMAGE_URL\":\"https://img.jobkorea.co.kr\",\"NEXT_PUBLIC_JOBKOREA_IMAGE_FILE_SERVER_URL\":\"https://file1.jobkorea.co.kr\",\"NEXT_PUBLIC_ALBAMON_URL\":\"https://www.albamon.com\",\"NEXT_PUBLIC_GAMEJOB_URL\":\"https://www.gamejob.co.kr\",\"NEXT_PUBLIC_NINEHIRE_URL\":\"https://www.ninehire.com\",\"NEXT_PUBLIC_CLICK_URL\":\"https://www.klik.co.kr/?utm_source=jk_pc\u0026utm_medium=banner\u0026utm_campaign=fam_site\",\"NEXT_PUBLIC_AUTH_URL\":\"https://www.jobkorea.co.kr/Login/M_Login_Layer3?Re_Url=%2fRecruit%2fHome%2f_LayerLogin2%3fhome_domain%3dwww%26reUrl%3d%26funcId%3de4dd44a4-37c9-5d04-8744-0ab39d4922db\u0026type=1\",\"NEXT_PUBLIC_AD_BANNER_URL\":\"https://ads.jobkorea.co.kr\",\"NEXT_PUBLIC_ASSETS_CF\":\"https://assets.jobkorea.co.kr\",\"NEXT_PUBLIC_GA_ID\":\"G-GQWHSF87P4\",\"NEXT_PUBLIC_GTM_ID\":\"GTM-WL56D3L\",\"NEXT_PUBLIC_SENTRY_DSN\":\"https://f05e37a54b0cbfa1fb382857260dbc20@alog2.jobkorea.co.kr/8\",\"NEXT_PUBLIC_JOBKOREA_MICT_URL\":\"https://mict.jobkorea.co.kr\",\"NEXT_PUBLIC_DISPLAY_API_URL_JOBS\":\"https://display.jobkorea.co.kr\",\"NEXT_PUBLIC_JOBKOREA_IMG_URL\":\"https://i.jobkorea.kr\",\"NEXT_PUBLIC_IMAGE_FILE_SERVER_URL\":\"http://file2.jobkorea.co.kr\",\"NEXT_PUBLIC_NAVER_MAP\":\"https://map.naver.com\",\"NEXT_PUBLIC_BRAZE_API_KEY\":\"b9795c74-cdce-4881-a000-eb185c0d072e\",\"NEXT_PUBLIC_BRAZE_ENDPOINT\":\"sdk.iad-05.braze.com\",\"NEXT_PUBLIC_DISPLAY_API_URL_CPC\":\"https://pointmeter.jobkorea.co.kr\",\"NEXT_PUBLIC_DISPLAY_PARTNER_API_URL\":\"https://display-partner.jobkorea.co.kr\",\"NEXT_PUBLIC_CODE_S3_API_URL\":\"https://assets.jobkorea.co.kr/code/origin\",\"NEXT_PUBLIC_DOTNET_API_URL\":\"https://www.jobkorea.co.kr\",\"NEXT_PUBLIC_NEW_ASSETS_CF\":\"https://cdn-assets.jobkorea.co.kr\",\"NEXT_PUBLIC_BFF_DISPLAY_API_URL\":\"https://jk-bff-display-api.jobkorea.co.kr\",\"NEXT_PUBLIC_OTEL_ENABLED\":\"true\",\"NEXT_PUBLIC_OTEL_METRIC_EXPORT_INTERVAL\":\"30000\",\"NEXT_PUBLIC_OTEL_SERVICE_NAME\":\"jk-jobs-fe-web\",\"NEXT_PUBLIC_OTEL_PROJECT_NAME\":\"jk-jobs\",\"NEXT_PUBLIC_STATSIG_CLIENT_KEY\":\"client-at9ERrdqZg6jttX6vmSnFpo9qsXUNXsmmttv85JXQml\",\"NEXT_PUBLIC_ASSETS_PREFIX\":\"https://frontend-app-cdn.jobkorea.co.kr/recruit/web\"};"])</script><script>self.__next_f.push([1,"2:[\"$\",\"html\",null,{\"lang\":\"ko\",\"suppressHydrationWarning\":true,\"data-sentry-component\":\"RootLayout\",\"data-sentry-source-file\":\"layout.tsx\",\"children\":[[\"$\",\"head\",null,{\"data-locator-hook-status-message\":\"loading: No valid renderers found.\",\"translate\":\"no\",\"suppressHydrationWarning\":true,\"children\":[\"$\",\"script\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"$10\"},\"data-sentry-component\":\"EnvScript\",\"data-sentry-source-file\":\"index.tsx\"}]}],[\"$\",\"body\",null,{\"children\":[[\"$\",\"$L11\",null,{\"data-sentry-element\":\"AppProvider\",\"data-sentry-source-file\":\"layout.tsx\",\"children\":[\"$\",\"$L3\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$12\",\"errorStyles\":[],\"errorScripts\":[],\"template\":[\"$\",\"$L4\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":[[\"$\",\"$L13\",null,{}],[]],\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]}],[\"$\",\"$L14\",null,{\"duration\":3000,\"position\":\"bottom-center\",\"visibleToasts\":1,\"data-sentry-element\":\"Toaster\",\"data-sentry-source-file\":\"layout.tsx\"}]]}]]}]\n"])</script><script>self.__next_f.push([1,"b:[[\"$\",\"meta\",\"0\",{\"charSet\":\"utf-8\"}],[\"$\",\"meta\",\"1\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no\"}]]\n7:null\n9:{\"metadata\":[],\"error\":null,\"digest\":\"$undefined\"}\ne:\"$9:metadata\"\n"])</script><script>self.__next_f.push([1,"15:I[17291,[\"5590\",\"static/chunks/715f4ff8-402b7b1b94ca7249.js\",\"4598\",\"static/chunks/12f8fac4-aff5c83c6b313fe4.js\",\"5476\",\"static/chunks/5476-5f0820f39b5b3b10.js\",\"6388\",\"static/chunks/6388-055c176fc1ff8b19.js\",\"182\",\"static/chunks/182-d70bca0b0bd0a232.js\",\"9602\",\"static/chunks/9602-42e1bbd4740d955f.js\",\"8041\",\"static/chunks/8041-a00da3d7f366b27c.js\",\"8805\",\"static/chunks/8805-28ce396a28c7f845.js\",\"1964\",\"static/chunks/1964-bb5aafe7fb3f71b4.js\",\"9163\",\"static/chunks/9163-09c354c20304184a.js\",\"533\",\"static/chunks/533-6184b621839d7d34.js\",\"8391\",\"static/chunks/8391-26acac9d2ee4d285.js\",\"9679\",\"static/chunks/9679-e24f68d8bc835323.js\",\"1396\",\"static/chunks/app/Recruit/GI_Read_Comt_Ifrm/page-5bb11953a6f6b18b.js\"],\"default\"]\n"])</script><script>self.__next_f.push([1,"16:T9a58,"])</script><script>self.__next_f.push([1,"\u003cstyle\u003e\r\n    /*\r\n      HBAI / JobKorea reusable draft template\r\n      - 잡코리아 상세요약형 템플릿 구조를 유지했습니다.\r\n      - 본문은 Senior AI Engineer(LLM Application) 공고 컨텍스트를 기준으로 작성했습니다.\r\n      - 잡코리아 에디터에 넣을 때는 필요 시 #dev-template-v2-root 전체를 복사해서 사용하세요.\r\n    */\r\n    :root {\r\n        --jk-primary: #3157dd;\r\n        --jk-primary-dark: #1f3da8;\r\n        --jk-text: #222222;\r\n        --jk-muted: #666666;\r\n        --jk-border: #e5e7eb;\r\n        --jk-soft: #f7f9ff;\r\n        --jk-bg: #ffffff;\r\n    }\r\n    * {\r\n        box-sizing: border-box;\r\n    }\r\n    body {\r\n        margin: 0;\r\n        padding: 32px 0;\r\n        background: #f3f4f6;\r\n        color: var(--jk-text);\r\n        font-family:\r\n            Pretendard,\r\n            -apple-system,\r\n            BlinkMacSystemFont,\r\n            \"Segoe UI\",\r\n            \"Malgun Gothic\",\r\n            \"Apple SD Gothic Neo\",\r\n            Arial,\r\n            sans-serif;\r\n        line-height: 1.65;\r\n        word-break: keep-all;\r\n    }\r\n    #dev-template-v2-root {\r\n        width: 887px;\r\n        max-width: 100%;\r\n        margin: 0 auto;\r\n        background: var(--jk-bg);\r\n        border: 1px solid var(--jk-border);\r\n        border-radius: 18px;\r\n        overflow: hidden;\r\n        box-shadow: 0 14px 40px rgba(15, 23, 42, 0.08);\r\n        font-size: 15px;\r\n    }\r\n    .detailed-summary-header {\r\n        background: linear-gradient(\r\n            135deg,\r\n            var(--jk-primary-dark),\r\n            var(--jk-primary)\r\n        );\r\n        color: #ffffff;\r\n    }\r\n    .header-wrap {\r\n        padding: 42px 44px;\r\n    }\r\n    .header p,\r\n    .corp-name p,\r\n    .subtitle p,\r\n    .description p {\r\n        margin: 0;\r\n    }\r\n    .corp-name {\r\n        margin-bottom: 10px;\r\n        opacity: 0.88;\r\n        font-size: 15px;\r\n    }\r\n    .subtitle p {\r\n        font-size: 30px;\r\n        line-height: 1.3;\r\n        letter-spacing: -0.03em;\r\n    }\r\n    .summary-pills {\r\n        display: flex;\r\n        flex-wrap: wrap;\r\n        gap: 8px;\r\n        margin-top: 18px;\r\n    }\r\n    .summary-pill {\r\n        display: inline-flex;\r\n        align-items: center;\r\n        min-height: 28px;\r\n        padding: 4px 11px;\r\n        border-radius: 999px;\r\n        background: rgba(255, 255, 255, 0.16);\r\n        border: 1px solid rgba(255, 255, 255, 0.28);\r\n        font-size: 13px;\r\n        font-weight: 700;\r\n    }\r\n    .description-wrap {\r\n        display: none;\r\n    }\r\n    .detailed-summary-contents {\r\n        padding: 36px 44px 44px;\r\n    }\r\n    .detailed-summary-content {\r\n        margin-top: 34px;\r\n    }\r\n    .detailed-summary-content:first-child {\r\n        margin-top: 0;\r\n    }\r\n    .content-table {\r\n        width: 100%;\r\n        border-collapse: collapse;\r\n        border-spacing: 0;\r\n    }\r\n    .content-table td {\r\n        padding: 0;\r\n        vertical-align: top;\r\n    }\r\n    .heading {\r\n        margin: 0 0 18px;\r\n        padding: 0 0 12px;\r\n        border-bottom: 2px solid var(--jk-primary);\r\n        color: var(--jk-primary-dark);\r\n        font-size: 21px;\r\n        line-height: 1.35;\r\n        font-weight: 800;\r\n        letter-spacing: -0.02em;\r\n    }\r\n    .icon-header {\r\n        display: inline-block;\r\n        width: 8px;\r\n        height: 8px;\r\n        margin-right: 8px;\r\n        border-radius: 50%;\r\n        background: var(--jk-primary);\r\n        vertical-align: 3px;\r\n    }\r\n    .recruitment {\r\n        border: 1px solid var(--jk-border);\r\n        border-radius: 14px;\r\n        overflow: hidden;\r\n        background: #ffffff;\r\n    }\r\n    .dev-list-type {\r\n        width: 100%;\r\n        border-collapse: collapse;\r\n        border-spacing: 0;\r\n    }\r\n    .dev-list-type \u003e tbody \u003e tr \u003e td {\r\n        padding: 28px 30px;\r\n        vertical-align: top;\r\n        border-left: 1px solid var(--jk-border);\r\n    }\r\n    .dev-list-type \u003e tbody \u003e tr \u003e td:first-child {\r\n        border-left: 0;\r\n    }\r\n    .dev-list-type td.header {\r\n        width: 210px;\r\n        background: var(--jk-soft);\r\n        color: var(--jk-primary-dark);\r\n        text-align: center;\r\n        font-size: 18px;\r\n        line-height: 1.45;\r\n        letter-spacing: -0.02em;\r\n    }\r\n    .dev-list-type td.header p {\r\n        margin: 0;\r\n    }\r\n    .recruitment-item p {\r\n        margin: 0 0 8px;\r\n    }\r\n    .recruitment-item p b,\r\n    .content p b {\r\n        color: #111827;\r\n        font-size: 16px;\r\n    }\r\n    ul.clean-list {\r\n        margin: 0 0 8px !important;\r\n        padding: 0 !important;\r\n        list-style: none !important;\r\n        color: var(--jk-text) !important;\r\n        font-size: 14px !important;\r\n        background: transparent !important;\r\n    }\r\n    ul.clean-list li {\r\n        position: relative !important;\r\n        margin: 0 !important;\r\n        padding: 0 0 8px 18px !important;\r\n        line-height: 1.65 !important;\r\n    }\r\n    ul.clean-list li::before {\r\n        content: \"\";\r\n        position: absolute;\r\n        left: 2px;\r\n        top: 0.78em;\r\n        width: 5px;\r\n        height: 5px;\r\n        border-radius: 50%;\r\n        background: var(--jk-primary);\r\n    }\r\n    .content p {\r\n        margin: 0 0 8px;\r\n    }\r\n    .info-grid {\r\n        display: grid;\r\n        grid-template-columns: 150px 1fr;\r\n        border: 1px solid var(--jk-border);\r\n        border-radius: 14px;\r\n        overflow: hidden;\r\n    }\r\n    .info-label,\r\n    .info-value {\r\n        padding: 13px 16px;\r\n        border-bottom: 1px solid var(--jk-border);\r\n    }\r\n    .info-label {\r\n        background: var(--jk-soft);\r\n        color: var(--jk-primary-dark);\r\n        font-weight: 800;\r\n    }\r\n    .info-value {\r\n        background: #fff;\r\n    }\r\n    .info-grid div:nth-last-child(-n + 2) {\r\n        border-bottom: 0;\r\n    }\r\n    .section__lead {\r\n        margin: 0 0 16px !important;\r\n        color: var(--jk-text) !important;\r\n        background: transparent !important;\r\n        font-size: 14px !important;\r\n    }\r\n    .subsection {\r\n        margin: 20px 0 0 !important;\r\n        color: var(--jk-text) !important;\r\n        background: transparent !important;\r\n        font-size: 14px !important;\r\n    }\r\n    .subsection__title {\r\n        margin: 0 0 10px !important;\r\n        color: var(--jk-primary-dark) !important;\r\n        font-size: 16px !important;\r\n        font-weight: 800 !important;\r\n    }\r\n    .note-box {\r\n        margin: 16px 0 12px !important;\r\n        padding: 16px 18px !important;\r\n        border-left: 4px solid var(--jk-primary) !important;\r\n        border-radius: 12px !important;\r\n        background: var(--jk-soft) !important;\r\n        color: var(--jk-text) !important;\r\n        font-size: 14px !important;\r\n    }\r\n    .note-box p {\r\n        margin: 0 0 8px !important;\r\n    }\r\n    .note-box p:last-child {\r\n        margin-bottom: 0 !important;\r\n    }\r\n    @media (max-width: 720px) {\r\n        body {\r\n            padding: 0;\r\n        }\r\n        #dev-template-v2-root {\r\n            width: 100%;\r\n            border-radius: 0;\r\n            border-left: 0;\r\n            border-right: 0;\r\n        }\r\n        .header-wrap {\r\n            padding: 34px 24px;\r\n        }\r\n        .subtitle p {\r\n            font-size: 24px;\r\n        }\r\n        .detailed-summary-contents {\r\n            padding: 28px 22px 36px;\r\n        }\r\n        .dev-list-type,\r\n        .dev-list-type tbody,\r\n        .dev-list-type tr,\r\n        .dev-list-type td {\r\n            display: block;\r\n            width: 100% !important;\r\n        }\r\n        .dev-list-type \u003e tbody \u003e tr \u003e td {\r\n            border-left: 0;\r\n            border-top: 1px solid var(--jk-border);\r\n            padding: 22px 20px;\r\n        }\r\n        .dev-list-type \u003e tbody \u003e tr \u003e td:first-child {\r\n            border-top: 0;\r\n        }\r\n        .info-grid {\r\n            grid-template-columns: 110px 1fr;\r\n        }\r\n    }\r\n\u003c/style\u003e\r\n\r\n\u003cdiv id=\"dev-template-v2-root\" class=\"tempate-detailed-summary-root pc dev-case-type case1\"\u003e\r\n    \u003cdiv class=\"detailed-summary-header\"\u003e\r\n        \u003cdiv class=\"header-wrap dev-case-type case1\"\u003e\r\n            \u003cdiv class=\"header\"\u003e\r\n                \u003cdiv class=\"corp-name dev-corp-name\"\u003e\r\n                    \u003cp\u003e㈜비인텔리전스글로벌 · HumbleBeeAI\u003c/p\u003e\r\n                \u003c/div\u003e\r\n                \u003cdiv class=\"subtitle\"\u003e\r\n                    \u003cp\u003e\r\n                        \u003cb\u003e시니어 AI 엔지니어 (LLM Application) (영어 필수)\u003c/b\u003e\r\n                    \u003c/p\u003e\r\n                \u003c/div\u003e\r\n                \u003cdiv class=\"summary-pills\"\u003e\r\n                    \u003cspan class=\"summary-pill\"\u003e채용인원 1명\u003c/span\u003e\r\n                    \u003cspan class=\"summary-pill\"\u003e정규직 / 계약직\u003c/span\u003e\r\n                    \u003cspan class=\"summary-pill\"\u003e경력 5년 이상\u003c/span\u003e\r\n                    \u003cspan class=\"summary-pill\"\u003e영어 업무 가능자\u003c/span\u003e\r\n                \u003c/div\u003e\r\n            \u003c/div\u003e\r\n        \u003c/div\u003e\r\n        \u003cdiv class=\"description-wrap\"\u003e\u003cdiv class=\"description\"\u003e\u003c/div\u003e\u003c/div\u003e\r\n    \u003c/div\u003e\r\n    \u003cdiv class=\"detailed-summary-contents\"\u003e\r\n        \u003cdiv class=\"detailed-summary-content\" id=\"dev-template-v2-part\"\u003e\r\n            \u003ctable class=\"content-table\"\u003e\r\n                \u003ctbody\u003e\r\n                    \u003ctr\u003e\r\n                        \u003ctd\u003e\r\n                            \u003cp class=\"heading\"\u003e\r\n                                \u003ci class=\"icon-header dev-case-type case1\"\u003e\u003c/i\u003e포지션 및 자격요건\r\n                            \u003c/p\u003e\r\n                        \u003c/td\u003e\r\n                    \u003c/tr\u003e\r\n                \u003c/tbody\u003e\r\n            \u003c/table\u003e\r\n            \u003cdiv class=\"recruitment\"\u003e\r\n                \u003ctable class=\"__se_tbl __se_tbl_noresize dev-list-type\"\u003e\r\n                    \u003ctbody\u003e\r\n                        \u003ctr\u003e\r\n                            \u003ctd class=\"header\"\u003e\r\n                                \u003cp\u003e\r\n                                    \u003cb\u003e시니어 AI 엔지니어\u003c/b\u003e\u003cbr class=\"default\"\u003eLLM Application\u003cbr\u003e(\r\n                                    1명 )\r\n                                \u003c/p\u003e\r\n                            \u003c/td\u003e\r\n                            \u003ctd\u003e\r\n                                \u003cdiv class=\"recruitment-items\"\u003e\r\n                                    \u003cdiv class=\"recruitment-item\"\u003e\r\n                                        \u003ctable class=\"content-table\"\u003e\r\n                                            \u003ctbody\u003e\r\n                                                \u003ctr\u003e\r\n                                                    \u003ctd\u003e\r\n                                                        \u003cp\u003e\u003cb\u003e담당업무\u003c/b\u003e\u003c/p\u003e\r\n                                                        \u003cul class=\"clean-list\"\u003e\r\n                                                            \u003cli\u003e\r\n                                                                LLM 기반 제품 기능,\r\n                                                                RAG 시스템,\r\n                                                                에이전트형 워크플로\r\n                                                                설계 및 구현\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                프롬프트, 도구 호출,\r\n                                                                구조화 출력, 메모리,\r\n                                                                retrieval 전략 설계\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                hybrid search(BM25 +\r\n                                                                embeddings), reranking,\r\n                                                                metadata filtering,\r\n                                                                caching 기반 검색\r\n                                                                파이프라인 구축\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                필요 시 SFT, DPO,\r\n                                                                RLHF, preference tuning\r\n                                                                등 목적에 맞는\r\n                                                                파인튜닝과 데이터셋\r\n                                                                구성\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                문서, 고객 데이터,\r\n                                                                내부 지식베이스를\r\n                                                                활용한 검색·응답\r\n                                                                파이프라인 구축\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                답변 품질, retrieval\r\n                                                                품질, hallucination,\r\n                                                                safety, regression\r\n                                                                test를 위한 LLM 평가\r\n                                                                체계 설계\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                FastAPI, streaming,\r\n                                                                WebSocket, SSE 등을\r\n                                                                활용한 LLM API 및\r\n                                                                모델 서빙 시스템 구축\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                latency, token cost,\r\n                                                                throughput, GPU 사용량,\r\n                                                                API 비용 최적화\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                OpenTelemetry,\r\n                                                                structured logging,\r\n                                                                dashboard, 자동화된\r\n                                                                regression eval을\r\n                                                                활용한 관측성과 품질\r\n                                                                관리\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                prompt injection 방어,\r\n                                                                PII redaction, RBAC,\r\n                                                                접근 제어, 로그 관리,\r\n                                                                정책 위반 대응,\r\n                                                                민감정보 처리 설계\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                제품, 데이터 사이언스,\r\n                                                                소프트웨어 팀과\r\n                                                                협업해 LLM 기능을\r\n                                                                실제 서비스에 적용\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                운영 중 발생하는 장애,\r\n                                                                품질 저하, 데이터\r\n                                                                드리프트, edge case를\r\n                                                                분석하고 시스템 개선\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                주니어 엔지니어\r\n                                                                멘토링 및 LLM\r\n                                                                엔지니어링 표준 정리\r\n                                                            \u003c/li\u003e\r\n                                                        \u003c/ul\u003e\r\n                                                        \u003cp\u003e\u003cbr\u003e\u003c/p\u003e\r\n                                                        \u003cp\u003e\u003cb\u003e스킬\u003c/b\u003e\u003c/p\u003e\r\n                                                        \u003cp\u003e\r\n                                                            ㆍLLMOps, RAG, Cloud,\r\n                                                            NLP\r\n                                                        \u003c/p\u003e\r\n                                                        \u003cp\u003e\u003cbr\u003e\u003c/p\u003e\r\n                                                        \u003cp\u003e\u003cb\u003e핵심역량\u003c/b\u003e\u003c/p\u003e\r\n                                                        \u003cp\u003e\r\n                                                            ㆍ윤리의식, 적응성,\r\n                                                            협동심, 성실성,\r\n                                                            계획성, 메타인지\r\n                                                        \u003c/p\u003e\r\n                                                        \u003cp\u003e\u003cbr\u003e\u003c/p\u003e\r\n                                                        \u003cp\u003e\u003cb\u003e자격요건\u003c/b\u003e\u003c/p\u003e\r\n                                                        \u003cp\u003eㆍ학력 : 대졸이상\u003c/p\u003e\r\n                                                        \u003cp\u003eㆍ경력 : 경력5년↑\u003c/p\u003e\r\n                                                        \u003cul class=\"clean-list\"\u003e\r\n                                                            \u003cli\u003e\r\n                                                                모든 업무를 영어로\r\n                                                                진행 가능한 분\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                LLM, NLP, Applied ML,\r\n                                                                ML Engineering\r\n                                                                분야에서 3년 이상\r\n                                                                실무 경험이 있는 분\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                LLM 또는 NLP 모델을\r\n                                                                실제 서비스나\r\n                                                                프로덕션 환경에\r\n                                                                배포해 본 경험\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                Python 역량이\r\n                                                                탄탄하고 PyTorch,\r\n                                                                Hugging Face 생태계\r\n                                                                활용 경험이 있는 분\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                RAG 시스템을 설계하고\r\n                                                                구축해 본 경험\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                embeddings, vector\r\n                                                                database, reranking,\r\n                                                                chunking, retrieval\r\n                                                                evaluation에 대한 이해\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                SFT, DPO, RLHF,\r\n                                                                preference tuning 중\r\n                                                                하나 이상의 파인튜닝\r\n                                                                경험 또는 이에 준하는\r\n                                                                LLM 데이터 개선 경험\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                LLM 평가, 안전성,\r\n                                                                hallucination 완화,\r\n                                                                prompt regression\r\n                                                                test에 대한 이해\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                FastAPI, Docker, Git\r\n                                                                기반 협업 및 모델\r\n                                                                서빙 환경 활용 경험\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                AWS, GCP, Azure 등\r\n                                                                클라우드 플랫폼 중\r\n                                                                하나 이상 활용 경험\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                제품팀, 데이터팀,\r\n                                                                백엔드팀과 기술\r\n                                                                내용을 명확히 소통할\r\n                                                                수 있는 분\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                팀 협업 및\r\n                                                                커뮤니케이션 능력이\r\n                                                                능숙한 분\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                복잡한 문제를\r\n                                                                구조적으로 해결할 수\r\n                                                                있는 분\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                해외여행에 결격사유가\r\n                                                                없는 분\r\n                                                            \u003c/li\u003e\r\n                                                        \u003c/ul\u003e\r\n                                                        \u003cp\u003e\u003cbr\u003e\u003c/p\u003e\r\n                                                        \u003cp\u003e\u003cb\u003e우대사항\u003c/b\u003e\u003c/p\u003e\r\n                                                        \u003cul class=\"clean-list\"\u003e\r\n                                                            \u003cli\u003e\r\n                                                                LangChain, LangGraph,\r\n                                                                LlamaIndex, Haystack,\r\n                                                                DSPy 등 LLM\r\n                                                                애플리케이션\r\n                                                                프레임워크 사용 경험\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                OpenAI, Anthropic,\r\n                                                                Gemini, vLLM, Ollama,\r\n                                                                TGI, SGLang 등 모델\r\n                                                                API 또는 서빙 도구\r\n                                                                활용 경험\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                Pinecone, Weaviate,\r\n                                                                Qdrant, Milvus, FAISS,\r\n                                                                pgvector 등 vector\r\n                                                                database 운영 경험\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                hybrid search,\r\n                                                                reranking, metadata\r\n                                                                filtering, query\r\n                                                                rewriting, caching을\r\n                                                                실제 제품에 적용해 본\r\n                                                                경험\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                structured output,\r\n                                                                function calling,\r\n                                                                tool use, agent\r\n                                                                workflow를 제품에\r\n                                                                적용해 본 경험\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                evaluation harness,\r\n                                                                synthetic test set,\r\n                                                                human evaluation,\r\n                                                                A/B test 설계 경험\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                OpenTelemetry,\r\n                                                                Prometheus, Grafana,\r\n                                                                ELK 등 관측성·모니터링\r\n                                                                도구 활용 경험\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                MLOps 또는 LLMOps\r\n                                                                파이프라인 구축 경험\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                quantization,\r\n                                                                speculative decoding,\r\n                                                                caching, batching 등\r\n                                                                추론 최적화 경험\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                prompt injection 방어,\r\n                                                                PII redaction, RBAC,\r\n                                                                policy enforcement 등\r\n                                                                LLM 보안·안전성 설계\r\n                                                                경험\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                multimodal LLM, OCR,\r\n                                                                speech-to-text, TTS,\r\n                                                                Computer Vision 모델과\r\n                                                                LLM을 연결한 경험\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                Kubernetes, GitHub\r\n                                                                Actions, IaC 등 운영\r\n                                                                자동화 경험. 다만 이\r\n                                                                역할의 핵심은 인프라\r\n                                                                전담이 아니라 LLM\r\n                                                                애플리케이션\r\n                                                                엔지니어링과 제품화\r\n                                                                역량입니다.\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                오픈소스 기여, 논문\r\n                                                                구현, GitHub 또는\r\n                                                                포트폴리오로 확인\r\n                                                                가능한 LLM 프로젝트\r\n                                                                보유\r\n                                                            \u003c/li\u003e\r\n                                                            \u003cli\u003e\r\n                                                                글로벌 팀과\r\n                                                                협업하거나 영어로\r\n                                                                기술 커뮤니케이션을\r\n                                                                해 본 경험\r\n                                                            \u003c/li\u003e\r\n                                                        \u003c/ul\u003e\r\n                                                    \u003c/td\u003e\r\n                                                \u003c/tr\u003e\r\n                                            \u003c/tbody\u003e\r\n                                        \u003c/table\u003e\r\n                                    \u003c/div\u003e\r\n                                \u003c/div\u003e\r\n                            \u003c/td\u003e\r\n                        \u003c/tr\u003e\r\n                    \u003c/tbody\u003e\r\n                \u003c/table\u003e\r\n            \u003c/div\u003e\r\n        \u003c/div\u003e\r\n        \u003cp\u003e\u003cbr\u003e\u003c/p\u003e\r\n        \u003cdiv class=\"detailed-summary-content\"\u003e\r\n            \u003cdiv class=\"content\"\u003e\r\n                \u003ctable class=\"content-table\"\u003e\r\n                    \u003ctbody\u003e\r\n                        \u003ctr\u003e\r\n                            \u003ctd\u003e\r\n                                \u003cp class=\"heading\"\u003e\r\n                                    \u003ci class=\"icon-header dev-case-type case1\"\u003e\u003c/i\u003e전형절차\r\n                                \u003c/p\u003e\r\n                            \u003c/td\u003e\r\n                        \u003c/tr\u003e\r\n                    \u003c/tbody\u003e\r\n                \u003c/table\u003e\r\n            \u003c/div\u003e\r\n        \u003c/div\u003e\r\n        \u003cdiv class=\"detailed-summary-content\"\u003e\r\n            \u003cdiv class=\"content\"\u003e\r\n                \u003cdiv class=\"info-grid\"\u003e\r\n                    \u003cdiv class=\"info-label\"\u003e접수기간\u003c/div\u003e\r\n                    \u003cdiv class=\"info-value\"\u003e\r\n                        2026-07-03 10시 ~ 2026-08-02 24시\r\n                    \u003c/div\u003e\r\n                    \u003cdiv class=\"info-label\"\u003e제출서류\u003c/div\u003e\r\n                    \u003cdiv class=\"info-value\"\u003e\r\n                        잡코리아 온라인 이력서, 이력서, GitHub 등의 개인\r\n                        프로젝트나 포트폴리오\r\n                    \u003c/div\u003e\r\n                    \u003cdiv class=\"info-label\"\u003e접수방법\u003c/div\u003e\r\n                    \u003cdiv class=\"info-value\"\u003e잡코리아 입사지원\u003c/div\u003e\r\n                    \u003cdiv class=\"info-label\"\u003e전형절차\u003c/div\u003e\r\n                    \u003cdiv class=\"info-value\"\u003e\r\n                        서류전형 → 1차면접 → 2차면접 → 최종합격\r\n                    \u003c/div\u003e\r\n                \u003c/div\u003e\r\n                \u003cp style=\"margin-top: 12px\"\u003e\r\n                    ㆍ면접일정은 서류 합격자에게 개별 안내드립니다.\r\n                \u003c/p\u003e\r\n            \u003c/div\u003e\r\n        \u003c/div\u003e\r\n        \u003cp\u003e\u003cbr\u003e\u003c/p\u003e\r\n        \u003cdiv class=\"detailed-summary-content\"\u003e\r\n            \u003cdiv class=\"content\"\u003e\r\n                \u003ctable class=\"content-table\"\u003e\r\n                    \u003ctbody\u003e\r\n                        \u003ctr\u003e\r\n                            \u003ctd\u003e\r\n                                \u003cp class=\"heading\"\u003e\r\n                                    \u003ci class=\"icon-header dev-case-type case1\"\u003e\u003c/i\u003e지원서 작성 방법\r\n                                \u003c/p\u003e\r\n                            \u003c/td\u003e\r\n                        \u003c/tr\u003e\r\n                    \u003c/tbody\u003e\r\n                \u003c/table\u003e\r\n                \u003cp class=\"section__lead\"\u003e\r\n                    \u003cb\u003e이력서\u003c/b\u003e는 실제 수행한 프로젝트를 중심으로 작성해\r\n                    주세요.\u003cbr\u003e프로젝트명이나 사용한 모델 이름만 나열하기보다,\r\n                    \u003cb\u003e본인이 어떤 문제\u003c/b\u003e를 맡았고 \u003cb\u003e어떤 기술적 판단\u003c/b\u003e을\r\n                    했는지 보여주는 방식이 좋습니다.\r\n                \u003c/p\u003e\r\n                \u003cdiv class=\"subsection\"\u003e\r\n                    \u003cp class=\"subsection__title\"\u003e\r\n                        가능하면 아래 내용을 포함해 주세요\r\n                    \u003c/p\u003e\r\n                    \u003cul class=\"clean-list\"\u003e\r\n                        \u003cli\u003e해결하려던 문제와 LLM을 사용한 이유\u003c/li\u003e\r\n                        \u003cli\u003e\r\n                            RAG, 파인튜닝, 프롬프트, 도구 호출, 평가 체계 중\r\n                            직접 설계하거나 개선한 부분\r\n                        \u003c/li\u003e\r\n                        \u003cli\u003e\r\n                            chunking, reranking, metadata filtering, caching,\r\n                            query rewriting 등 검색 품질 개선 경험\r\n                        \u003c/li\u003e\r\n                        \u003cli\u003e사용한 데이터의 형태와 데이터 품질 관리 방식\u003c/li\u003e\r\n                        \u003cli\u003e\r\n                            모델 품질, latency, 비용, 안정성, 안전성 개선 경험\r\n                        \u003c/li\u003e\r\n                        \u003cli\u003e\r\n                            실제 서비스 또는 고객 환경에 적용한 경험과 결과.\r\n                            가능한 경우 공유 가능한 범위에서 수치로 표현해 주세요.\r\n                        \u003c/li\u003e\r\n                        \u003cli\u003e\r\n                            운영 중 발생한 hallucination, retrieval 오류,\r\n                            regression, 비용 증가, 보안 이슈 등을 어떻게\r\n                            해결했는지\r\n                        \u003c/li\u003e\r\n                        \u003cli\u003e\r\n                            GitHub, 논문 구현, 개인 프로젝트, 포트폴리오 등 실무\r\n                            역량을 확인할 수 있는 자료\r\n                        \u003c/li\u003e\r\n                    \u003c/ul\u003e\r\n                \u003c/div\u003e\r\n                \u003cdiv class=\"note-box\"\u003e\r\n                    \u003cp\u003e\r\n                        외부 공개가 어려운 프로젝트는 회사명, 고객명, 데이터\r\n                        세부 정보, 민감한 비즈니스 정보를 공개하지 않아도\r\n                        됩니다.\r\n                    \u003c/p\u003e\r\n                    \u003cp\u003e\r\n                        대신 본인의 역할, 기술적 판단, 문제 해결 과정을 중심으로\r\n                        작성해 주세요.\r\n                    \u003c/p\u003e\r\n                    \u003cp\u003e\r\n                        \u003cstrong\u003eGitHub 등의 개인 프로젝트나 포트폴리오\u003c/strong\u003e가 있다면 함께 첨부해 주세요. 실무 경험과 역량을\r\n                        이해하는 데 도움이 됩니다.\r\n                    \u003c/p\u003e\r\n                \u003c/div\u003e\r\n            \u003c/div\u003e\r\n        \u003c/div\u003e\r\n        \u003cp\u003e\u003cbr\u003e\u003c/p\u003e\r\n        \u003cdiv class=\"detailed-summary-content\"\u003e\r\n            \u003cdiv class=\"content\"\u003e\r\n                \u003ctable class=\"content-table\"\u003e\r\n                    \u003ctbody\u003e\r\n                        \u003ctr\u003e\r\n                            \u003ctd\u003e\r\n                                \u003cp class=\"heading\"\u003e\r\n                                    \u003ci class=\"icon-header dev-case-type case1\"\u003e\u003c/i\u003e유의사항\r\n                                \u003c/p\u003e\r\n                            \u003c/td\u003e\r\n                        \u003c/tr\u003e\r\n                    \u003c/tbody\u003e\r\n                \u003c/table\u003e\r\n                \u003cul class=\"clean-list\"\u003e\r\n                    \u003cli\u003e서류 합격자에게 수시로 연락드립니다.\u003c/li\u003e\r\n                    \u003cli\u003e\r\n                        본 채용은 수시 진행이며, 적합한 인재 채용 시 조기 마감될\r\n                        수 있습니다.\r\n                    \u003c/li\u003e\r\n                    \u003cli\u003e\r\n                        입사지원 서류에 허위 사실이 발견될 경우 채용 확정\r\n                        이후라도 채용이 취소될 수 있습니다.\r\n                    \u003c/li\u003e\r\n                \u003c/ul\u003e\r\n            \u003c/div\u003e\r\n        \u003c/div\u003e\r\n        \u003cp\u003e\u003cbr\u003e\u003c/p\u003e\r\n    \u003c/div\u003e\r\n\u003c/div\u003e                "])</script><script>self.__next_f.push([1,"5:[\"$\",\"$L15\",null,{\"cssType\":\"JOBS\",\"endDate\":\"2026.08.02(일)\",\"htmlContent\":\"$16\",\"isHideMapView\":false,\"isHiringCenter\":false,\"isOnepick\":false,\"isPreview\":false,\"jobId\":\"49508383\",\"pageType\":\"JOBS_DETAIL\",\"data-sentry-element\":\"HtmlAutoResizeWrapperWidget\",\"data-sentry-component\":\"defaultComponentRender\",\"data-sentry-source-file\":\"page.tsx\"}]\n"])</script></body></html>

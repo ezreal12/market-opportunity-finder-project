@@ -1,0 +1,8 @@
+{
+  "giNo": "49656590",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/49656590",
+  "page_title": "㈜티엔블루 채용 - [용산] AI 서비스 개발 프리랜서 모집 (백엔드·프론트엔드) | 잡코리아",
+  "fetch_method": "curl GET https://www.jobkorea.co.kr/Recruit/GI_Read_Comt_Ifrm?Gno={gino}&isHiringCenter=false&hideMapView=false (iframe endpoint containing 상세요강)",
+  "extracted_text": "포지션 및 자격요건\n \n \n \n \n \n \n \n 포지션 ( 0명 ) \n \n \n 지원 포지션:(AI엔지니어/백엔드/프론트엔드)\n자격요건ㆍ학력 : 학력무관ㆍ경력 : 경력5년↑ㆍ기간 : 2026년 8월 중순 ~ 2027년 2월말(6.5개월)ㆍ장소 : 용산[메인] / 울산 출장[월1회 2박3일]ㆍ단가 : 협의 [경력차등]\n\n Agentic / AI 엔지니어\n\n \n \n \n 담당업무ㆍRAG 시스템 설계·구현 - pgvector HNSW · 하이브리드 검색 · 도메인 사전 기반 컨텍스트 조립 · 재정렬ㆍ대화형 자연어 분석의 슬롯 채우기 + NL→SQL 오케스트레이션ㆍ도메인 disambiguation (\"매출\"이 ERP/MES/CRM 중 어느 쪽인지 컨텍스트 기반 결정)ㆍSqlValidator 5단계 가드 · 런타임 프롬프트 관리 (PromptService · 버저닝 · Dry-run)ㆍLLM Provider 페일오버 · 토큰 예산 · 스트리밍 · AI 인사이트 자동 생성ㆍAgentic Development 파이프라인 운영 - plan.md 설계 · 서브에이전트 프롬프트 개선 · 회고 반영\n스킬ㆍClaude Code · Claude Agent SDK · 20+ 서브에이전트 · Skill 시스템 · plan.md · state.json · MCP 서버 · Impala 커넥터 · DuckDB (인프로세스) · Parquet + Hive 파티셔닝 · Azure Blob Storage · pgvector HNSW · LLM 추상화 (Claude/OpenAI/vLLM/Ollama) · EmbeddingClient · PromptService (런타임 편집)\n자격요건ㆍLLM API 통합 실무 경력 2년 이상 (Anthropic Claude · OpenAI · Azure OpenAI)ㆍRAG 시스템 프로덕션 구축 경험 - pgvector · Pinecone · Weaviate · Milvus 중 하나 이상ㆍPrompt Engineering 실전 경험 (system prompt · few-shot · chain-of-thought · tool use)ㆍNL→SQL 또는 Text-to-Query 시스템 개발 경험ㆍ벡터 임베딩 모델 이해 (bge-m3 · text-embedding-3 · e5 등) 및 dimension 관리ㆍJava 또는 Python으로 LLM 백엔드 서비스 구축 경험\n우대사항ㆍClaude Agent SDK · Cl",
+  "extraction_format": "A"
+}

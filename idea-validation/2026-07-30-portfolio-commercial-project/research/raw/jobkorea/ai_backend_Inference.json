@@ -1,0 +1,32 @@
+{
+  "source": "jobkorea",
+  "category": "ai_backend",
+  "keyword": "Inference",
+  "url": "https://www.jobkorea.co.kr/Search/?stext=Inference",
+  "fetchedAt": "2026-07-29",
+  "note": "WebFetch로 HTML 검색결과 페이지를 조회 후 텍스트 추출한 결과.",
+  "totalCountText": "총 48건",
+  "totalCount": 48,
+  "items": [
+    {"rank":1,"company":"㈜위로보틱스","title":"AI엔지니어 (Inference System)","region":"서울 송파구","career":"경력 5년↑","giNo":"49545819"},
+    {"rank":2,"company":"㈜포바이포","title":"AI 개발자(Media & Inference)","region":"서울 서초구","career":"경력 2년↑","giNo":"49594237"},
+    {"rank":3,"company":"㈜카카오","title":"Machine Learning Engineer (Search)","region":"경기 성남시","career":"경력","giNo":"49454760"},
+    {"rank":4,"company":"이지케어텍㈜","title":"연구소 MLOps Engineer","region":"서울 중구","career":"경력 1년↑","giNo":"49577074"},
+    {"rank":5,"company":"한국정보공학㈜","title":"AI 엔지니어 경력직","region":"경기 성남시","career":"경력 3년↑","giNo":"49494965"},
+    {"rank":6,"company":"메가존클라우드㈜","title":"AIR 부문 AI 전문 Engineer","region":"경기 과천시","career":"신입·경력 1년↑","giNo":"49327201"},
+    {"rank":7,"company":"㈜경우시스테크","title":"AI 소프트웨어 개발","region":"서울 금천구","career":"경력 3년↑","giNo":"49607182"},
+    {"rank":8,"company":"뉴로핏㈜","title":"AI Engineer(Segmentation/Detection)","region":"서울 강남구","career":"경력무관","giNo":"49567778"},
+    {"rank":9,"company":"㈜트라이닷","title":"AI 개발 리드/CTO - Emotional AI","region":"서울 강남구","career":"경력 5년↑","giNo":"49634280"},
+    {"rank":10,"company":"시큐어머신스랩㈜","title":"Secure Machines Lab MLOps 개발자","region":"경기 수원시","career":"경력 2년↑","giNo":"49424224"},
+    {"rank":11,"company":"㈜아이케이랩","title":"Vision AI 최적화 (Edge AI Engineer)","region":"서울 금천구","career":"경력무관","giNo":"49560319"},
+    {"rank":12,"company":"지에스에프솔루션","title":"AI/ML·LLM 엔지니어","region":"경기 성남시","career":"경력 5년↑","giNo":"49585294"},
+    {"rank":13,"company":"㈜브릿지코드","title":"AI 인프라 & LLM 엔지니어","region":"경기 성남시","career":"경력 3년↑","giNo":"49432929"},
+    {"rank":14,"company":"㈜제이엘케이","title":"백엔드 개발자 (병역특례)","region":"서울 강남구","career":"신입·경력 1년↑","giNo":"49505686"},
+    {"rank":15,"company":"㈜네오알리","title":"인공지능 연구개발 동반자","region":"서울 서초구 외 1","career":"경력무관","giNo":"49449277"},
+    {"rank":16,"company":"㈜엠에이치엔씨티","title":"Vision AI 개발자/연구원","region":"경기 하남시","career":"경력 2년↑","giNo":"49525885"},
+    {"rank":17,"company":"베스텔라랩","title":"영상AI 연구/개발","region":"경기 안양시","career":"경력 1년↑","giNo":"49596400"},
+    {"rank":18,"company":"씨메스로보틱스㈜","title":"2D 비전 & Foundation 엔지니어","region":"서울 강남구","career":"경력무관","giNo":"49492459"},
+    {"rank":19,"company":"㈜원니스코리아","title":"AI 엔지니어 경력자 채용","region":"서울 강남구","career":"경력 3년↑","giNo":"49655716"},
+    {"rank":20,"company":"페블스퀘어","title":"Edge AI Model Optimization Engineer","region":"경기 성남시","career":"경력 3년↑","giNo":"49386751"}
+  ]
+}

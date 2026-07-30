@@ -1,0 +1,8 @@
+{
+  "giNo": "49486178",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/49486178",
+  "page_title": "㈜디비아이엔씨 채용 - [DB Inc.] AI Data Engineer | 잡코리아",
+  "fetch_method": "curl GET https://www.jobkorea.co.kr/Recruit/GI_Read_Comt_Ifrm?Gno={gino}&isHiringCenter=false&hideMapView=false (iframe endpoint containing 상세요강)",
+  "extracted_text": "포지션 및 자격요건\n \n \n \n \n \n \n \n AI Data Engineer ( ○명 ) \n \n \n \n \n \n### 직무 개요데이터엔지니어링팀은 보험·금융·제조 도메인을 중심으로 문서, 업무 지식, 정형·비정형 데이터를 AI 서비스와 연결하는 역할을 수행합니다. 내·외부 데이터를 LLM/RAG, Agentic AI, AI OCR, Knowledge Graph, ML/DL 등 모델들이 활용할 수 있는 구조로 설계하고 구현합니다.본 포지션은 단순 데이터 처리에 머무르지 않고, 실제 업무에 적용되는 AI 서비스가 안정적으로 동작할 수 있도록 데이터 구조, 지식 모델, 모델 적용 환경, 검색·응답 품질, 워크플로우를 함께 설계·구현하는 AI Data Engineer 역할입니다.데이터를 AI가 활용 가능한 구조로 변환하고, 온톨로지·지식그래프를 설계하며, Vector DB·Knowledge Graph·RAG Pipeline·Agent Workflow와 연계해 현업 서비스에 필요한 데이터 흐름을 구축하는 것이 핵심입니다. \n담당 업무  1. AI 서비스 데이터·지식 구조 설계    · LLM/RAG, Agentic AI, AI OCR 등AI 서비스 적용을 위한 데이터 구조, 지식 구조, 모델 적용 방식 설계 및 구현    · 온톨로지 기반 업무 지식 체계화 및 Knowledge Graph 설계·구축  2. 비정형 데이터 처리 & RAG 파이프라인    · PDF, 이미지, 표 등 비정형 문서의 파싱, OCR, Layout Analysis, 메타데이터 태깅, 청킹 및 임베딩 전략 수립    ·  RAG 검색·응답 품질 개선을 위한 문서 구조화, 검색 전략, Query 처리, Reranking 등 결과 품질 개선  3. 모델 및 AI 서비스 적용    · AI 서비스에 필요한 데이터 파이프라인 및 아키텍처 설계·구축    · 원천 데이터, 문서 데이터, Vector Store, Knowledge Graph, AI Workflow로 이어지는 데이터 흐름 설계    · 온프레미스/클라우드 기반 AI 기술 적용 환경 구성 및 최적화    · LLMOps/AIOps 플랫폼을 활용한 모델 서빙 환경 운영 (모델 배포, 자원 활용 세팅, 추론 파라미터 설정 등)    · 모델 성능 비교, 서비스 적용 검증 및 운영 전환 지원\n\n### 자격 요건<span style=\"font-size: 1",
+  "extraction_format": "A"
+}

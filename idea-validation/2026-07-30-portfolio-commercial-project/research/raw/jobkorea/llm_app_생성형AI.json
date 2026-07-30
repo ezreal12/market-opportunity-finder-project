@@ -1,0 +1,25 @@
+{
+  "source": "jobkorea",
+  "category": "llm_app",
+  "keyword": "생성형AI",
+  "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%83%9D%EC%84%B1%ED%98%95AI",
+  "fetchedAt": "2026-07-29",
+  "note": "WebFetch로 HTML 검색결과 페이지를 조회 후 텍스트 추출한 결과. WebFetch 처리 모델이 목록 13개까지만 명확히 구분해 추출(원문에 20개가 있었을 수 있으나 나머지는 '구분 어려움'으로 응답). entries에는 확인된 13개만 반영.",
+  "totalCountText": "총 1,502건",
+  "totalCount": 1502,
+  "items": [
+    {"rank":1,"company":"㈜씨에스리","title":"인공지능(AI·생성형AI)개발 계약직/정규직(경력) 채용","region":"서울 마포구","career":"경력 5년↑","giNo":"49474442"},
+    {"rank":2,"company":"㈜맥앤윕","title":"생성형 AI·스마트글라스·미디어아트, 개발자 (대전근무)","region":"대전 유성구","career":"경력 3년↑","giNo":"49471064"},
+    {"rank":3,"company":"지엠코퍼레이션","title":"AI Engineer (LLM · RAG · AI Agent) 모집","region":"서울 금천구","career":"경력 3년↑","giNo":"49542312"},
+    {"rank":4,"company":"서울IT아카데미 홍대","title":"AI활용 2D니메이션(클립스튜디오) 강사 강의","region":"서울 마포구","career":"경력 5년↑","giNo":"49541550"},
+    {"rank":5,"company":"하이미디어아카데미","title":"생성형AI 활용 영상 콘텐츠 제작(영상제작, 편집)","region":"서울 강남구","career":"경력 2년↑","giNo":"49630769"},
+    {"rank":6,"company":"㈜굿피플네트웍스","title":"생성형AI활용 영상/숏폼/웹디자인/편집 과정 강사 모집","region":"경기 용인시","career":"경력 5년↑","giNo":"49575204"},
+    {"rank":7,"company":"㈜조인아이티","title":"카드.생성형AI Agent서비스구축/시청역/즉시-12월/고급/pmo,사업관리/참조/","region":"서울 중구","career":"경력 9년↑","giNo":"49549212"},
+    {"rank":8,"company":"㈜퍼플아카데미","title":"생성형 AI 영상 콘텐츠 기획·제작","region":"서울 양천구","career":"경력무관","giNo":"49541582"},
+    {"rank":9,"company":"㈜세로본능","title":"생성형 AI 비주얼 아티스트 채용","region":"서울 강남구","career":"경력무관","giNo":"49439769"},
+    {"rank":10,"company":"㈜온기","title":"생성형 AI 교육 강사 채용","region":"인천 연수구","career":"경력무관","giNo":"49546955"},
+    {"rank":11,"company":"㈜소다라이브","title":"생성형 AI 영상 크리에이터 모집","region":"서울 강남구","career":"경력무관","giNo":"49562491"},
+    {"rank":12,"company":"더휴먼컴퓨터아트아카데미","title":"생성형 AI 교육(CapCut,vrew,topview,ChatGPT)강사 채용","region":"경기 수원시","career":"경력 1년↑","giNo":"49610485"},
+    {"rank":13,"company":"미래융합교육원","title":"NC AI X 미래융합교육원 커스텀 AI 시스템 개발자 과정 부트캠프","region":"대전 서구 외 14","career":"신입·경력","giNo":"49356945"}
+  ]
+}

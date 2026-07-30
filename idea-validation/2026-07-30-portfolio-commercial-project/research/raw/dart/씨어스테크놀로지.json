@@ -1,0 +1,12 @@
+{
+  "company": "씨어스테크놀로지",
+  "isListed": true,
+  "market": "KOSDAQ",
+  "ticker": "458870",
+  "listedYear": "2024 (기술특례상장)",
+  "fiscalYear": null,
+  "avgPayPerEmployee": null,
+  "reportUrl": "https://dart.fss.or.kr/dsab001/main.do?autoSearch=true&textCrpNM=%EC%94%A8%EC%96%B4%EC%8A%A4%ED%85%8C%ED%81%AC%EB%86%80%EB%A1%9C%EC%A7%80",
+  "confidence": "high (상장여부) / none (급여수치)",
+  "note": "웨어러블 의료기기(심전도 패치 등) 기업, 2024년 코스닥 기술특례상장 확인. 1인평균급여액 구체 수치는 웹서치로 확인 실패."
+}

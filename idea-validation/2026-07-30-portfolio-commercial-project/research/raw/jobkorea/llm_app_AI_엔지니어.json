@@ -1,0 +1,32 @@
+{
+  "source": "jobkorea",
+  "category": "llm_app",
+  "keyword": "AI 엔지니어",
+  "url": "https://www.jobkorea.co.kr/Search/?stext=AI%20%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4",
+  "fetchedAt": "2026-07-29",
+  "note": "WebFetch로 HTML 검색결과 페이지를 조회 후 텍스트 추출한 결과. 잡코리아는 별도 공개 JSON API가 없어 HTML 렌더링 결과에서 파싱함. 검색어와 무관한 결과(기계/전장 등)도 다수 섞여 노출됨(잡코리아 자체 검색 로직 특성).",
+  "totalCountText": "총 2,157건의 검색결과",
+  "totalCount": 2157,
+  "items": [
+    {"rank":1,"company":"㈜성우메디텍","title":"건강가전제품 기업부설연구소 기구 설계 및 전장 경력사원모집","region":"경기 성남시","career":"경력10년↑, 신입 지원 가능","giNo":"49665747"},
+    {"rank":2,"company":"시흥한일","title":"기계 설비 펌프 설치 및 유지보수 현장직 인재","region":"경기 시흥시","career":"신입·경력3년↑","giNo":"49665281"},
+    {"rank":3,"company":"㈜엠이티","title":"기구설계 담당자 모집(Creo,NX설계)","region":"경기 안양시 외","career":"신입·경력","giNo":"49558080"},
+    {"rank":4,"company":"㈜모빌리티랩","title":"RC헬기 조정가능자, 시험비행전문가 모집","region":"경기 안산시","career":"경력3년↑","giNo":"49555462"},
+    {"rank":5,"company":"에스에스오트론㈜","title":"반도체 자동화 설비 PLC 제어 인원 모집","region":"인천 서해구 외","career":"경력3년↑","giNo":"49531140"},
+    {"rank":6,"company":"두산로보틱스㈜","title":"R&D 집중채용","region":"경기 성남시","career":"경력2년↑","giNo":"49647410"},
+    {"rank":7,"company":"현대엔지비㈜","title":"2026년 정규직 신입 채용","region":"서울 관악구","career":"신입","giNo":"49572336"},
+    {"rank":8,"company":"에즈웰플러스","title":"NVIDIA Isaac Sim 기반 Robotics & Physical AI 엔지니어","region":"서울 강남구","career":"경력2년↑","giNo":"49635010"},
+    {"rank":9,"company":"㈜로봇웨어에이아이","title":"AI로봇엔지니어","region":"대전 유성구","career":"경력무관","giNo":"49536650"},
+    {"rank":10,"company":"(주)우아한형제들","title":"각 부문별 경력/신입 인재영입","region":"전국 외","career":"신입·경력","giNo":"47594333"},
+    {"rank":11,"company":"플라잎","title":"Physical AI Engineer","region":"울산 남구 외","career":"경력3년↑","giNo":"49491384"},
+    {"rank":12,"company":"㈜신한디에스","title":"K-뉴딜아카데미 지능형 AI에이전트 기반 금융 서비스 개발 과정","region":"서울 중구","career":"경력무관","giNo":"49615681"},
+    {"rank":13,"company":"웍스피어(유)","title":"DevOps 엔지니어 (5년이상)","region":"서울 서초구","career":"경력5년↑","giNo":"49546039"},
+    {"rank":14,"company":"㈜신한저축은행","title":"2026년 하반기 각 부문별 경력직 채용","region":"서울 중구","career":"경력","giNo":"49655933"},
+    {"rank":15,"company":"하나캐피탈㈜","title":"2026년 대졸/고졸 채용연계형 인턴사원 모집","region":"서울 강남구 외","career":"경력무관","giNo":"49596924"},
+    {"rank":16,"company":"더블유쇼핑","title":"W-Shopping 상시 채용 (TV-커머스 MD / E-커머스 MD / IT)","region":"서울 서초구","career":"경력5년↑, 신입 가능","giNo":"49671046"},
+    {"rank":17,"company":"㈜에프엠케이","title":"성형 해석 엔지니어 모집","region":"경남 창원시","career":"신입·경력3년↑","giNo":"49645105"},
+    {"rank":18,"company":"에스케이키파운드리㈜","title":"SK키파운드리 각 분야 기술사무직 신입/경력/리더급 공개 채용","region":"서울 송파구 외","career":"신입·경력3년↑","giNo":"49613086"},
+    {"rank":19,"company":"㈜티빙","title":"Tech & Product 대규모 경력채용","region":"서울 강남구","career":"경력","giNo":"49658996"},
+    {"rank":20,"company":"㈜위로보틱스","title":"AI엔지니어(Robot Learning)","region":"서울 송파구","career":"경력5년↑","giNo":"49546576"}
+  ]
+}

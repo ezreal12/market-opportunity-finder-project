@@ -1,0 +1,12 @@
+{
+  "company": "카카오모빌리티",
+  "isListed": false,
+  "note": "비상장(카카오 자회사). 2022년 국내 IPO 추진 후 노조/공정성 논란 등으로 상장 지연, 2026년 기준 국내 상장(중복상장 규제 이슈) 대신 미국 ADR(나스닥/뉴욕) 상장을 추진 중인 것으로 보도됨. 2026년 7월 현재 국내 KRX 상장 아님, DART 사업보고서 제출대상 아님.",
+  "avgPayPerEmployee": null,
+  "reportUrl": null,
+  "sourceUsed": [
+    "https://www.investchosun.com/site/data/html_dir/2026/05/15/2026051580145.html",
+    "https://www.smarttoday.co.kr/ko-kr/articles/106827"
+  ],
+  "confidence": "high (미상장 여부에 대해)"
+}

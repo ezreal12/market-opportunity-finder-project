@@ -1,0 +1,350 @@
+[
+  {
+    "id": 198065,
+    "position": "AI 엔지니어",
+    "due_time": null,
+    "like_count": 2
+  },
+  {
+    "id": 218263,
+    "position": "콘텐츠 프로듀서 [AI 엔지니어링 교육]",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 255370,
+    "position": "AI 엔지니어 (5년 이상)",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 271840,
+    "position": "Backend Engineer - Applied AI Engineering",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 286685,
+    "position": "생체신호 AI 엔지니어 (병역특례 / CTO 레벨 가능)",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 294072,
+    "position": "[채널톡] Applied AI Engineer",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 328621,
+    "position": "휴머노이드 로봇 AI 엔지니어 (Inference System)",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 330797,
+    "position": "리드 데이터/AI 엔지니어 (Lead Data / AI Engineer)",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 330894,
+    "position": "LLM/AI 엔지니어 (LLM/AI Engineer)",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 334350,
+    "position": "AI 엔지니어 (2~10년)",
+    "due_time": "2026-07-31",
+    "like_count": 0
+  },
+  {
+    "id": 339372,
+    "position": "AI 엔지니어 (2년~7년)",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 339967,
+    "position": "AI Native Engineering팀 AI 엔지니어",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 340926,
+    "position": "[병역특례/보충역] AI 엔지니어",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 342219,
+    "position": "AI 엔지니어",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 345150,
+    "position": "자사 AI 엔지니어 개발(SI)",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 347605,
+    "position": "[인턴] AI 엔지니어 (Data)",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 349007,
+    "position": "Applied AI Engineer",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 349438,
+    "position": "[수학비서] AI 엔지니어 3년 이상",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 349512,
+    "position": "Full-stack GenAI Engineer",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 351105,
+    "position": "AI 엔지니어",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 351970,
+    "position": "AI 엔지니어(AI engineer) 3년이상",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 352193,
+    "position": "AI 엔지니어(Forward Deployed Engineer)",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 354023,
+    "position": "Applied AI Engineer",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 356059,
+    "position": "AI 엔지니어",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 356619,
+    "position": "AI 엔지니어링 아키텍트",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 356973,
+    "position": "AI 엔지니어 (Junior)",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 357548,
+    "position": "Principal Go-To-Market Specialist, GenAI/ML, AWS",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 360681,
+    "position": "AI 엔지니어 - Computer Vision (3~7년)",
+    "due_time": "2026-08-11",
+    "like_count": 0
+  },
+  {
+    "id": 360752,
+    "position": "AI 엔지니어 3년 이상",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 361671,
+    "position": "AI 엔지니어",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 361692,
+    "position": "자율주행 AI 엔지니어 (R&D)",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 362472,
+    "position": "[AX연구팀] 영상분석 플랫폼 AI 엔지니어",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 363819,
+    "position": "AI 엔지니어",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 363893,
+    "position": "AI 엔지니어",
+    "due_time": "2026-07-31",
+    "like_count": 0
+  },
+  {
+    "id": 365465,
+    "position": "AI 엔지니어, 데이터 사이언티스트",
+    "due_time": "2026-07-30",
+    "like_count": 0
+  },
+  {
+    "id": 366126,
+    "position": "AI 엔지니어 (AI Engineer), 2년 이상",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 366978,
+    "position": "AI 엔지니어",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 368660,
+    "position": "[병역특례]AI Agent & LLM 엔지니어링 연구 및 개발",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 369433,
+    "position": "LLM 평가·문항생성 파이프라인 AI 엔지니어",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 370294,
+    "position": "커리큘럼 기획 매니저 [AI 엔지니어링 교육]",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 371041,
+    "position": "AI 엔지니어 (2년~7년)",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 371739,
+    "position": "AI 엔지니어(개발자)",
+    "due_time": "2026-07-29",
+    "like_count": 0
+  },
+  {
+    "id": 371755,
+    "position": "Physical AI 엔지니어",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 372099,
+    "position": "[Cre8orClub] AI 엔지니어",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 372470,
+    "position": "Physical AI 엔지니어 (전문연구요원 가능)",
+    "due_time": "2026-07-31",
+    "like_count": 0
+  },
+  {
+    "id": 372990,
+    "position": "AI 엔지니어 3년 이상(전문연구요원 포함)",
+    "due_time": "2026-07-31",
+    "like_count": 0
+  },
+  {
+    "id": 373941,
+    "position": "3D Vision AI 엔지니어",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 374497,
+    "position": "[AI CX사업부문] AI 엔지니어",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 375147,
+    "position": "기후환경 데이터 분석·AI 엔지니어",
+    "due_time": "2026-08-15",
+    "like_count": 0
+  },
+  {
+    "id": 375149,
+    "position": "기후환경 데이터 분석·AI 엔지니어(3년 이상)",
+    "due_time": "2026-08-15",
+    "like_count": 0
+  },
+  {
+    "id": 375845,
+    "position": "Applied AI Researcher (LLM)",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 375857,
+    "position": "Applied AI Engineer (Search & Integration)",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 376018,
+    "position": "AI 엔지니어 (3D Graphics)",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 376149,
+    "position": "Applied AI Engineer 8년 이상",
+    "due_time": "2026-08-31",
+    "like_count": 0
+  },
+  {
+    "id": 376687,
+    "position": "AI 엔지니어",
+    "due_time": "2026-08-22",
+    "like_count": 0
+  },
+  {
+    "id": 376871,
+    "position": "AI 엔지니어 7년 이상[전문연구요원 포함]",
+    "due_time": "2026-08-31",
+    "like_count": 0
+  },
+  {
+    "id": 377049,
+    "position": "AI 엔지니어",
+    "due_time": null,
+    "like_count": 0
+  },
+  {
+    "id": 377300,
+    "position": "Product Engineer (프로덕트 엔지니어) - Applied AI Team",
+    "due_time": null,
+    "like_count": 0
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "source": "jobkorea",
+  "giNo": 49639376,
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/49639376?Oem_Code=C1&logpath=1&stext=MLOps&listno=4&sc=630",
+  "company": "엘지유플러스",
+  "title": "[CTO] MLOps Engineer 경력채용",
+  "fetchedAt": "2026-07-29",
+  "fetchMethod": "curl on https://www.jobkorea.co.kr/Recruit/GI_Read_Comt_Ifrm?Gno=<giNo> (본문 상세 iframe 엔드포인트, chrome-devtools로 발견) 후 HTML 태그 제거하여 텍스트 추출",
+  "extractedText": "엘지유플러스\n[CTO] MLOps Engineer 경력채용\n포지션 및 자격요건\nMLOps Engineer\n담당업무\nㆍAWS 기반 MLOps/LLMOps 플랫폼 인프라 환경 구축 및 운영\nㆍ\nML/LLM 학습·평가·배포 파이프라인 구축 및 운영\nㆍ\n모델 서빙 및 배포 표준화 체계 구축\nㆍ\nModel Registry 및 모델 릴리즈 라이프사이클 관리\nㆍ\nObservability 기반 플랫폼 운영 고도화\nㆍ\nLLMOps 컴포넌트 구축 및 평가 자동화 체계 연계\nㆍ\n데이터셋 관리 및 ML/LLM 파이프라인 연계\n필수사항\nㆍ학사이상\nㆍ\n관련 직무경력 5년 이상\n업무경험\nㆍ\nAWS 기반 인프라 설계·운영 경험, Terraform 기반 IaC 구성 및 CI/CD와 연계한 인프라 배포 경험\nㆍ\nKubernetes 기반 워크로드 운영, CI/CD 파이프라인 구축, Python 자동화/백엔드 개발, ML 학습·배포 파이프라인 구축 경험\nㆍ\nDocker, Kubernetes, Helm 기반 배포 경험, REST API 또는 모델 서빙 환경 구축 경험\nㆍ\nMLflow 등 모델 레지스트리 도구 활용, 모델 버전/아티팩트 관리, 배포 승인 프로세스 설계 경험\nㆍ\nPrometheus, Grafana, Datadog, OpenTelemetry 활용, Kubernetes 모니터링, 장애 대응 경험\nㆍ\n프롬프트 관리, 모델 평가, LangChain/LangGraph 등 활용 경험\nㆍ\n데이터 파이프라인 구축, Airflow 등 워크플로우 도구 활용, 데이터 버전/메타데이터 관리 경험\n필요역량\nㆍ\n플랫폼 실행 환경에 필요한 네트워크, 컴퓨팅, 스토리지, 권한, 컨테이너 인프라를 설계·구축하고,\nTerraform을 활용해 환경별 인프라를 재현 가능하게 관리할 수 있는 역량\nㆍ\n모델 학습, 평가, 릴리즈, 배포 과정을 하나의 자동화된 흐름으로 설계하고 운영할 수 있는 플랫폼 엔지니어링 역량\nㆍ\n실시간 엔드포인트, 배치 Job, API 기반 서빙 구조를 설계하고 배포 자동화와 운영 안정성을 함께 고려하는 역량\nㆍ\n모델 메타데이터, 성능 지표, 배포 상태, 이력을 체계적으로 관리하고 Staging→Production 릴리즈 흐름을 자동화하는 역량\nㆍ\n시스템 성능, 리소스 사용량, 비용, 장애 징후를 통합 분석하고 운영 지표 기반으로 개선 포인트를 도출하는 역량\nㆍ\nLLM 서비스 특성을 이해하고 평가, 피드백, 버전 관리, 개선 자동화를 플랫폼 기능으로 설계하는 역량\nㆍ\n데이터셋 버전, 품질 검증 결과, 학습 이력을 모델 파이프라인과 연결하고 데이터 신뢰성과 재현성을 고려하는 역량\n지원자격\nㆍ지원자격은 상세내역 참고\nㆍ\n해외여행 및 건강상 결격사유가 없는 자\nㆍ\n남성의 경우 병역필 또는 면제자\n기타사항\nㆍ접수기간 :\n2026. 07. 22 ~ 2026. 08. 02 23:00\nㆍ접수방법 :\n당사 채용 홈페이지를 통한 온라인 지원\nㆍ자세한 상세요강은 반드시 채용 홈페이지에서 직접 확인해 주시기 바랍니다.\n기업 채용 홈페이지 바로가기 click"
+}

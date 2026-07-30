@@ -1,0 +1,10 @@
+{
+  "source": "jobkorea",
+  "giNo": 49424224,
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/49424224?Oem_Code=C1&logpath=1&stext=MLOps&listno=13&sc=630",
+  "company": "시큐어머신스랩㈜",
+  "title": "Secure Machines Lab  MLOps 개발자 모집 공고",
+  "fetchedAt": "2026-07-29",
+  "fetchMethod": "curl on https://www.jobkorea.co.kr/Recruit/GI_Read_Comt_Ifrm?Gno=<giNo> (본문 상세 iframe 엔드포인트, chrome-devtools로 발견) 후 HTML 태그 제거하여 텍스트 추출",
+  "extractedText": "시큐어머신스랩㈜\nSecure Machines Lab MLOps\n개발자 모집 공고\nSecure Machines Lab은 AI가 생성하거나 조작한 콘텐츠의 위협에 대응하는 딥페이크 탐지 기술을 전문으로 합니다. 고도화된 알고리즘과 머신러닝 기법을 활용해 딥페이크 이미지와 영상을 신뢰성 있게 식별하고, 미디어 무결성을 지키며 개인, 조직, 사회를 허위 정보와 기만으로부터 보호하는 것을 목표로 합니다.\n포지션 및 자격요건\nMLOps 개발자\n( ○명 )\n담당업무\n딥페이크 탐지 모델의 추론 서빙을 위한 MLOps 플랫폼 설계 및 개발 (Kubernetes 기반)\nKafka 기반 비동기 추론 파이프라인 구축 (Outbox Pattern, Consumer 그룹 설계)\nTriton Inference Server 기반 모델 서빙 환경 구축 및 GPU 자원 동적 스케줄링 로직 개발\n신규 딥페이크 탐지 모델 온보딩을 위한 Model Consumer 및 추론 파이프라인 개발\nCI/CD 자동화 시스템 구축 및 운영 (GitHub Actions, ArgoCD)\nRedis 기반 분산 상태 관리 및 서버 부하 분산(Load Balancing) 로직 설계\nPrometheus·Grafana 기반 모니터링 체계 구축 및 운영\nPostgreSQL, MinIO(S3 호환 스토리지) 등 데이터 인프라 설계 및 운영\n자격요건\n관련 경력 2년 이상\nKubernetes 위에서 서비스를 개발, 배포하고 운영해본 경험이 있는 분\nPython 기반 백엔드 개발 경험 (FastAPI 등)이 있는 분\n머신러닝/딥러닝에 대한 기본적인 이해와 최신 동향에 관심이 많은 분\nDocker를 활용한 컨테이너화 및 이미지 빌드 경험이 있는 분\n딥페이크 탐지 또는 컴퓨터 비전 관련 연구·개발 경험이 있는 분\n우대사항\n영어 가능자\nKafka, Redis 등 분산 시스템 운영 경험이 있는 분\nTriton Inference Server 또는 유사한 모델 서빙 프레임워크 경험이 있는 분\nArgoCD, Helm 등 GitOps 기반 배포 경험이 있는 분\nGPU 자원 스케줄링 또는 동적 오토스케일링(KEDA 등) 설계 경험이 있는 분\n대규모 트래픽 처리 또는 비동기 메시징 시스템 설계 경험이 있는 분\n전형절차\nㆍ\n접수방법: 사람인 입사지원, 홈페이지 지원\nㆍ서류전형 > 1차면접  > 최종합격\nㆍ\n제출서류: 자사양식 이력서, 채용지원서(첨부양식), 이력서, 성적표\nㆍ\n증빙서류 사본(채용지원서기재사항, 자격요건 및 우대사항을 증명할 수 있는 일체의 서류)\nㆍ면접일정은 추후 통보됩니다.\n근무조건\nㆍ\n고용형태: 정규직, 계약직\nㆍ\n급여: 면접 후 결정\nㆍ\n근무지: 경기 수원시 장안구 서부로 2066 성균관대학교\n유의사항\nㆍ허위사실이 발견될 경우 채용이 취소될 수 있습니다."
+}

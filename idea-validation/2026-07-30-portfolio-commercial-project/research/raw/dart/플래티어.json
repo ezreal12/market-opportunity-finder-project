@@ -1,0 +1,12 @@
+{
+  "company": "플래티어",
+  "isListed": true,
+  "market": "KOSDAQ",
+  "ticker": "367000",
+  "listedDate": "2021-08-12",
+  "fiscalYear": null,
+  "avgPayPerEmployee": null,
+  "reportUrl": "https://dart.fss.or.kr/dsab001/main.do?autoSearch=true&textCrpNM=%ED%94%8C%EB%9E%98%ED%8B%B0%EC%96%B4",
+  "confidence": "high (상장여부) / none (급여수치)",
+  "note": "커머스/DX 솔루션 기업, 2021.8 코스닥 상장 확인됨. 다만 사업보고서 내 1인평균급여액 구체 수치는 웹서치로 확인 실패. DART 원문 직접 열람 필요."
+}

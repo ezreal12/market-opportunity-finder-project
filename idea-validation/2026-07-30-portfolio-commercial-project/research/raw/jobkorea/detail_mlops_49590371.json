@@ -1,0 +1,10 @@
+{
+  "source": "jobkorea",
+  "giNo": 49590371,
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/49590371?Oem_Code=C1&logpath=1&stext=MLOps&listno=17&sc=630",
+  "company": "㈜진인프라",
+  "title": "[중견IT기업] AI 플랫폼 개발 PM 경력직원 채용",
+  "fetchedAt": "2026-07-29",
+  "fetchMethod": "curl on https://www.jobkorea.co.kr/Recruit/GI_Read_Comt_Ifrm?Gno=<giNo> (본문 상세 iframe 엔드포인트, chrome-devtools로 발견) 후 HTML 태그 제거하여 텍스트 추출",
+  "extractedText": "모집부문 및 자격요건\n모집부문\n담당업무\n자격요건\n근무지역\nAI\n플랫폼\n개발 PM\n(경력)\nㅇ\n산업안전 영상 AI, 기업용 AI 업무 플랫폼, 예지보전 등 연구소 AI 솔루션 개발·운영·배포 및 프로젝트 관리\nㅇ Kubernetes(K8S) 기반 AI 추론 및 MLOps 인프라 운영·안정화\nㅇ PoC → 파일럿 → 확산 단계별 일정·품질·산출물·이슈 관리\nㅇ 사내 GitHub 운영, 고객 PoC 및 AX 관련 대내외 AI 과제 총괄\nㅇ 고객·사업·개발·인프라 등 유관부서 협업 및 기술·사업 의사결정 지원\nㅇ\n컴퓨터공학, AI, 산업공학 등 유관 전공 또는 동등한 역량 보유\nㅇ\nAI개발 프로젝트 PM 경력 필수\nㅇ\nKubernetes(K8S), Docker, CUDA, Python, SQL, Git에 대한 실무 이해도 보유\nㅇ\n깃(Git) 기반 협업, 테스트·코드리뷰·리팩토링에 익숙한 분\nㅇ 경력 : 8년 이상 ~ 12년 이하\n[우대사항]\nㅇ\n산업안전 비전 AI, LLM, 제조·설비 예지보전 및 이상탐지 프로젝트 수행 경험 보유\nㅇ\n석사 이상 학위를 보유하신 분\nㅇ\n영어 커뮤니케이션이 가능하신 분\n본사"
+}

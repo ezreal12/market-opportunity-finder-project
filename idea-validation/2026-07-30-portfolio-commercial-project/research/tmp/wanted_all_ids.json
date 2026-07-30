@@ -1,0 +1,292 @@
+[
+  {
+    "id": 198065,
+    "title": "AI 엔지니어",
+    "company": "엘리스"
+  },
+  {
+    "id": 218263,
+    "title": "콘텐츠 프로듀서 [AI 엔지니어링 교육]",
+    "company": "코드잇(codeit)"
+  },
+  {
+    "id": 255370,
+    "title": "AI 엔지니어 (5년 이상)",
+    "company": "버티컬바"
+  },
+  {
+    "id": 271840,
+    "title": "Backend Engineer - Applied AI Engineering",
+    "company": "블록체인랩스"
+  },
+  {
+    "id": 286685,
+    "title": "생체신호 AI 엔지니어 (병역특례 / CTO 레벨 가능)",
+    "company": "엑소시스템즈"
+  },
+  {
+    "id": 294072,
+    "title": "[채널톡] Applied AI Engineer",
+    "company": "채널코퍼레이션"
+  },
+  {
+    "id": 328621,
+    "title": "휴머노이드 로봇 AI 엔지니어 (Inference System)",
+    "company": "위로보틱스"
+  },
+  {
+    "id": 330797,
+    "title": "리드 데이터/AI 엔지니어 (Lead Data / AI Engineer)",
+    "company": "네비오"
+  },
+  {
+    "id": 330894,
+    "title": "LLM/AI 엔지니어 (LLM/AI Engineer)",
+    "company": "일레븐"
+  },
+  {
+    "id": 334350,
+    "title": "AI 엔지니어 (2~10년)",
+    "company": "래브라도랩스"
+  },
+  {
+    "id": 339372,
+    "title": "AI 엔지니어 (2년~7년)",
+    "company": "에듀템"
+  },
+  {
+    "id": 339967,
+    "title": "AI Native Engineering팀 AI 엔지니어",
+    "company": "카카오페이증권(kakaopay증권)"
+  },
+  {
+    "id": 340926,
+    "title": "[병역특례/보충역] AI 엔지니어",
+    "company": "클래스유"
+  },
+  {
+    "id": 342219,
+    "title": "AI 엔지니어",
+    "company": "딥아이"
+  },
+  {
+    "id": 345150,
+    "title": "자사 AI 엔지니어 개발(SI)",
+    "company": "이그레브"
+  },
+  {
+    "id": 347605,
+    "title": "[인턴] AI 엔지니어 (Data)",
+    "company": "엔닷라이트"
+  },
+  {
+    "id": 349007,
+    "title": "Applied AI Engineer",
+    "company": "모티프테크놀로지스"
+  },
+  {
+    "id": 349438,
+    "title": "[수학비서] AI 엔지니어 3년 이상",
+    "company": "포스트매스"
+  },
+  {
+    "id": 349512,
+    "title": "Full-stack GenAI Engineer",
+    "company": "볼트테크코리아"
+  },
+  {
+    "id": 351105,
+    "title": "AI 엔지니어",
+    "company": "토기"
+  },
+  {
+    "id": 351970,
+    "title": "AI 엔지니어(AI engineer) 3년이상",
+    "company": "인딥에이아이"
+  },
+  {
+    "id": 352193,
+    "title": "AI 엔지니어(Forward Deployed Engineer)",
+    "company": "씨지인사이드"
+  },
+  {
+    "id": 354023,
+    "title": "Applied AI Engineer",
+    "company": "티냅스"
+  },
+  {
+    "id": 356059,
+    "title": "AI 엔지니어",
+    "company": "리빌더에이아이(리빌더AI)"
+  },
+  {
+    "id": 356619,
+    "title": "AI 엔지니어링 아키텍트",
+    "company": "빅스데이터"
+  },
+  {
+    "id": 356973,
+    "title": "AI 엔지니어 (Junior)",
+    "company": "지투글로벌코리아"
+  },
+  {
+    "id": 357548,
+    "title": "Principal Go-To-Market Specialist, GenAI/ML, AWS",
+    "company": "아마존(Amazon)"
+  },
+  {
+    "id": 360681,
+    "title": "AI 엔지니어 - Computer Vision (3~7년)",
+    "company": "디아이랩"
+  },
+  {
+    "id": 360752,
+    "title": "AI 엔지니어 3년 이상",
+    "company": "덴컴"
+  },
+  {
+    "id": 361671,
+    "title": "AI 엔지니어",
+    "company": "케이티밀리의서재"
+  },
+  {
+    "id": 361692,
+    "title": "자율주행 AI 엔지니어 (R&D)",
+    "company": "카카오모빌리티(kakaomobility)"
+  },
+  {
+    "id": 362472,
+    "title": "[AX연구팀] 영상분석 플랫폼 AI 엔지니어",
+    "company": "칸코드"
+  },
+  {
+    "id": 363819,
+    "title": "AI 엔지니어",
+    "company": "레플리"
+  },
+  {
+    "id": 363893,
+    "title": "AI 엔지니어",
+    "company": "바로팜"
+  },
+  {
+    "id": 365465,
+    "title": "AI 엔지니어, 데이터 사이언티스트",
+    "company": "더게임"
+  },
+  {
+    "id": 366126,
+    "title": "AI 엔지니어 (AI Engineer), 2년 이상",
+    "company": "팀워크"
+  },
+  {
+    "id": 366978,
+    "title": "AI 엔지니어",
+    "company": "이노바이드"
+  },
+  {
+    "id": 368660,
+    "title": "[병역특례]AI Agent & LLM 엔지니어링 연구 및 개발",
+    "company": "심플랫폼"
+  },
+  {
+    "id": 369433,
+    "title": "LLM 평가·문항생성 파이프라인 AI 엔지니어",
+    "company": "뉴런소프트"
+  },
+  {
+    "id": 370294,
+    "title": "커리큘럼 기획 매니저 [AI 엔지니어링 교육]",
+    "company": "코드잇(codeit)"
+  },
+  {
+    "id": 371041,
+    "title": "AI 엔지니어 (2년~7년)",
+    "company": "소너비스"
+  },
+  {
+    "id": 371739,
+    "title": "AI 엔지니어(개발자)",
+    "company": "디에스"
+  },
+  {
+    "id": 371755,
+    "title": "Physical AI 엔지니어",
+    "company": "두핸즈(품고)"
+  },
+  {
+    "id": 372099,
+    "title": "[Cre8orClub] AI 엔지니어",
+    "company": "라텔앤드파트너즈"
+  },
+  {
+    "id": 372470,
+    "title": "Physical AI 엔지니어 (전문연구요원 가능)",
+    "company": "씨메스로보틱스"
+  },
+  {
+    "id": 372990,
+    "title": "AI 엔지니어 3년 이상(전문연구요원 포함)",
+    "company": "한국딥러닝"
+  },
+  {
+    "id": 373941,
+    "title": "3D Vision AI 엔지니어",
+    "company": "텔레픽스"
+  },
+  {
+    "id": 374497,
+    "title": "[AI CX사업부문] AI 엔지니어",
+    "company": "플래티어"
+  },
+  {
+    "id": 375147,
+    "title": "기후환경 데이터 분석·AI 엔지니어",
+    "company": "디아이랩"
+  },
+  {
+    "id": 375149,
+    "title": "기후환경 데이터 분석·AI 엔지니어(3년 이상)",
+    "company": "디아이랩"
+  },
+  {
+    "id": 375845,
+    "title": "Applied AI Researcher (LLM)",
+    "company": "링크알파(LinqAlpha)"
+  },
+  {
+    "id": 375857,
+    "title": "Applied AI Engineer (Search & Integration)",
+    "company": "링크알파(LinqAlpha)"
+  },
+  {
+    "id": 376018,
+    "title": "AI 엔지니어 (3D Graphics)",
+    "company": "엔닷라이트"
+  },
+  {
+    "id": 376149,
+    "title": "Applied AI Engineer 8년 이상",
+    "company": "헥토"
+  },
+  {
+    "id": 376687,
+    "title": "AI 엔지니어",
+    "company": "데이터드리븐"
+  },
+  {
+    "id": 376871,
+    "title": "AI 엔지니어 7년 이상[전문연구요원 포함]",
+    "company": "한국딥러닝"
+  },
+  {
+    "id": 377049,
+    "title": "AI 엔지니어",
+    "company": "네오와이즈"
+  },
+  {
+    "id": 377300,
+    "title": "Product Engineer (프로덕트 엔지니어) - Applied AI Team",
+    "company": "피에프씨테크놀로지스"
+  }
+]

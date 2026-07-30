@@ -1,0 +1,770 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>03. 연봉매트릭스 — 커리어 조사</title>
+<style>
+/* ============================================================
+   조사 보고서 공용 디자인 시스템 — "커리어 조사 대시보드"
+   컨셉: 정량 조사·검증 로그를 다루는 실무 보고서(ledger/dossier).
+   과장된 마케팅 톤 대신, 데이터와 검증 이력이 스스로 신뢰를 만들도록
+   여백·표·타이포 위계로 승부한다.
+   ============================================================ */
+
+:root {
+  /* --- 색: light --- */
+  --paper: #EEEFE9;        /* 쿨스톤 페이퍼 (크림/테라코타 지양) */
+  --paper-raised: #F8F9F4; /* 카드/패널 배경 */
+  --ink: #1A211D;          /* 딥 그린블랙 본문 */
+  --ink-soft: #4B564E;     /* 보조 텍스트 */
+  --ink-faint: #7C8580;    /* 캡션/메타 */
+  --line: rgba(26,33,29,0.13);
+  --line-strong: rgba(26,33,29,0.24);
+
+  --accent: #2F6F5E;       /* 딥 틸그린 — 주 강조(검증/정밀) */
+  --accent-ink: #1D4438;
+  --accent-soft: #E1EEE8;
+
+  --gold: #96632A;         /* 머스터드 브론즈 — 연봉/금액 전용 */
+  --gold-soft: #F3E7D3;
+
+  --blue: #33566E;         /* 슬레이트블루 — 직무카테고리/회사유형 코딩 */
+  --blue-soft: #E4EBEF;
+
+  --pass: #2E7D46; --pass-bg: #E2F0E5;
+  --fail: #AC3E2C; --fail-bg: #F6E2DD;
+  --warn: #97671C; --warn-bg: #F3E7CE;
+  --blocked: #5B5540; --blocked-bg: #EDEADD;
+
+  --sans: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont,
+          'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'D2Coding', monospace;
+
+  --radius: 3px;
+  --shadow: 0 1px 2px rgba(26,33,29,0.06), 0 1px 1px rgba(26,33,29,0.04);
+}
+
+:root[data-theme="dark"] {
+  --paper: #14181A;
+  --paper-raised: #1B2124;
+  --ink: #E8EBE4;
+  --ink-soft: #A7B0A6;
+  --ink-faint: #78827A;
+  --line: rgba(232,235,228,0.13);
+  --line-strong: rgba(232,235,228,0.24);
+
+  --accent: #63C1A2;
+  --accent-ink: #BEEBD8;
+  --accent-soft: #1B2C26;
+
+  --gold: #D6A461;
+  --gold-soft: #2C2417;
+
+  --blue: #86B2C9;
+  --blue-soft: #1C272D;
+
+  --pass: #74CC93; --pass-bg: #172A1C;
+  --fail: #E38C7A; --fail-bg: #2E1C18;
+  --warn: #E2BC6E; --warn-bg: #2E260F;
+  --blocked: #C9C2A2; --blocked-bg: #26241A;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #14181A; --paper-raised: #1B2124; --ink: #E8EBE4; --ink-soft: #A7B0A6;
+    --ink-faint: #78827A; --line: rgba(232,235,228,0.13); --line-strong: rgba(232,235,228,0.24);
+    --accent: #63C1A2; --accent-ink: #BEEBD8; --accent-soft: #1B2C26;
+    --gold: #D6A461; --gold-soft: #2C2417;
+    --blue: #86B2C9; --blue-soft: #1C272D;
+    --pass: #74CC93; --pass-bg: #172A1C;
+    --fail: #E38C7A; --fail-bg: #2E1C18;
+    --warn: #E2BC6E; --warn-bg: #2E260F;
+    --blocked: #C9C2A2; --blocked-bg: #26241A;
+  }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans);
+  font-size: 16px; line-height: 1.7; -webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--accent-soft); color: var(--accent-ink); }
+a { color: var(--accent); }
+a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--accent); outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+h1, h2, h3, h4 { font-family: var(--sans); font-weight: 700; text-wrap: balance; letter-spacing: -0.01em; margin: 0; }
+p { margin: 0 0 1em; max-width: 72ch; }
+.tabular { font-variant-numeric: tabular-nums; font-family: var(--mono); }
+
+/* ---------- 레이아웃 ---------- */
+.shell { display: flex; min-height: 100vh; }
+.sidebar {
+  width: 248px; flex: none; position: sticky; top: 0; height: 100vh; overflow-y: auto;
+  border-right: 1px solid var(--line); padding: 28px 20px; background: var(--paper-raised);
+}
+.sidebar .brand { font-size: 13px; font-weight: 700; letter-spacing: 0.02em; color: var(--ink-faint);
+  text-transform: uppercase; margin-bottom: 4px; }
+.sidebar .brand-sub { font-size: 13px; color: var(--ink-soft); margin-bottom: 24px; }
+.sidebar nav { display: flex; flex-direction: column; gap: 2px; }
+.sidebar nav a { display: flex; gap: 10px; align-items: baseline; padding: 8px 10px; border-radius: var(--radius);
+  color: var(--ink-soft); text-decoration: none; font-size: 14px; }
+.sidebar nav a .ph { font-family: var(--mono); font-size: 11px; color: var(--ink-faint); min-width: 20px; }
+.sidebar nav a:hover { background: var(--accent-soft); color: var(--accent-ink); }
+.sidebar nav a.active { background: var(--accent-soft); color: var(--accent-ink); font-weight: 600; }
+.sidebar .sec-nav { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--line); display: flex;
+  flex-direction: column; gap: 1px; }
+.sidebar .sec-nav a { font-size: 12.5px; padding: 5px 10px; color: var(--ink-faint); }
+.sidebar .sec-nav a:hover { color: var(--accent-ink); }
+
+.main { flex: 1; min-width: 0; padding: 48px clamp(20px, 5vw, 64px) 120px; }
+.prose { max-width: 860px; }
+.wide { max-width: 1080px; }
+
+.doc-header { max-width: 860px; margin-bottom: 40px; }
+.eyebrow { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 12px;
+  color: var(--accent-ink); background: var(--accent-soft); padding: 4px 10px; border-radius: 20px;
+  margin-bottom: 14px; letter-spacing: 0.02em; }
+.doc-header h1 { font-size: clamp(28px, 4vw, 38px); margin-bottom: 10px; }
+.doc-header .desc { font-size: 16.5px; color: var(--ink-soft); max-width: 68ch; }
+.meta-row { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 18px; font-size: 13px; color: var(--ink-faint); }
+.meta-row .meta-item { display: flex; gap: 6px; align-items: center; }
+.meta-row .meta-item b { color: var(--ink-soft); font-weight: 600; }
+
+section.block { max-width: 860px; margin: 48px 0; }
+section.block.wide { max-width: 1080px; }
+.block h2 { font-size: 23px; padding-bottom: 12px; border-bottom: 2px solid var(--ink); margin-bottom: 18px;
+  display: flex; align-items: baseline; gap: 10px; }
+.block h2 .num { font-family: var(--mono); font-size: 15px; color: var(--accent); font-weight: 600; }
+.block h3 { font-size: 17.5px; margin: 26px 0 10px; color: var(--ink); }
+.block h4 { font-size: 15px; margin: 18px 0 6px; color: var(--ink-soft); }
+
+/* ---------- 표 ---------- */
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper-raised); }
+table { border-collapse: collapse; width: 100%; font-size: 14px; white-space: nowrap; }
+table.wrap-text { white-space: normal; }
+th, td { padding: 9px 14px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
+thead th { position: sticky; top: 0; background: var(--paper-raised); font-size: 12px; text-transform: uppercase;
+  letter-spacing: 0.03em; color: var(--ink-faint); font-weight: 600; border-bottom: 2px solid var(--line-strong); z-index: 1; }
+tbody tr:hover { background: var(--accent-soft); }
+tbody tr:last-child td { border-bottom: none; }
+td.num, th.num { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; }
+
+/* ---------- 칩/뱃지 ---------- */
+.chip { display: inline-flex; align-items: center; gap: 5px; font-size: 12.5px; font-weight: 600;
+  padding: 2px 9px; border-radius: 20px; line-height: 1.5; white-space: nowrap; }
+.chip-pass { background: var(--pass-bg); color: var(--pass); }
+.chip-fail { background: var(--fail-bg); color: var(--fail); }
+.chip-blocked { background: var(--blocked-bg); color: var(--blocked); }
+.chip-warn { background: var(--warn-bg); color: var(--warn); }
+.chip-gold { background: var(--gold-soft); color: var(--gold); }
+.chip-blue { background: var(--blue-soft); color: var(--blue); }
+.chip-accent { background: var(--accent-soft); color: var(--accent-ink); }
+.fit-owned { background: var(--pass-bg); color: var(--pass); }
+.fit-partial { background: var(--warn-bg); color: var(--warn); }
+.fit-none { background: var(--fail-bg); color: var(--fail); }
+.tag-companytype { font-family: var(--mono); font-size: 11.5px; padding: 2px 7px; border-radius: 3px; background: var(--blue-soft); color: var(--blue); }
+
+/* ---------- 카드/통계 ---------- */
+.stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 1px;
+  background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; margin: 20px 0; }
+.stat-card { background: var(--paper-raised); padding: 18px 20px; }
+.stat-card .label { font-size: 12px; color: var(--ink-faint); text-transform: uppercase; letter-spacing: 0.03em; margin-bottom: 6px; }
+.stat-card .value { font-family: var(--mono); font-size: 26px; font-weight: 700; color: var(--ink); }
+.stat-card .value.accent { color: var(--accent); }
+.stat-card .value.gold { color: var(--gold); }
+.stat-card .sub { font-size: 12.5px; color: var(--ink-faint); margin-top: 4px; }
+
+/* ---------- 인용/출처 ---------- */
+.cite { font-size: 12.5px; color: var(--ink-faint); font-family: var(--mono); }
+.cite::before { content: "▸ "; color: var(--accent); }
+blockquote { margin: 14px 0; padding: 12px 16px; border-left: 3px solid var(--accent); background: var(--accent-soft);
+  border-radius: 0 var(--radius) var(--radius) 0; font-size: 14.5px; color: var(--ink-soft); }
+callout, .callout { display: block; margin: 20px 0; padding: 16px 18px; border: 1px solid var(--line-strong);
+  border-left: 3px solid var(--gold); background: var(--gold-soft); border-radius: 0 var(--radius) var(--radius) 0; font-size: 14.5px; }
+.callout.warn { border-left-color: var(--warn); background: var(--warn-bg); }
+.callout.accent { border-left-color: var(--accent); background: var(--accent-soft); }
+
+/* ---------- 로그/타임라인 (0절 정정 이력) ---------- */
+.log-entry { display: grid; grid-template-columns: 64px 1fr; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.log-entry:last-child { border-bottom: none; }
+.log-round { font-family: var(--mono); font-size: 12px; color: var(--paper); background: var(--ink-soft);
+  border-radius: 20px; height: 24px; display: flex; align-items: center; justify-content: center; font-weight: 700; }
+.log-body h4 { margin-top: 0; }
+.log-body p { font-size: 14.5px; color: var(--ink-soft); }
+
+/* ---------- 점수 바 ---------- */
+.scorebar-track { background: var(--line); border-radius: 20px; height: 8px; overflow: hidden; width: 100%; min-width: 80px; }
+.scorebar-fill { height: 100%; background: var(--accent); border-radius: 20px; }
+
+/* ---------- 필터 UI (02 공고DB) ---------- */
+.filter-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 16px; }
+.filter-bar input[type="search"] { font-family: var(--sans); font-size: 14px; padding: 8px 12px; border: 1px solid var(--line-strong);
+  border-radius: var(--radius); background: var(--paper-raised); color: var(--ink); min-width: 220px; }
+.filter-chip { font-family: var(--mono); font-size: 12.5px; padding: 5px 11px; border-radius: 20px; border: 1px solid var(--line-strong);
+  background: var(--paper-raised); color: var(--ink-soft); cursor: pointer; user-select: none; }
+.filter-chip.on { background: var(--accent); color: var(--paper-raised); border-color: var(--accent); }
+.result-count { font-size: 12.5px; color: var(--ink-faint); margin-left: auto; font-family: var(--mono); }
+th.sortable { cursor: pointer; }
+th.sortable:hover { color: var(--accent-ink); }
+th.sortable .arrow { opacity: 0.4; margin-left: 3px; }
+th.sortable.sorted .arrow { opacity: 1; color: var(--accent); }
+
+footer.doc-footer { max-width: 860px; margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--line);
+  font-size: 12.5px; color: var(--ink-faint); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+
+@media (max-width: 880px) {
+  .shell { flex-direction: column; }
+  .sidebar { position: relative; width: 100%; height: auto; }
+  .main { padding: 32px 20px 80px; }
+}
+
+/* ---------- 이 페이지 전용 보강 ---------- */
+.rowflag { display: inline-flex; gap: 4px; flex-wrap: wrap; margin-left: 8px; }
+.co-name { display: inline-flex; align-items: baseline; flex-wrap: wrap; gap: 2px; }
+.co-name b { font-weight: 700; }
+ul.flat, ol.flat { margin: 0 0 1em; padding-left: 20px; max-width: 76ch; }
+ul.flat li, ol.flat li { margin-bottom: 8px; font-size: 14.5px; color: var(--ink-soft); }
+.small-note { font-size: 12.5px; color: var(--ink-faint); margin-top: 6px; }
+</style>
+</head>
+<body>
+<div class="shell">
+  <div class="sidebar">
+    <div class="brand">CAREER INTEL · 2026-07</div>
+    <div class="brand-sub">국내 AI/LLM 개발자 이직 조사</div>
+    <nav>
+      <a href="index.html"><span class="ph">00</span>개요·최종결론</a>
+      <a href="01-job-market.html"><span class="ph">01</span>직무·수요</a>
+      <a href="02-jobs-database.html"><span class="ph">02</span>공고DB 334건</a>
+      <a href="03-salary-matrix.html" class="active"><span class="ph">03</span>연봉매트릭스</a>
+      <a href="04-gap-scoring.html"><span class="ph">04</span>갭분석·스코어링</a>
+      <a href="05-portfolio-plan.html"><span class="ph">05</span>포트폴리오·실행트랙</a>
+    </nav>
+    <div class="sec-nav">
+      <a href="#premise">0. 핵심 전제</a>
+      <a href="#source-diff">1. 소스별 편차 원인</a>
+      <a href="#matrix">2. 회사별 연봉 매트릭스</a>
+      <a href="#access-fail">3. 접근 실패 항목</a>
+      <a href="#risk-flags">4. 리스크 플래그</a>
+      <a href="#blind-anec">5. 블라인드 오퍼 사례</a>
+      <a href="#stock-option">6. 스톡옵션 주의사항</a>
+      <a href="#ranking">7. 종합 순위·밴드</a>
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="doc-header">
+      <div class="eyebrow">PHASE E · 연봉 교차검증</div>
+      <h1>연봉 교차검증 매트릭스</h1>
+      <p class="desc">공개 데이터만으로는 회사·직군의 정확한 연봉 절대값을 확정할 수 없으며, 이 문서가 제공할 수 있는 것은 오직 <b>회사간 상대적 순위</b>와 <b>대략적 밴드(하-중-상)</b>, 그리고 그 추정에 걸린 불확실성뿐입니다.</p>
+      <div class="meta-row">
+        <div class="meta-item"><b>트랙A</b> 잡코리아 30개사 + DART 30개사</div>
+        <div class="meta-item"><b>트랙B</b> 브라우저 조사 20개사(잡플래닛/블라인드)</div>
+        <div class="meta-item"><b>검증</b> ALL PASS · round 3</div>
+        <div class="meta-item"><b>조회일</b> 2026-07-29</div>
+      </div>
+    </div>
+
+    <div class="stat-grid">
+      <div class="stat-card"><div class="label">조사 회사 수</div><div class="value">30<span style="font-size:14px;color:var(--ink-faint);">개사</span></div><div class="sub">빅테크6·유니콘7·AI스타트업8·게임엔터3·중소형상장6</div></div>
+      <div class="stat-card"><div class="label">데이터 소스</div><div class="value accent">4<span style="font-size:14px;color:var(--ink-faint);">종</span></div><div class="sub">잡코리아·DART·잡플래닛·블라인드</div></div>
+      <div class="stat-card"><div class="label">트랙A 처리</div><div class="value">60<span style="font-size:14px;color:var(--ink-faint);">건</span></div><div class="sub">잡코리아 30 + DART 30</div></div>
+      <div class="stat-card"><div class="label">트랙B 처리</div><div class="value">20<span style="font-size:14px;color:var(--ink-faint);">개사</span></div><div class="sub">잡플래닛/블라인드 브라우저 조사</div></div>
+      <div class="stat-card"><div class="label">소스간 최대 편차</div><div class="value gold">2.2<span style="font-size:14px;color:var(--ink-faint);">배</span></div><div class="sub">SK텔레콤: 1.63억(잡코리아) vs 7,389만(잡플래닛)</div></div>
+      <div class="stat-card"><div class="label">검증 라운드</div><div class="value">R3</div><div class="sub">ALL PASS</div></div>
+    </div>
+
+    <div class="callout warn" style="max-width:860px;">
+      <b>경고 — 이 페이지의 모든 금액은 확정된 사실이 아닙니다.</b><br>
+      아래 표에 등장하는 모든 숫자는 잡코리아·DART·잡플래닛·블라인드 각 소스가 서로 다른 표본·집계 기준·자기신고 편향 위에서 산출한 <b>추정치</b>이며, 같은 회사에도 소스간 최대 2배 이상 차이가 존재합니다. 이 문서는 절대 연봉을 확정하지 않으며, <b>순위·밴드 참고용으로만</b> 사용해야 합니다.
+    </div>
+
+    <section class="block" id="premise">
+      <h2><span class="num">0</span>핵심 전제 (반드시 먼저 읽을 것)</h2>
+      <p>작성일: 2026-07-29 / 모든 데이터 조회일: <b>2026-07-29</b></p>
+      <blockquote>
+        <b>공개 데이터만으로는 특정 회사·직군의 "정확한 연봉 절대값"을 알 수 없습니다.</b><br>
+        잡코리아·DART·잡플래닛·블라인드는 각각 표본 구성, 집계 기준, 자기신고 편향이 달라 같은 회사에도
+        서로 다른 숫자가 나옵니다(예: SK텔레콤은 1억6,262만원[잡코리아] vs 7,389만원[잡플래닛/국민연금] —
+        같은 회사, 최대 2.2배 차이). 이 문서의 목적은 절대값 확정이 아니라 <b>① 회사간 상대적 순위,
+        ② 대략적 밴드(하-중-상), ③ 그 추정에 걸린 불확실성</b>을 제시하는 것입니다.<br>
+        아래 모든 수치에는 출처와 조회일을 병기했습니다. 출처가 없는 숫자는 존재하지 않는 것으로 간주하십시오.
+      </blockquote>
+    </section>
+
+    <section class="block wide" id="source-diff">
+      <h2><span class="num">1</span>소스별 성격 차이와 편차 원인</h2>
+      <div class="table-wrap">
+        <table class="wrap-text">
+          <thead><tr><th>소스</th><th>집계 기준</th><th>알려진 편향</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><b>잡코리아 연봉DB</b></td>
+              <td>재직/퇴직자가 자율 입력한 연봉을 회사 페이지에 평균으로 집계(전사, 직군 구분 없음)</td>
+              <td>사무직·개발직 중심 응답자 쏠림 가능, 생산직/현장직 다수 기업(예: 쿠팡)은 실제 화이트칼라 체감연봉보다 낮게 나올 수 있음. 표본 수가 매우 적은 회사(예: 트웰브랩스 등 스타트업)는 소수 응답자에 좌우되어 변동성 큼</td>
+            </tr>
+            <tr>
+              <td><b>DART 사업보고서 "1인평균급여액"</b></td>
+              <td>상장사만 의무 공시. 임원 제외 <b>전 직원 평균</b>(고연차·저연차, 정규직·계약직 혼합)이며 성과급·주식보상 포함 여부는 회사마다 산정 방식이 상이할 수 있음</td>
+              <td>상장사에만 존재 → 비상장 스타트업·유니콘은 원천적으로 이 지표 없음. 언론 2차 인용 수치는 DART 원문 대조가 안 된 경우 신뢰도 낮음(본 조사에서 다수가 원문 미대조 상태로 표시됨)</td>
+            </tr>
+            <tr>
+              <td><b>잡플래닛 연봉 탭</b></td>
+              <td>① 사용자가 자율 입력한 연봉(직종별 필터 가능), ② 국민연금 신고소득 기반 추정치(위젯) — <b>같은 회사 페이지 안에서도 두 수치가 서로 다르게 병존</b></td>
+              <td>자기신고 표본은 특정 직군(웹개발 등) 응답자 쏠림, 국민연금 기반 추정은 전 직원 포함이라 더 낮게 나오는 경향. 표본 1~2건인 스타트업은 통계적 의미가 거의 없음(예: 리벨리온 N=1)</td>
+            </tr>
+            <tr>
+              <td><b>블라인드 연봉 탭/게시글</b></td>
+              <td>회사 페이지의 자체 집계(최소/중앙값/최대, 보너스 별도) + 커뮤니티 게시글 속 개인 진술</td>
+              <td>최대값에 임원·특수직 포함되어 분포가 넓음(예: 크래프톤류 최대 3.5억원 등). 게시글 속 진술은 사실 확인 불가한 자기 신고이며, 특히 스타트업 고연봉 언급은 <b>스톡옵션 평가액이 포함된 경우</b>가 많아 현금 연봉과 혼동 주의(6절 참조)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:16px;"><b>결론</b>: 4개 소스가 일치하지 않는 것은 오류가 아니라 "무엇을 평균 내고 있는지"가 다르기 때문입니다. 순위 판단 시 잡코리아·DART(전사 평균 성격)와 잡플래닛 직군별 수치(개발직 등 특정 직군)를 혼동하지 않도록 표에 구분 표기했습니다.</p>
+    </section>
+
+    <section class="block wide" id="matrix">
+      <h2><span class="num">2</span>회사별 연봉 매트릭스 (그룹별)</h2>
+      <p class="small-note">회사명 옆 칩은 4절 리스크 플래그를 요약 표시한 것입니다 — <span class="chip chip-pass">안정</span> <span class="chip chip-warn">주의</span> <span class="chip chip-fail">고위험</span> <span class="chip chip-blocked">정보없음</span></p>
+
+      <h3>2-1. 빅테크/대기업</h3>
+      <div class="table-wrap">
+        <table class="wrap-text">
+          <thead><tr>
+            <th>회사</th>
+            <th>잡코리아 평균연봉 (출처·조회일)</th>
+            <th>DART 1인평균급여액 (회계연도, 출처·조회일)</th>
+            <th>잡플래닛 연봉범위 (출처·조회일) <span class="chip chip-blue">잡플래닛</span></th>
+            <th>비고</th>
+          </tr></thead>
+          <tbody>
+            <tr>
+              <td><span class="co-name"><b>네이버</b><span class="chip chip-warn">주의</span></span></td>
+              <td>14,096만원 (전사; 신입 4,727만원; 대리→과장 3,500만→7,500만) <span class="cite">잡코리아, 2026-07-29</span></td>
+              <td>1억4,600만원 (FY2025 추정) <span class="cite">DART/2차출처 녹색경제신문 2026.05.29 인용, 원문 미대조, 2026-07-29</span></td>
+              <td>전사 7,813만원(국민연금); 웹개발직 5,748만원(4년차 5,194만원) <span class="cite">잡플래닛, 2026-07-29</span></td>
+              <td>잡코리아·DART 유사(1.4억대), 잡플래닛은 더 낮음(국민연금 기준 전직군 포함)</td>
+            </tr>
+            <tr>
+              <td><span class="co-name"><b>카카오</b><span class="chip chip-warn">주의</span></span></td>
+              <td>11,206만원 (신입 3,215만원; 차장→부장 6,500만→9,709만) <span class="cite">잡코리아, 2026-07-29</span></td>
+              <td>1억900만원 (FY2025 추정, 언론간 FY2024=1억200만원과 혼재) <span class="cite">DART/2차출처, 원문 미대조, 2026-07-29</span></td>
+              <td>전사 5,540~7,700만원(자체입력/국민연금 병존); 웹개발 5,578만원 <span class="cite">잡플래닛, 2026-07-29</span></td>
+              <td>잡코리아·DART는 1억원대, 잡플래닛은 5천만원대 — 약 2배 차이, 표본 편향 의심</td>
+            </tr>
+            <tr>
+              <td><span class="co-name"><b>쿠팡</b><span class="chip chip-warn">주의</span></span></td>
+              <td>5,011만원 (전사; 신입 3,102만원) <span class="cite">잡코리아, 2026-07-29</span></td>
+              <td><span class="chip chip-blocked">접근불가</span> — 국내법인 비상장 추정, DART 사업보고서 1인평균급여액 항목 미확인</td>
+              <td>전사 5,323만원(국민연금); 웹개발 6,370만원 <span class="cite">잡플래닛, 2026-07-29</span></td>
+              <td>물류 등 대규모 현장직 인력이 평균을 크게 낮춤(잡코리아·잡플래닛 공통 저평가 가능성) → 순위 해석 시 개발직군은 별도 참조 필요(블라인드 사례 참조, 5절)</td>
+            </tr>
+            <tr>
+              <td><span class="co-name"><b>삼성전자(삼성리서치)</b><span class="chip chip-blocked">정보없음(이직)</span><span class="chip chip-pass">양호(전반)</span></span></td>
+              <td>10,376만원 (신입 5,653만원; 부장→임원 1.15억→3억) <span class="cite">잡코리아, 2026-07-29</span></td>
+              <td>1억5,800만원 (FY2025) <span class="cite">DART/2차출처 대한경제 2026.03.11, 원문 미대조, 2026-07-29</span></td>
+              <td>전사 5,561만원(자체입력)/8,034만원(국민연금); 웹개발 5,390만원 <span class="cite">잡플래닛, 2026-07-29</span></td>
+              <td>삼성리서치 단독 법인 아님 — 전사(삼성전자㈜) 수치로 대체. 잡코리아·DART 간 격차 큼(1.04억 vs 1.58억)</td>
+            </tr>
+            <tr>
+              <td><span class="co-name"><b>LG전자(LG AI연구원)</b><span class="chip chip-fail">고위험</span></span></td>
+              <td>8,497만원 (신입 4,216만원; 차장→부장 7,104만→10,652만) <span class="cite">잡코리아, 2026-07-29</span></td>
+              <td><span class="chip chip-blocked">접근불가</span> — FY2025 수치 확인 실패(최신 확인값은 FY2024 1억1,700만원, 2026-07-29)</td>
+              <td>전사 5,412만원; 웹개발 4,988만원 <span class="cite">잡플래닛, 2026-07-29</span></td>
+              <td>LG AI연구원 단독 데이터 없음(전사 LG전자㈜로 대체). 3개 소스 모두 상이(5.4천~1.17억)</td>
+            </tr>
+            <tr>
+              <td><span class="co-name"><b>SK텔레콤</b><span class="chip chip-warn">주의</span></span></td>
+              <td>16,262만원 (신입 3,200만원; 과장→부장 5,800만→7,900만) <span class="cite">잡코리아, 2026-07-29</span></td>
+              <td>1억6,300만원 (FY2025 추정; 리더스인덱스 1억5,222만원과 소폭 상이) <span class="cite">DART/2차출처, 원문 미대조, 2026-07-29</span></td>
+              <td>전사 6,932~7,389만원(자체입력/국민연금); 웹개발 6,538만원 <span class="cite">잡플래닛, 2026-07-29</span></td>
+              <td>잡코리아·DART는 1.6억대 최고 수준, 잡플래닛은 7천만원대 — 4개사 중 소스간 격차 최대(약 2.2배)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>2-2. 유니콘/대형 스타트업</h3>
+      <div class="table-wrap">
+        <table class="wrap-text">
+          <thead><tr>
+            <th>회사</th>
+            <th>잡코리아 평균연봉 (출처·조회일)</th>
+            <th>DART 1인평균급여액</th>
+            <th>잡플래닛 연봉범위 (출처·조회일) <span class="chip chip-blue">잡플래닛</span></th>
+            <th>비고</th>
+          </tr></thead>
+          <tbody>
+            <tr>
+              <td><span class="co-name"><b>우아한형제들(배달의민족)</b><span class="chip chip-fail">고위험</span></span></td>
+              <td>6,714만원 (신입 3,300만원; 대리→과장 5,376만→6,885만) <span class="cite">잡코리아, 2026-07-29</span></td>
+              <td><span class="chip chip-blocked">접근불가</span> — 비상장(딜리버리히어로 자회사), 사업보고서 미제출</td>
+              <td>자체입력 5,630만원 / 국민연금 7,491만원; 웹개발 6,209만원 <span class="cite">잡플래닛, 2026-07-29</span></td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td><span class="co-name"><b>카카오모빌리티</b><span class="chip chip-warn">주의</span></span></td>
+              <td>9,167만원 (신입 2,946만원) <span class="cite">잡코리아, 2026-07-29</span></td>
+              <td><span class="chip chip-blocked">접근불가</span> — 비상장, 국내 KRX 미상장(미국 ADR 추진 중)</td>
+              <td>자체입력 6,006만원 / 국민연금 7,186만원; 웹개발 5,664만원 <span class="cite">잡플래닛, 2026-07-29</span></td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td><span class="co-name"><b>토스(비바리퍼블리카)</b><span class="chip chip-fail">고위험</span></span></td>
+              <td>11,282만원 (신입 3,240만원; 과장→부장 6,000만→11,000만) <span class="cite">잡코리아, 2026-07-29</span></td>
+              <td><span class="chip chip-blocked">접근불가</span> — 비상장(나스닥 상장설 있으나 미확정)</td>
+              <td>자체입력 5,777만원 / 국민연금 6,584만원; 웹개발 6,584만원 <span class="cite">잡플래닛, 2026-07-29</span></td>
+              <td>잡코리아(1.1억)와 잡플래닛(6천만원대) 간 격차 큼</td>
+            </tr>
+            <tr>
+              <td><span class="co-name"><b>당근마켓</b><span class="chip chip-pass">안정</span></span></td>
+              <td>8,777만원 (신입 3,360만원) <span class="cite">잡코리아, 2026-07-29</span></td>
+              <td><span class="chip chip-blocked">접근불가</span> — 비상장 스타트업</td>
+              <td>6,112~6,393만원(혼합); 웹개발 6,629만원(4년차 5,333만원) <span class="cite">잡플래닛, 2026-07-29</span></td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td><span class="co-name"><b>라인플러스</b><span class="chip chip-warn">주의</span></span></td>
+              <td>7,080만원 (신입 2,835만원) <span class="cite">잡코리아, 2026-07-29</span></td>
+              <td><span class="chip chip-blocked">접근불가</span> — 비상장(네이버 계열)</td>
+              <td>자체입력 5,873만원 / 국민연금 8,010만원; 웹개발 6,074만원 <span class="cite">잡플래닛, 2026-07-29</span></td>
+              <td>국민연금 기준(8,010만원)이 잡코리아보다 높은 역전 사례 — 표본 차이로 추정</td>
+            </tr>
+            <tr>
+              <td><span class="co-name"><b>원스토어</b><span class="chip chip-fail">고위험</span></span></td>
+              <td>6,606만원 (신입 4,400만원) <span class="cite">잡코리아, 2026-07-29</span></td>
+              <td><span class="chip chip-blocked">접근불가</span> — 2026년 현재 비상장(넥써쓰 매각 공시)</td>
+              <td>자체입력 6,413만원 / 국민연금 7,453만원; 웹개발 5,370만원 <span class="cite">잡플래닛, 2026-07-29</span></td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td><span class="co-name"><b>포티투닷</b><span class="chip chip-warn">주의</span></span></td>
+              <td>5,820만원 (신입 9,000만원, 경력직 위주 데이터 가능성 주의) <span class="cite">잡코리아, 2026-07-29</span></td>
+              <td><span class="chip chip-blocked">접근불가</span> — 비상장(현대차그룹 완전자회사)</td>
+              <td>자체입력 6,941만원 / 국민연금 7,904만원; 웹개발 6,621만원(4년차 5,876만원) <span class="cite">잡플래닛, 2026-07-29</span></td>
+              <td>잡코리아상 신입초봉(9,000만원)이 전사평균보다 높게 나온 이상치 — 경력직 데이터 혼입 의심, 참고만</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>2-3. AI 스타트업</h3>
+      <div class="table-wrap">
+        <table class="wrap-text">
+          <thead><tr>
+            <th>회사</th>
+            <th>잡코리아 평균연봉 (출처·조회일)</th>
+            <th>DART</th>
+            <th>잡플래닛 연봉범위 (출처·조회일) <span class="chip chip-blue">잡플래닛</span></th>
+            <th>비고</th>
+          </tr></thead>
+          <tbody>
+            <tr>
+              <td><span class="co-name"><b>업스테이지</b><span class="chip chip-warn">주의</span></span></td>
+              <td>5,964만원 <span class="cite">잡코리아, 2026-07-29</span></td>
+              <td><span class="chip chip-blocked">접근불가</span> — 비상장</td>
+              <td>자체입력 5,776만원(21건) / 국민연금 6,877만원; 웹개발 5,530만원(4년차 4,878만원) <span class="cite">잡플래닛, 2026-07-29</span></td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td><span class="co-name"><b>리벨리온</b><span class="chip chip-blocked">정보없음</span></span></td>
+              <td>7,080만원 <span class="cite">잡코리아, 2026-07-29</span></td>
+              <td><span class="chip chip-blocked">접근불가</span> — 코스닥 상장 준비 중, 2026-07 현재 미상장</td>
+              <td>5,959~5,982만원 <b>(표본 1건, 통계적 의미 매우 낮음)</b> <span class="cite">잡플래닛, 2026-07-29</span></td>
+              <td>블라인드 자체 집계는 중앙값 1.0억원(범위 4,372만~3.5억)으로 큰 괴리 — 표본·산정기준 상이</td>
+            </tr>
+            <tr>
+              <td><span class="co-name"><b>퓨리오사AI</b><span class="chip chip-warn">주의</span></span></td>
+              <td>6,674만원 (신입 5,700만원) <span class="cite">잡코리아, 2026-07-29</span></td>
+              <td><span class="chip chip-blocked">접근불가</span> — 비상장</td>
+              <td>개발직군 4,847만원(사용자입력) / 전체 7,625만원(국민연금) <span class="cite">잡플래닛, 2026-07-29</span></td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td><span class="co-name"><b>트웰브랩스</b><span class="chip chip-blocked">정보없음(표본 극소)</span></span></td>
+              <td>3,251만원 <b>(표본 소수 추정, 낮은 값 주의)</b> <span class="cite">잡코리아, 2026-07-29</span></td>
+              <td><span class="chip chip-blocked">접근불가</span> — 비상장</td>
+              <td>국민연금 기준 전체 7,380만원 (자체입력 리뷰는 0건) <span class="cite">잡플래닛, 2026-07-29</span></td>
+              <td>잡코리아(3,251만)와 잡플래닛(7,380만) 간 2배 이상 격차 — 표본 극소수로 신뢰도 낮음, 순위 판단에서 제외 권장</td>
+            </tr>
+            <tr>
+              <td><span class="co-name"><b>스캐터랩</b><span class="chip chip-warn">주의(표본 극소)</span></span></td>
+              <td>6,073만원 <span class="cite">잡코리아, 2026-07-29</span></td>
+              <td><span class="chip chip-blocked">접근불가</span> — 비상장</td>
+              <td>자체입력 5,143만원(24건) / 국민연금 6,190만원; 웹개발 2,952만원(표본 적어 편향 경고 표시) <span class="cite">잡플래닛, 2026-07-29</span></td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td><span class="co-name"><b>뤼튼테크놀로지스</b><span class="chip chip-fail">고위험</span></span></td>
+              <td>5,710만원 <span class="cite">잡코리아, 2026-07-29</span></td>
+              <td><span class="chip chip-blocked">접근불가</span> — 비상장</td>
+              <td>국민연금 6,111만원; 웹개발 5,383만원(범위 3,253~7,514만원) <span class="cite">잡플래닛, 2026-07-29</span></td>
+              <td>블라인드 커뮤니티에서 특정 채용공고(인턴) 평균연봉 2,900만원 언급되며 비판 여론 존재(비공식)</td>
+            </tr>
+            <tr>
+              <td><span class="co-name"><b>플라잎</b><span class="chip chip-warn">주의</span></span></td>
+              <td><span class="chip chip-blocked">접근불가</span> — 잡코리아 전용 연봉 페이지에 통계 데이터 없음(회사ID는 존재)</td>
+              <td><span class="chip chip-blocked">접근불가</span> — 비상장 추정(개별 검증 없음)</td>
+              <td>웹개발 5,549만원(표본 1건) <span class="cite">잡플래닛, 2026-07-29</span></td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td><span class="co-name"><b>아이제라</b><span class="chip chip-blocked">정보없음</span></span></td>
+              <td><span class="chip chip-blocked">접근불가</span> — 동일 상호의 잡코리아 연봉정보 페이지를 찾지 못함</td>
+              <td><span class="chip chip-blocked">접근불가</span> — 비상장 추정(개별 검증 없음)</td>
+              <td><span class="chip chip-blocked">접근불가</span> — 트랙B(잡플래닛/블라인드) 조사 대상에 포함되지 않아 데이터 없음</td>
+              <td>이 조사 전체에서 데이터 확보에 가장 실패한 회사. 순위·밴드 산정에서 제외</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>2-4. 게임/엔터</h3>
+      <div class="table-wrap">
+        <table class="wrap-text">
+          <thead><tr>
+            <th>회사</th>
+            <th>잡코리아 평균연봉 (출처·조회일)</th>
+            <th>DART 1인평균급여액</th>
+            <th>잡플래닛/블라인드</th>
+          </tr></thead>
+          <tbody>
+            <tr>
+              <td><span class="co-name"><b>엔씨소프트</b><span class="chip chip-blocked">정보없음</span></span></td>
+              <td>10,903만원 (신입 3,890만원; 차장→부장 7,500만→11,404만) <span class="cite">잡코리아, 2026-07-29</span></td>
+              <td><span class="chip chip-blocked">접근불가</span> — 상장사이나 사업보고서 원문 확보 실패, 채용사이트 3자 추정치(1.07~1.14억)는 비공식이라 미기재</td>
+              <td><span class="chip chip-blocked">접근불가</span> — 트랙B 조사 대상에 포함되지 않음</td>
+            </tr>
+            <tr>
+              <td><span class="co-name"><b>넷마블</b><span class="chip chip-blocked">정보없음</span></span></td>
+              <td>8,451만원 (신입 4,250만원; 부장→임원 9,300만→17,000만) <span class="cite">잡코리아, 2026-07-29</span></td>
+              <td>7,400만원 (회계연도 불명확, <span class="chip chip-warn">저신뢰·재검증 필요</span>) <span class="cite">2차출처, 원문 미대조, 2026-07-29</span></td>
+              <td><span class="chip chip-blocked">접근불가</span> — 트랙B 조사 대상에 포함되지 않음</td>
+            </tr>
+            <tr>
+              <td><span class="co-name"><b>크래프톤</b><span class="chip chip-blocked">정보없음</span></span></td>
+              <td>11,335만원 (신입 3,600만원) <span class="cite">잡코리아, 2026-07-29</span></td>
+              <td>1억2,900만원 (FY2025 추정) <span class="cite">DART/2차출처 녹색경제신문 2026.05.29, 원문 미대조, 2026-07-29</span></td>
+              <td><span class="chip chip-blocked">접근불가</span> — 트랙B 조사 대상에 포함되지 않음</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>2-5. 중소형 상장사 / 로봇·기타</h3>
+      <div class="table-wrap">
+        <table class="wrap-text">
+          <thead><tr>
+            <th>회사</th>
+            <th>잡코리아 평균연봉 (출처·조회일)</th>
+            <th>DART 1인평균급여액</th>
+            <th>잡플래닛/블라인드</th>
+          </tr></thead>
+          <tbody>
+            <tr>
+              <td><span class="co-name"><b>플래티어</b><span class="chip chip-blocked">정보없음</span></span></td>
+              <td>6,124만원 (신입 3,900만원) <span class="cite">잡코리아, 2026-07-29</span></td>
+              <td><span class="chip chip-blocked">접근불가</span> — 코스닥 상장(367000) 확인되나 수치 확보 실패</td>
+              <td><span class="chip chip-blocked">접근불가</span> — 트랙B 조사 대상 아님</td>
+            </tr>
+            <tr>
+              <td><span class="co-name"><b>씨어스테크놀로지</b><span class="chip chip-blocked">정보없음</span></span></td>
+              <td>6,679만원 (신입 5,350만원; 사원→대리 3,833만→5,666만) <span class="cite">잡코리아, 2026-07-29</span></td>
+              <td><span class="chip chip-blocked">접근불가</span> — 코스닥 상장(458870) 확인되나 수치 확보 실패</td>
+              <td><span class="chip chip-blocked">접근불가</span> — 트랙B 조사 대상 아님</td>
+            </tr>
+            <tr>
+              <td><span class="co-name"><b>이스트소프트</b><span class="chip chip-blocked">정보없음</span></span></td>
+              <td>5,629만원 (신입 4,665만원; 대리→과장 3,950만→5,211만) <span class="cite">잡코리아, 2026-07-29</span></td>
+              <td><span class="chip chip-blocked">접근불가</span> — 코스닥 상장이나 수치 확보 실패</td>
+              <td><span class="chip chip-blocked">접근불가</span> — 트랙B 조사 대상 아님</td>
+            </tr>
+            <tr>
+              <td><span class="co-name"><b>원익로보틱스</b><span class="chip chip-blocked">정보없음</span></span></td>
+              <td>6,147만원 <span class="cite">잡코리아, 2026-07-29</span></td>
+              <td><span class="chip chip-blocked">해당없음</span> — 비상장(상장 모회사 원익홀딩스의 자회사)</td>
+              <td><span class="chip chip-blocked">접근불가</span> — 트랙B 조사 대상 아님</td>
+            </tr>
+            <tr>
+              <td><span class="co-name"><b>워트인텔리전스</b><span class="chip chip-blocked">정보없음</span></span></td>
+              <td>4,910만원 (신입 4,024만원) <span class="cite">잡코리아, 2026-07-29</span></td>
+              <td><span class="chip chip-blocked">해당없음</span> — 비상장 (코스닥 상장 '워트(WERT)'와 다른 회사, 혼동 주의)</td>
+              <td><span class="chip chip-blocked">접근불가</span> — 트랙B 조사 대상 아님</td>
+            </tr>
+            <tr>
+              <td><span class="co-name"><b>코그넥스코리아</b><span class="chip chip-blocked">정보없음</span></span></td>
+              <td>5,880만원 <span class="cite">잡코리아, 2026-07-29</span></td>
+              <td><span class="chip chip-blocked">해당없음</span> — 미국 Cognex Corp.(NASDAQ) 한국법인, 국내 비상장</td>
+              <td><span class="chip chip-blocked">접근불가</span> — 트랙B 조사 대상 아님</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="block wide" id="access-fail">
+      <h2><span class="num">3</span>접근 실패 항목 명시 (은폐 없이 전부 표기)</h2>
+      <div class="table-wrap">
+        <table class="wrap-text">
+          <thead><tr><th>회사/영역</th><th>사유</th></tr></thead>
+          <tbody>
+            <tr><td>쿠팡 — DART</td><td>국내법인 쿠팡(유) 비상장, 사업보고서 1인평균급여액 항목 미확인</td></tr>
+            <tr><td>우아한형제들·카카오모빌리티·토스·당근마켓·라인플러스·원스토어·포티투닷 — DART</td><td>전부 비상장(또는 실질 비상장)으로 사업보고서 제출 대상 아님</td></tr>
+            <tr><td>업스테이지·리벨리온·퓨리오사AI·트웰브랩스·스캐터랩·뤼튼·플라잎·아이제라 — DART</td><td>전부 비상장으로 제출 대상 아님</td></tr>
+            <tr><td>LG전자(LG AI연구원) — DART FY2025</td><td>최신(FY2025) 1인평균급여액 검색으로 확인 실패, FY2024 수치(1억1,700만원)만 확보</td></tr>
+            <tr><td>엔씨소프트·넷마블·플래티어·씨어스테크놀로지·이스트소프트 — DART</td><td>상장사이나 사업보고서 원문에서 1인평균급여액 구체 수치 확보 실패(원문 직접 대조 필요)</td></tr>
+            <tr><td>플라잎 — 잡코리아</td><td>회사ID는 존재(42208672)하나 연봉정보 페이지에 통계 데이터 없음</td></tr>
+            <tr><td>아이제라 — 잡코리아</td><td>동일 상호의 연봉정보 페이지를 찾지 못함(유사 상호만 검색됨)</td></tr>
+            <tr><td>아이제라 — 잡플래닛/블라인드</td><td>트랙B 조사 대상 회사 목록에 아예 포함되지 않아 데이터 전무</td></tr>
+            <tr><td>엔씨소프트·넷마블·크래프톤·플래티어·씨어스테크놀로지·원익로보틱스·워트인텔리전스·코그넥스코리아·이스트소프트 — 잡플래닛/블라인드</td><td>트랙B(브라우저) 조사 대상에 포함되지 않아 해당 사이트 데이터 없음 (조사 범위 밖이지, "조회했으나 실패"가 아님)</td></tr>
+            <tr><td>네이버·카카오모빌리티·리벨리온 등 — 잡플래닛 리뷰 본문</td><td>페이지가 "등록된 기업 리뷰가 없어요"로 로드되지 않아 집계 점수는 확보했으나 서술형 리뷰 원문은 미확보</td></tr>
+            <tr><td>전반 — DART 원문 대조</td><td>대부분의 DART 수치는 언론(2차 출처) 인용이며 WebFetch로 원문(JS 렌더링 페이지) 직접 열람에 실패함. 재검증 시 DART 원문 재대조 강력 권장</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="block wide" id="risk-flags">
+      <h2><span class="num">4</span>리스크 플래그 (이직·조직문화 언급 기반)</h2>
+      <p>기준: <b>안정</b> = 입사&gt;퇴사 순증 + 뚜렷한 부정 신호 없음 / <b>주의</b> = 혼재 신호(순증이나 부정적 리뷰 다수, 또는 순감소 소폭) / <b>고위험</b> = 퇴사&gt;&gt;입사 또는 인수합병·매각·경영진 관련 강한 부정 언급 반복 / <b>정보없음</b> = 트랙B 데이터 부재 또는 표본 극소수</p>
+      <div class="table-wrap">
+        <table class="wrap-text">
+          <thead><tr><th>회사</th><th>플래그</th><th>근거</th></tr></thead>
+          <tbody>
+            <tr><td>네이버</td><td><span class="chip chip-warn">주의</span></td><td>입사78/퇴사42(순증)이나 리뷰 제목 다수가 '점점 고여가는 회사', '한때 빛났던 지금은 무너지는 회사' 등 부정적, 경영진 평점 3.3 <span class="cite">잡플래닛, 2026-07-29</span></td></tr>
+            <tr><td>카카오</td><td><span class="chip chip-warn">주의</span></td><td>입사29/퇴사23(순증 근소); 승진기회 3.2·경영진 2.9로 낮음, '연령대 높아 발전 더딤' 리뷰 <span class="cite">잡플래닛, 2026-07-29</span></td></tr>
+            <tr><td>쿠팡</td><td><span class="chip chip-warn">주의</span></td><td>입사363/퇴사359(거의 균형); 경영진 2.7 낮음, '내리갈굼 심함'·'CS는 못 버틸 곳' 리뷰 <span class="cite">잡플래닛, 2026-07-29</span></td></tr>
+            <tr><td>우아한형제들</td><td><span class="chip chip-fail">고위험</span></td><td>퇴사41 &gt; 입사23(퇴사가 입사의 약 1.8배); 딜리버리히어로/우버 인수합병에 따른 조직 불안, "능력 좋은 구성원들이 떠나고 있다" <span class="cite">잡플래닛, 2026-07-29</span>; 블라인드에서도 '우버 편입 예정', '채용 프리징인가요' 게시글 확인</td></tr>
+            <tr><td>카카오모빌리티</td><td><span class="chip chip-warn">주의</span></td><td>퇴사16 &gt; 입사13; 경영진 2.7, CEO지지 38% 낮음. 블라인드에서 "기업후기에 연봉 짜다는 말도 있어서" 이직 고민 언급 <span class="cite">잡플래닛/블라인드, 2026-07-29</span></td></tr>
+            <tr><td>토스(비바리퍼블리카)</td><td><span class="chip chip-fail">고위험</span></td><td>퇴사105 &gt; 입사58(퇴사가 입사의 약 2배); 워라밸 2.3 매우 낮음, "회사 안에서 그냥 일하는 기계였던 것 같다" <span class="cite">잡플래닛, 2026-07-29</span></td></tr>
+            <tr><td>당근마켓</td><td><span class="chip chip-pass">안정</span></td><td>입사25 &gt; 퇴사15 순증; 종합평점 4.0, 추천율 82%로 양호. 단, 자체 문화서베이에서 "기업문화 좋아지는지 모르겠다" 38% 응답은 유의 <span class="cite">잡플래닛, 2026-07-29</span></td></tr>
+            <tr><td>라인플러스</td><td><span class="chip chip-warn">주의</span></td><td>입사14 &gt; 퇴사9 순증이나, "야후 합병으로 분위기 망가짐", "일본 쪽에 끌려다니는 느낌" 등 조직문화 우려 반복 <span class="cite">잡플래닛, 2026-07-29</span></td></tr>
+            <tr><td>삼성전자(삼성리서치)</td><td><span class="chip chip-blocked">정보없음(이직)</span> <span class="chip chip-pass">양호(전반)</span></td><td>입퇴사자 수치 화면상 공란; 집계 점수는 양호(추천율64%, 복지4.2)하나 리뷰 본문 미로드로 정성적 검증 불가 <span class="cite">잡플래닛, 2026-07-29</span></td></tr>
+            <tr><td>LG전자(LG AI연구원)</td><td><span class="chip chip-fail">고위험</span></td><td>전사(LG전자㈜) 기준 리뷰: 경영진 2.5, CEO지지 22% 매우 낮음, "유연근무제 폐지", "1년 후 하락하고 있을 것 같다" <span class="cite">잡플래닛, 2026-07-29</span>. 단, LG AI연구원 자체 데이터 아님(전사 대체) 주의</td></tr>
+            <tr><td>SK텔레콤</td><td><span class="chip chip-warn">주의</span></td><td>입퇴사자 수 미표시; 전체 평점은 4.1로 높으나 최근 리뷰 다수가 "경영진의 쪼개기식 분사와 사업 실패로 쇠락 중", "점점 쇠퇴되는" 등 하락세 암시 <span class="cite">잡플래닛/블라인드, 2026-07-29</span></td></tr>
+            <tr><td>업스테이지</td><td><span class="chip chip-warn">주의</span></td><td>입사10 &gt; 퇴사5 순증이나 워라밸 2.8 낮고 "IPO 언제 될지 모르는 불안함" 언급 <span class="cite">잡플래닛, 2026-07-29</span></td></tr>
+            <tr><td>리벨리온</td><td><span class="chip chip-blocked">정보없음</span></td><td>재직자 리뷰 0건, 이직 관련 언급 확인 안 됨 <span class="cite">잡플래닛, 2026-07-29</span></td></tr>
+            <tr><td>퓨리오사AI</td><td><span class="chip chip-warn">주의</span></td><td>입사4 &gt; 퇴사2로 양호하나 "워커홀릭 문화 및 피어프레셔 다수", "사람 뽑는 것에 너무 인색함" 언급 <span class="cite">잡플래닛, 2026-07-29</span></td></tr>
+            <tr><td>트웰브랩스</td><td><span class="chip chip-blocked">정보없음(표본 극소)</span></td><td>입사1/퇴사2(표본 극소수라 통계적 의미 낮음); 평점 5.0으로 매우 양호하나 "핵심 인력 퇴사" 간접 언급도 존재해 상충 <span class="cite">잡플래닛, 2026-07-29</span></td></tr>
+            <tr><td>스캐터랩</td><td><span class="chip chip-warn">주의(표본 극소)</span></td><td>입사1/퇴사2(표본 극소수); "워라밸 생각하면 가지 않는 것을 추천", "높은 헌신 요구 대비 보상 미흡" 언급 <span class="cite">잡플래닛, 2026-07-29</span></td></tr>
+            <tr><td>뤼튼테크놀로지스</td><td><span class="chip chip-fail">고위험</span></td><td>최신 리뷰(2026.07) 총점 1.0, 경영진 2.1·추천율 35% 낮음, "시니어 레벨 없는 회사"; 별도 리뷰 1건에서 작성자 본인이 "경영진에 바라는 점: 딱히없음 퇴사함"이라 기재해 본인 퇴사를 시사 <span class="cite">잡플래닛, 2026-07-29</span></td></tr>
+            <tr><td>원스토어</td><td><span class="chip chip-fail">고위험</span></td><td>성장가능성 14%로 극히 낮음, "매각하고 가시네요", "갈수록 안정성은 낮아지고 있다"; 넥써쓰 매각·SK스퀘어 이슈로 고용 불안정 반복 언급 <span class="cite">잡플래닛/블라인드, 2026-07-29</span></td></tr>
+            <tr><td>포티투닷</td><td><span class="chip chip-warn">주의</span></td><td>입사9=퇴사9(균형); 경영진 2.0 매우 낮음, 대표이사 교체로 "조직문화 재건 필요" 언급 <span class="cite">잡플래닛, 2026-07-29</span></td></tr>
+            <tr><td>플라잎</td><td><span class="chip chip-warn">주의</span></td><td>이직 수치 언급 없음; "초기 멤버 위주로 뭉쳐진 조직, 신규 입사자 적응 어려움", "시니어 인력 거의 없음" 등 정성적 우려 <span class="cite">잡플래닛, 2026-07-29</span></td></tr>
+            <tr><td>아이제라</td><td><span class="chip chip-blocked">정보없음</span></td><td>트랙B 데이터 전무</td></tr>
+            <tr><td>엔씨소프트·넷마블·크래프톤·플래티어·씨어스테크놀로지·이스트소프트·원익로보틱스·워트인텔리전스·코그넥스코리아</td><td><span class="chip chip-blocked">정보없음</span></td><td>트랙B(잡플래닛/블라인드) 조사 대상에 포함되지 않아 이직·조직문화 근거 확보 불가</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="block" id="blind-anec">
+      <h2><span class="num">5</span>블라인드 실제 오퍼/연봉 사례 (보조 근거, 사실확인 불가한 자기신고)</h2>
+      <p>아래는 회사 공식 통계가 아닌 <b>커뮤니티 게시글 속 개인 진술</b>이며 검증되지 않았습니다. 순위 판단의 보조 참고용으로만 사용하십시오.</p>
+      <ul class="flat">
+        <li><b>네이버</b>: 연봉 탭(전 직군) 계약연봉 중앙값 7,000만원(범위 3,200만~1.9억원), 보너스 중앙값 1,799만원 <span class="cite">블라인드, 2026-07-29</span></li>
+        <li><b>카카오</b>: "평범한 8년차 개발자 연봉 8천쯤"(2021.01.31), "비개발 연봉 1억 가능?" 문의(2019.12.16), 개발자 연봉 인상률 연 5~10% 답변(2020.02.03) <span class="cite">블라인드, 2026-07-29</span></li>
+        <li><b>쿠팡</b>: "같은 연차(8년차)가 연봉이 2억이네... 기본급이 1억4천" 진술(개발직군, 검증 불가) <span class="cite">블라인드, 2026-07-29</span> — 잡코리아 전사평균(5,011만원)과 극단적 괴리, 직군간 편차가 매우 큰 회사로 추정</li>
+        <li><b>카카오모빌리티</b>: PM 10년차 기본연봉 1.2억, 성과급 별도 문의 진술; PA 부문 10년차 원징 1.6억 수준 언급 <span class="cite">블라인드, 2026-07-29</span></li>
+        <li><b>토스</b>: 계약직 포지션 "계약연봉 45"(4,500만원 추정) 언급; 정규직 구체 오퍼 테이블 미확인 <span class="cite">블라인드, 2026-07-29</span></li>
+        <li><b>당근마켓</b>: 2022년 채용공고 기준 개발자 신입 시작연봉 6,500만원 기재 언급; "네이버 대비 개발직군 연봉 약 10% 높다"는 비교 진술; 2025년 신입 추정 작성자의 연봉협상 인상률 10.6% 후기 <span class="cite">블라인드, 2026-07-29</span></li>
+        <li><b>라인플러스</b>: 계약연봉 중앙값 6,951만원(범위 3,000만~1.8억원), 추가 보너스 중앙값 1,385만원 <span class="cite">블라인드, 2026-07-29</span></li>
+        <li><b>삼성전자(삼성리서치)</b>: 2018년 기준 "신입 기본급 네이버 4,500 vs 삼전 4,300"(최신성 낮음, 참고용) <span class="cite">블라인드, 2026-07-29</span></li>
+        <li><b>LG전자(LG AI연구원)</b>: LG AI연구원 관련 실제 오퍼 수치 게시글 없음(조직 소개 문답만 존재). 전사 기준 계약연봉 중앙값 6,595만원(범위 3,053만~1.4억원) <span class="cite">블라인드, 2026-07-29</span></li>
+        <li><b>SK텔레콤</b>: 계약연봉 중앙값 8,059만원(범위 2,599만~1.6억원), 보너스 중앙값 3,000만원 <span class="cite">블라인드, 2026-07-29</span></li>
+        <li><b>리벨리온</b>: 계약연봉 중앙값 1.0억원(범위 4,372만~3.5억원) — 회사 자체 집계이며 표본·직군 불명 <span class="cite">블라인드, 2026-07-29</span></li>
+        <li><b>퓨리오사AI</b>: 계약연봉 중앙값 7,565만원(범위 4,400만~2.3억원). 현직원 리뷰 "연봉·스톡옵션 비롯한 보수도 높다" <span class="cite">블라인드, 2026-07-29</span></li>
+        <li><b>원스토어</b>: 보안직군 재직자 자칭 "5년차 연봉 5,500만원, 영끌 6,200만원"(타인 확인 없음, 검증 불가) <span class="cite">블라인드, 2026-07-29</span></li>
+        <li><b>포티투닷</b>: 비개발 10~17년차 TC(총보상) 1.84억~2.0억원 논의 게시글, "개발은 대부분 1억 넘는 연차" 언급(검증 불가) <span class="cite">블라인드, 2026-07-29</span></li>
+        <li><b>플라잎</b>: 쿠팡 소속 사용자가 "플젝매니저 연봉대 1장(1억) 어려운가요? 역제안 드렸는데 맞추기 힘들다고" 진술 — 플라잎 측이 1억원대 역제안을 수용하지 못한 사례로 추정 <span class="cite">블라인드, 2026-07-29</span></li>
+        <li><b>뤼튼테크놀로지스</b>: 커뮤니티에서 특정 채용공고(3개월 인턴)의 "평균 연봉 2,900만원" 지적 및 냉소적 댓글 다수(비공식) <span class="cite">블라인드, 2026-07-29</span></li>
+      </ul>
+    </section>
+
+    <section class="block" id="stock-option">
+      <h2><span class="num">6</span>스타트업 고연봉 언급 관련 주의사항 — 스톡옵션 명목가 혼동 가능성</h2>
+      <p>다음 사례들은 <b>현금 연봉과 스톡옵션(주식보상) 평가액이 혼재</b>되어 있을 가능성이 있어 액면 그대로 순위에 반영하지 않았습니다.</p>
+      <div class="callout">
+        <b>당근마켓</b> — 블라인드 게시글에서 "총보상제(계약연봉+스톡옵션 선택형)" 구조가 명시적으로 확인됨 — "스톡옵션을 받은 만큼 계약연봉이 낮아져 이직 시 불리하다"는 설명 존재. 즉 당근마켓의 "연봉 7천~1억" 등 커뮤니티 언급은 <b>스톡옵션 평가액 포함 여부에 따라 실수령 현금과 크게 달라질 수 있음</b> <span class="cite">블라인드, 2026-07-29</span>
+      </div>
+      <div class="callout">
+        <b>스캐터랩</b> — 2021년 리뷰에서 "떡상이 확실시되는 스톡옵션" 언급 — 스톡옵션 가치는 비상장사 특성상 명목 평가액이며 실현(엑싯) 전까지는 현금화 불가 <span class="cite">잡플래닛, 2026-07-29</span>
+      </div>
+      <div class="callout">
+        <b>퓨리오사AI</b> — "연봉이나 스톡옵션 비롯한 보수도 높다"는 리뷰에서 스톡옵션이 연봉과 별도 항목으로 언급됨 — 블라인드 상 계약연봉 중앙값(7,565만원)은 스톡옵션 제외 수치로 추정되나 명확한 산정 기준은 확인 안 됨 <span class="cite">잡플래닛/블라인드, 2026-07-29</span>
+      </div>
+      <div class="callout warn">
+        <b>일반 원칙</b> — 리벨리온·퓨리오사AI·트웰브랩스 등 코스닥 상장 전 AI 반도체/스타트업은 기업가치 고평가(예: 리벨리온 3.4조원 평가 <span class="cite">더벨·다음뉴스, 2026-07-29</span>)에 따라 스톡옵션 행사가·평가액이 부풀려져 언급될 수 있음. 블라인드·잡플래닛에 등장하는 "고연봉" 진술은 <b>행사 전 명목가</b>일 가능성을 항상 의심해야 하며, 본 매트릭스의 "연봉" 수치는 원칙적으로 현금 연봉(계약연봉+현금 보너스) 기준으로만 채택했습니다.
+      </div>
+      <div class="callout warn">
+        <b>베스팅·락업 주의</b> — 위 사례들의 원본 게시글·리뷰에는 베스팅(vesting) 일정이나 락업(lock-up) 조건에 대한 구체적 언급이 없어(본 조사에서 확인되지 않음) 이 문서에 관련 수치를 싣지 못했습니다. 다만 스톡옵션은 통상 일정 근속·베스팅 스케줄을 충족해야 행사 자체가 가능하고, 상장(IPO) 이후에도 락업 기간 동안 매도가 제한되는 경우가 일반적이므로, 커뮤니티에 언급된 스톡옵션 평가액은 <b>베스팅 미완료·락업 미해제 시 실제로는 현금화할 수 없는 잠재 가치</b>일 수 있다는 점을 연봉 비교 시 반드시 감안해야 합니다.
+      </div>
+    </section>
+
+    <section class="block wide" id="ranking">
+      <h2><span class="num">7</span>종합 순위·밴드 요약 (절대값 아님 — 상대적 위치 참고용)</h2>
+      <p>정렬 기준: 잡코리아 평균연봉(전사 기준, 표에 없는 회사는 잡플래닛 국민연금 기준 참고치 사용). <b>밴드 경계는 근사치이며 소스간 최대 2배 이상 편차가 있음을 항상 감안할 것.</b></p>
+      <div class="table-wrap">
+        <table class="wrap-text">
+          <thead><tr><th>밴드</th><th>대략적 수준</th><th>회사 (참고 수치, 출처)</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><span class="chip chip-gold">최상위권</span></td>
+              <td>동종업계 대비 최상위, 약 1억원대 이상 추정</td>
+              <td>SK텔레콤(1.6억대, 잡코리아·DART 공통), 네이버(1.4억대, 잡코리아·DART 공통), 크래프톤(1.1억대), 토스(1.1억대, 단 잡플래닛은 6천만원대로 큰 괴리), 카카오(1.1억대, 단 잡플래닛은 5천만원대), 엔씨소프트(1.1억대, DART 미확인), 삼성전자(1.0억대, 잡코리아; DART는 1.58억으로 더 높음)</td>
+            </tr>
+            <tr>
+              <td><span class="chip chip-accent">상위권</span></td>
+              <td>동종업계 대비 상위, 약 8천만~1억원대</td>
+              <td>카카오모빌리티(9천만원대), 당근마켓(약 8,800만원), LG전자(약 8,500만원), 넷마블(약 8,500만원, DART 저신뢰), 라인플러스·리벨리온(약 7,100만원, 리벨리온은 표본 1건 주의)</td>
+            </tr>
+            <tr>
+              <td><span class="chip chip-blue">중상위권</span></td>
+              <td>약 6,000~7,000만원대</td>
+              <td>우아한형제들(약 6,700만원), 씨어스테크놀로지(약 6,700만원), 퓨리오사AI(약 6,700만원), 원스토어(약 6,600만원), 원익로보틱스(약 6,100만원), 플래티어(약 6,100만원), 스캐터랩(약 6,100만원)</td>
+            </tr>
+            <tr>
+              <td><span class="chip chip-pass">중위권</span></td>
+              <td>약 5,000~6,000만원대</td>
+              <td>업스테이지(약 6,000만원), 코그넥스코리아(약 5,900만원), 포티투닷(약 5,800만원, 신입초봉 이상치 주의), 뤼튼테크놀로지스(약 5,700만원), 이스트소프트(약 5,600만원)</td>
+            </tr>
+            <tr>
+              <td><span class="chip chip-warn">중하위권</span></td>
+              <td>약 4,000~5,000만원대(단, 전사평균 왜곡 가능성 큰 회사 포함)</td>
+              <td>쿠팡(약 5,000만원 — 대규모 현장직 인력이 평균을 낮춤, 개발직군은 블라인드상 훨씬 높은 사례 존재하므로 직군 구분 없이 순위 해석 시 왜곡 주의), 워트인텔리전스(약 4,900만원)</td>
+            </tr>
+            <tr>
+              <td><span class="chip chip-fail">참고 제외(표본 신뢰도 낮음)</span></td>
+              <td>순위 판단에서 제외 권장</td>
+              <td>트웰브랩스(잡코리아 3,251만원 vs 잡플래닛 7,380만원 — 2배 이상 격차, 표본 극소수로 어느 쪽도 확정 불가)</td>
+            </tr>
+            <tr>
+              <td><span class="chip chip-blocked">데이터 부재</span></td>
+              <td>순위 산정 불가</td>
+              <td>플라잎(잡코리아 페이지 콘텐츠 없음, 잡플래닛 표본 1건뿐), 아이제라(전 소스 접근불가)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>해석상 유의사항</h3>
+      <ol class="flat">
+        <li>이 순위는 "전사 평균" 성격의 잡코리아 수치를 축으로 삼은 것으로, 특정 직군(예: 개발자)의 실제 처우 순위와는 다를 수 있습니다. 특히 쿠팡·SK텔레콤처럼 대규모 비개발 인력을 포함한 회사는 전사 평균이 개발직군 체감연봉과 크게 괴리될 수 있습니다.</li>
+        <li>DART 수치가 있는 회사(네이버·카카오·삼성전자·SK텔레콤·크래프톤 등)는 대부분 잡코리아 수치보다 같거나 높게 나타나 두 소스가 방향성은 일치하나, 잡플래닛(국민연금 기반)은 대체로 더 낮게 나타나는 경향이 일관되게 관찰됩니다.</li>
+        <li>표본이 극소수(1~5건)인 스타트업(리벨리온·트웰브랩스·스캐터랩·플라잎 등)은 순위상 위치가 실제보다 왜곡되었을 가능성이 높으므로 참고용으로만 사용하십시오.</li>
+      </ol>
+    </section>
+
+    <footer class="doc-footer">
+      <div>출처: 잡코리아 연봉DB · DART 사업보고서(1인평균급여액) · 잡플래닛 연봉 탭(자체입력/국민연금) · 블라인드 연봉 탭 및 커뮤니티 게시글 — 모든 항목 조회일 2026-07-29</div>
+      <div>CAREER INTEL · PHASE E · 03-salary-matrix</div>
+    </footer>
+  </div>
+</div>
+</body>
+</html>

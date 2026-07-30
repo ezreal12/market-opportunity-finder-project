@@ -1,0 +1,13 @@
+{
+  "company": "넷마블",
+  "isListed": true,
+  "market": "KOSPI",
+  "ticker": "251270",
+  "fiscalYear": "2025 추정 (연도 확인 불완전)",
+  "avgPayPerEmployeeKRW": 74000000,
+  "avgPayPerEmployeeDisplay": "7,400만원 (뉴스가 '넷마블이 사업보고서에 밝힌 수치'라고 인용, 단 회계연도 명확치 않음 - 전년도(FY2024)와 동일한 수치라는 서술도 있어 실제로는 FY2024 수치일 가능성 있음)",
+  "reportUrl": "https://dart.fss.or.kr/dsab001/main.do?autoSearch=true&textCrpNM=%EB%84%B7%EB%A7%88%EB%B8%94",
+  "unofficialEstimates": "채용사이트 추정치는 5,175만원~8,247만원으로 매우 상이(3자 추정, 공식수치 아님)",
+  "confidence": "low - '사업보고서 기재'라고 언급한 뉴스 스니펫은 있으나 정확한 회계연도와 원문 대조를 하지 못했음.",
+  "note": "확실성이 낮아 avgPayPerEmployee는 참고용으로만 기록. 실사용시 DART 원문(사업보고서 - 직원 등의 현황) 재확인 필요."
+}

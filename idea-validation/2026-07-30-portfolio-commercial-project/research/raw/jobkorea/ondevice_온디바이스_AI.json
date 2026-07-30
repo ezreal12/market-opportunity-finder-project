@@ -1,0 +1,32 @@
+{
+  "source": "jobkorea",
+  "category": "ondevice",
+  "keyword": "온디바이스 AI",
+  "url": "https://www.jobkorea.co.kr/Search/?stext=%EC%98%A8%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4%20AI",
+  "fetchedAt": "2026-07-29",
+  "note": "WebFetch로 HTML 검색결과 페이지를 조회 후 텍스트 추출한 결과.",
+  "totalCountText": "총 51건",
+  "totalCount": 51,
+  "items": [
+    {"rank":1,"company":"㈜펀진","title":"온디바이스 AI App / ROS SW 개발자","region":"서울 성동구","career":"경력무관","giNo":"49340772"},
+    {"rank":2,"company":"㈜삼성에이엑스아이","title":"삼성SDS RPA 채용연계 AI부트캠프","region":"경기 성남시 외 14","career":"경력무관","giNo":"49517249"},
+    {"rank":3,"company":"㈜틸론","title":"UX/UI·BX 디자이너","region":"서울 강서구","career":"경력3년↑","giNo":"49648722"},
+    {"rank":4,"company":"㈜이스트소프트","title":"일본 사업개발 및 Product PM","region":"서울 서초구","career":"경력2년↑","giNo":"49499408"},
+    {"rank":5,"company":"㈜디퍼아이","title":"임베디드 AI 응용/시스템 SW 엔지니어","region":"서울 서초구","career":"신입·경력2년↑","giNo":"49610886"},
+    {"rank":6,"company":"㈜디퍼아이","title":"FPGA Logic Hardware Engineer","region":"서울 서초구","career":"경력2년↑","giNo":"49610952"},
+    {"rank":7,"company":"㈜와츠매터","title":"스마트홈 IoT 서비스 개발자","region":"경기 수원시","career":"경력2년↑","giNo":"49411812"},
+    {"rank":8,"company":"에너자이","title":"사업개발 매니저","region":"서울 강남구","career":"신입·경력1년↑","giNo":"49483181"},
+    {"rank":9,"company":"스마트쿱㈜","title":"시스템/SW 엔지니어 채용","region":"서울 금천구","career":"경력무관","giNo":"49504029"},
+    {"rank":10,"company":"스마트쿱㈜","title":"데이터 엔지니어 채용","region":"서울 금천구","career":"경력무관","giNo":"49503921"},
+    {"rank":11,"company":"㈜디퍼아이","title":"경영지원팀 직원 채용","region":"서울 서초구","career":"신입·경력2년↑","giNo":"49613488"},
+    {"rank":12,"company":"㈜제이알케이비젼","title":"영상 AI 및 응용 소프트웨어 개발자","region":"경기 부천시 외 1","career":"경력3년↑","giNo":"49576076"},
+    {"rank":13,"company":"애드인에듀","title":"Physical AI 인공지능 로봇(ROS) 훈련교강사","region":"서울 금천구","career":"경력무관","giNo":"49306530"},
+    {"rank":14,"company":"에너자이","title":"ML Engineer/Researcher","region":"서울 강남구","career":"경력무관","giNo":"49483033"},
+    {"rank":15,"company":"엑센솔루션","title":"AX 솔루션 풀스택/백엔드 개발자","region":"서울 금천구","career":"경력7년↑","giNo":"49351411"},
+    {"rank":16,"company":"㈜딥인사이트","title":"AI Data Collection Specialist","region":"경기 성남시","career":"신입·경력","giNo":"49631052"},
+    {"rank":17,"company":"엑센솔루션","title":"공공 부문 통합SI PM","region":"서울 금천구","career":"경력5년↑","giNo":"49350847"},
+    {"rank":18,"company":"엑센솔루션","title":"AX 솔루션 Data Architect","region":"서울 금천구","career":"경력5년↑","giNo":"49351310"},
+    {"rank":19,"company":"엑센솔루션","title":"스마트팩토리 기술 영업 담당","region":"서울 금천구","career":"경력5년↑","giNo":"49350677"},
+    {"rank":20,"company":"에너자이","title":"AI 컴파일러 엔지니어","region":"서울 강남구","career":"경력무관","giNo":"49483067"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "giNo": "49655416",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/49655416",
+  "page_title": "티티엠소프트 채용 - AI 개발자 채용 (Python ·RAG ·LLM · Linux · Java) | 잡코리아",
+  "fetch_method": "curl GET https://www.jobkorea.co.kr/Recruit/GI_Read_Comt_Ifrm?Gno={gino}&isHiringCenter=false&hideMapView=false (iframe endpoint containing 상세요강)",
+  "extracted_text": "포지션 및 자격요건\n \n \n \n \n \n \n \n 포지션 ( 1명 ) \n \n \n \n \n \n \n \n 담당업무\n### 생성형 AI 솔루션/서비스 개발\nㆍLLM 기반 AI 서비스/솔루션 설계 및 개발\nㆍ생성형 AI 연계 API 개발\nㆍAI Agent 기반 업무 자동화 서비스 개발\n### RAG 및 지식서비스 구축\n### \nㆍ문서 수집·가공·구조화 개발\nㆍ벡터DB 구축 및 검색 기능 개발\nㆍRAG 기반 지식검색 서비스 개발\nㆍ공공기관·기업 대상 AI 지식서비스 구축\n### 데이터 처리 및 AI 플랫폼 개발\nㆍ데이터 수집·정제·가공 파이프라인 개발\nㆍ메타데이터 관리 기능 개발\nㆍ대용량 문서 처리 및 검색 서비스 개발\nㆍAI 서비스 운영 및 성능 개선\n### 공공기관 AI 사업 수행\nㆍ공공기관 AI 서비스 구축 사업 참여\n자격요건\nㆍ학력 : 전문학사 이상\nㆍPython 개발 경력 3년 이상<li dir=\"ltr\" style=\"font-family: Arial, sans-serif; list-style: disc; font-size: 11pt; color: rgb(0, 0, 0); font-v",
+  "extraction_format": "A"
+}

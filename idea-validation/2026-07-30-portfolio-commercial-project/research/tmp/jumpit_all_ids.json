@@ -1,0 +1,422 @@
+[
+  {
+    "id": 54359671,
+    "title": "AI-Agent팀(AI개발, RPA) 채용 - 경력",
+    "company": "하이퍼정보"
+  },
+  {
+    "id": 54365149,
+    "title": "펌웨어 개발(선행팀)",
+    "company": "채비"
+  },
+  {
+    "id": 54377716,
+    "title": "S/W 소프트웨어 개발 - 신입",
+    "company": "씨앤지 마이크로웨이브"
+  },
+  {
+    "id": 54377744,
+    "title": "S/W 소프트웨어 개발 - 경력",
+    "company": "씨앤지 마이크로웨이브"
+  },
+  {
+    "id": 54377767,
+    "title": "S/W 소프트웨어 설계(신입)",
+    "company": "씨앤지 마이크로웨이브"
+  },
+  {
+    "id": 54408577,
+    "title": "로봇핸드 펌웨어 엔지니어",
+    "company": "원익로보틱스"
+  },
+  {
+    "id": 54409476,
+    "title": "HW 개발자 채용 (경력 5년~15년)",
+    "company": "엔클로니"
+  },
+  {
+    "id": 54488790,
+    "title": "런드리24 백엔드 개발자",
+    "company": "의식주컴퍼니(런드리고)"
+  },
+  {
+    "id": 54489511,
+    "title": "IT솔루션 ITO업무 및 차세대 솔루션 도입/API개발",
+    "company": "싸이버로지텍"
+  },
+  {
+    "id": 54505965,
+    "title": "IoT & Mobile machine Solutions",
+    "company": "레디로버스트머신"
+  },
+  {
+    "id": 54507418,
+    "title": "SW Project Manager (SW PM)",
+    "company": "리브스메드"
+  },
+  {
+    "id": 54517523,
+    "title": "의료기기 개발, 아두이노 개발자",
+    "company": "아이디어2마켓"
+  },
+  {
+    "id": 54531060,
+    "title": "[프론트엔드] 순환경제 데이터 인프라를 함께 만들어 갈 엔지니어",
+    "company": "윤회"
+  },
+  {
+    "id": 54534136,
+    "title": "[울산지사] Mechanical Engineer",
+    "company": "플라잎"
+  },
+  {
+    "id": 54534337,
+    "title": "[수원/IVI] SW 테스트 엔지니어(QA) 신입 채용",
+    "company": "인피닉"
+  },
+  {
+    "id": 54534366,
+    "title": "[수원/IVI] SW 테스트 엔지니어(QA) 경력 채용",
+    "company": "인피닉"
+  },
+  {
+    "id": 54534584,
+    "title": "EDR 보안 SW솔루션 개발자(C++) 채용",
+    "company": "소만사"
+  },
+  {
+    "id": 54535605,
+    "title": "S/W개발 (환기가전)",
+    "company": "한솔테크닉스"
+  },
+  {
+    "id": 54544550,
+    "title": "소프트웨어 엔지니어 정규직 채용",
+    "company": "윈백고이스트"
+  },
+  {
+    "id": 54547740,
+    "title": "자사 HR Platform 서비스 개발팀장",
+    "company": "아인잡"
+  },
+  {
+    "id": 54547744,
+    "title": "프론트엔드 개발자 (경력)",
+    "company": "아인잡"
+  },
+  {
+    "id": 54547746,
+    "title": "백엔드 개발자 (경력)",
+    "company": "아인잡"
+  },
+  {
+    "id": 54547797,
+    "title": "코덱 소프트웨어 엔지니어 (경력)",
+    "company": "블루닷"
+  },
+  {
+    "id": 54552344,
+    "title": "백엔드 개발 엔지니어 (팀원)",
+    "company": "브이피피랩"
+  },
+  {
+    "id": 54552437,
+    "title": "제어기술팀 SW개발 신입 채용",
+    "company": "크레셈"
+  },
+  {
+    "id": 54552445,
+    "title": "제어기술팀 SW개발 경력 채용",
+    "company": "크레셈"
+  },
+  {
+    "id": 54552462,
+    "title": "AI 연구 개발 엔지니어 (신입 무관)",
+    "company": "크레셈"
+  },
+  {
+    "id": 54552482,
+    "title": "SMART AI (C#, WPF) 개발 엔지니어 모집",
+    "company": "크레셈"
+  },
+  {
+    "id": 54554220,
+    "title": "서버, 스토리지 시스템 엔지니어 모집 (신입)",
+    "company": "주본"
+  },
+  {
+    "id": 54554228,
+    "title": "휴머노이드 엔지니어 (석사 이상)",
+    "company": "빅웨이브로보틱스"
+  },
+  {
+    "id": 54555471,
+    "title": "Robot Embedded Engineer (3년 이상)",
+    "company": "플라잎"
+  },
+  {
+    "id": 54555482,
+    "title": "Physical AI Research Engineer (전문연 가능)",
+    "company": "플라잎"
+  },
+  {
+    "id": 54555489,
+    "title": "AI Manipulation Engineer (신입)",
+    "company": "플라잎"
+  },
+  {
+    "id": 54555492,
+    "title": "AI Manipulation Engineer (경력)",
+    "company": "플라잎"
+  },
+  {
+    "id": 54555498,
+    "title": "Reinforcement Learning Engineer",
+    "company": "플라잎"
+  },
+  {
+    "id": 54555508,
+    "title": "Robot Application Engineer (울산지사)",
+    "company": "플라잎"
+  },
+  {
+    "id": 54555517,
+    "title": "Robot Control Engineer (3년 이상)",
+    "company": "플라잎"
+  },
+  {
+    "id": 54555522,
+    "title": "로봇 제어 · 학습 기반 제어 연구원",
+    "company": "플라잎"
+  },
+  {
+    "id": 54555530,
+    "title": "Robot Application Engineer",
+    "company": "플라잎"
+  },
+  {
+    "id": 54555537,
+    "title": "Mechanical Engineer (R&D) (3년 이상)",
+    "company": "플라잎"
+  },
+  {
+    "id": 54555557,
+    "title": "Physical AI Lead Engineer",
+    "company": "플라잎"
+  },
+  {
+    "id": 54555574,
+    "title": "Forward Deployed Engineer (AI)",
+    "company": "플라잎"
+  },
+  {
+    "id": 54555589,
+    "title": "[울산지사] Forward Deployed Engineer",
+    "company": "플라잎"
+  },
+  {
+    "id": 54555597,
+    "title": "[울산지사] Physical AI Engineer",
+    "company": "플라잎"
+  },
+  {
+    "id": 54555877,
+    "title": "임베디드 펌웨어 개발자",
+    "company": "럭스로보"
+  },
+  {
+    "id": 54556373,
+    "title": "[AI CX사업부문] 데브옵스 엔지니어",
+    "company": "플래티어"
+  },
+  {
+    "id": 54556543,
+    "title": "디지털헬스 데이터 플랫폼/인프라 운영",
+    "company": "브레디스헬스케어"
+  },
+  {
+    "id": 54557190,
+    "title": "개발 PM 채용",
+    "company": "스페이스맵"
+  },
+  {
+    "id": 54558917,
+    "title": "AI 영상 분석 백엔드 엔지니어",
+    "company": "하마랩"
+  },
+  {
+    "id": 54558929,
+    "title": "[AI팀] Vision AI 연구개발 인재 채용",
+    "company": "하마랩"
+  },
+  {
+    "id": 54559229,
+    "title": "시스템 하드웨어 설계 엔지니어",
+    "company": "우리엔"
+  },
+  {
+    "id": 54567865,
+    "title": "AI 소프트웨어 풀스택 개발자",
+    "company": "로이드케이"
+  },
+  {
+    "id": 54567870,
+    "title": "빅데이터 솔루션 데이터 엔지니어 (경력)",
+    "company": "로이드케이"
+  },
+  {
+    "id": 54569528,
+    "title": "Backend Developer",
+    "company": "비바이노베이션"
+  },
+  {
+    "id": 54570034,
+    "title": "정보보안 기술 담당자 (경력)",
+    "company": "이스트시큐리티"
+  },
+  {
+    "id": 54570664,
+    "title": "악성코드 분석가 신입 채용",
+    "company": "이스트시큐리티"
+  },
+  {
+    "id": 54570771,
+    "title": "악성코드 분석가 경력 채용",
+    "company": "이스트시큐리티"
+  },
+  {
+    "id": 54570841,
+    "title": "백엔드 개발자 경력 채용",
+    "company": "씨어스테크놀로지"
+  },
+  {
+    "id": 54570878,
+    "title": "정보보안 담당자",
+    "company": "바로팜"
+  },
+  {
+    "id": 54572671,
+    "title": "인천 IDC운영 신입 채용",
+    "company": "드림디엔엠"
+  },
+  {
+    "id": 54573134,
+    "title": "NVIDIA Embedded GPU (Jetson) 엔지니어 채용",
+    "company": "리더스시스템즈"
+  },
+  {
+    "id": 54573387,
+    "title": "TA (Technical Architect) - 네트워크 관리/담당자",
+    "company": "싸이버로지텍"
+  },
+  {
+    "id": 54575941,
+    "title": "Data Engineer",
+    "company": "씨어스테크놀로지"
+  },
+  {
+    "id": 54576008,
+    "title": "MLOps Engineer",
+    "company": "씨어스테크놀로지"
+  },
+  {
+    "id": 54576019,
+    "title": "LLM Developer",
+    "company": "씨어스테크놀로지"
+  },
+  {
+    "id": 54576032,
+    "title": "AI Developer/Researcher",
+    "company": "씨어스테크놀로지"
+  },
+  {
+    "id": 54581439,
+    "title": "IT 서비스기획자 경력 채용",
+    "company": "쥬비스다이어트"
+  },
+  {
+    "id": 54584467,
+    "title": "제어팀 FW개발",
+    "company": "제이브이엠"
+  },
+  {
+    "id": 54584866,
+    "title": "AI 기술 개발 실무자급",
+    "company": "비바이노베이션"
+  },
+  {
+    "id": 54585037,
+    "title": "보안 연구소 솔루션 개발자(신입)",
+    "company": "위드네트웍스"
+  },
+  {
+    "id": 54585273,
+    "title": "보안 연구소 솔루션 개발자(경력)",
+    "company": "위드네트웍스"
+  },
+  {
+    "id": 54585301,
+    "title": "AI Product Back-end Engineer",
+    "company": "(주)코그넥스코리아"
+  },
+  {
+    "id": 54586692,
+    "title": "Cloud Architect Arch Lead",
+    "company": "메타넷디지털"
+  },
+  {
+    "id": 54587968,
+    "title": "[NPU] Application Engineer",
+    "company": "오픈엣지테크놀로지"
+  },
+  {
+    "id": 54587979,
+    "title": "[DRAM PHY] Layout Engineer",
+    "company": "오픈엣지테크놀로지"
+  },
+  {
+    "id": 54588067,
+    "title": "[DRAM PHY] Digital Engineer",
+    "company": "오픈엣지테크놀로지"
+  },
+  {
+    "id": 54588076,
+    "title": "[Memory Controller] RTL Design Engineer",
+    "company": "오픈엣지테크놀로지"
+  },
+  {
+    "id": 54588089,
+    "title": "[Verification] IP Verification Engineer",
+    "company": "오픈엣지테크놀로지"
+  },
+  {
+    "id": 54588130,
+    "title": "데이터 분석가 채용 (경력 1~3년)",
+    "company": "퍼플아카데미"
+  },
+  {
+    "id": 54588262,
+    "title": "[Network-on-Chip]RTL Design Engineer",
+    "company": "오픈엣지테크놀로지"
+  },
+  {
+    "id": 54588278,
+    "title": "[Network-on-Chip] Software Engineer",
+    "company": "오픈엣지테크놀로지"
+  },
+  {
+    "id": 54588295,
+    "title": "[DRAM PHY] Analog Engineer",
+    "company": "오픈엣지테크놀로지"
+  },
+  {
+    "id": 54588304,
+    "title": "[NPU] RISC-V Processor Design Engineer",
+    "company": "오픈엣지테크놀로지"
+  },
+  {
+    "id": 54588315,
+    "title": "[NPU]RTL Design Engineer",
+    "company": "오픈엣지테크놀로지"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "source": "jobkorea",
+  "giNo": 49559834,
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/49559834?Oem_Code=C1&logpath=1&stext=MLOps&listno=6&sc=630",
+  "company": "웨슬리퀘스트",
+  "title": "(주)웨슬리퀘스트 AI·MLops 엔지니어 경력직 채용",
+  "fetchedAt": "2026-07-29",
+  "fetchMethod": "curl on https://www.jobkorea.co.kr/Recruit/GI_Read_Comt_Ifrm?Gno=<giNo> (본문 상세 iframe 엔드포인트, chrome-devtools로 발견) 후 HTML 태그 제거하여 텍스트 추출",
+  "extractedText": "웨슬리퀘스트\n(주)웨슬리퀘스트\nAI·MLops\n엔지니어 경력직 채용\n포지션 및 자격요건\nAIMLops 엔지니어\n( ○명 )\n담당업무\n* AI 서비스 배포 및 시스템 연계\n* AI 운영 환경 구축(MLOps/LLMOps)\n* AI 서비스 운영 및 유지보수\n자격요건\n* 경력 : 경력3년↑\n* Python 기반 개발 경험\n* AI/ML 모델 개발 또는 운영 경험\n* AI 서비스 개발 및 배포에 대한 이해\n우대사항\n* MLOps/LLMOps 경험\n* Docker, Kubernetes 등 컨테이너 환경 활용 경험\n전형절차\nㆍ서류전형 > 1차면접 > 2차면접 > 임원면접 > 최종합격\nㆍ면접일정은 추후 통보됩니다.\n유의사항\nㆍ허위사실이 발견될 경우 채용이 취소될 수 있습니다."
+}

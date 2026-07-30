@@ -1,0 +1,11 @@
+{
+  "company": "이스트소프트",
+  "isListed": true,
+  "market": "KOSDAQ",
+  "ticker": "047560",
+  "fiscalYear": null,
+  "avgPayPerEmployee": null,
+  "reportUrl": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20250318001749",
+  "confidence": "high (상장여부) / none (급여수치)",
+  "note": "알집/AI(이스트에이드, 팀오즈 등) 개발사. 코스닥 상장 확인. 2025.03 제출 정정사업보고서 존재 확인되나 원문 내 1인평균급여액 수치는 WebFetch/WebSearch로 확인 실패."
+}

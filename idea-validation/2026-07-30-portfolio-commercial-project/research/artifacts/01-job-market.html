@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>01. 직무·수요 — 커리어 조사</title>
+<style>
+/* ============================================================
+   조사 보고서 공용 디자인 시스템 — "커리어 조사 대시보드"
+   컨셉: 정량 조사·검증 로그를 다루는 실무 보고서(ledger/dossier).
+   과장된 마케팅 톤 대신, 데이터와 검증 이력이 스스로 신뢰를 만들도록
+   여백·표·타이포 위계로 승부한다.
+   ============================================================ */
+
+:root {
+  /* --- 색: light --- */
+  --paper: #EEEFE9;        /* 쿨스톤 페이퍼 (크림/테라코타 지양) */
+  --paper-raised: #F8F9F4; /* 카드/패널 배경 */
+  --ink: #1A211D;          /* 딥 그린블랙 본문 */
+  --ink-soft: #4B564E;     /* 보조 텍스트 */
+  --ink-faint: #7C8580;    /* 캡션/메타 */
+  --line: rgba(26,33,29,0.13);
+  --line-strong: rgba(26,33,29,0.24);
+
+  --accent: #2F6F5E;       /* 딥 틸그린 — 주 강조(검증/정밀) */
+  --accent-ink: #1D4438;
+  --accent-soft: #E1EEE8;
+
+  --gold: #96632A;         /* 머스터드 브론즈 — 연봉/금액 전용 */
+  --gold-soft: #F3E7D3;
+
+  --blue: #33566E;         /* 슬레이트블루 — 직무카테고리/회사유형 코딩 */
+  --blue-soft: #E4EBEF;
+
+  --pass: #2E7D46; --pass-bg: #E2F0E5;
+  --fail: #AC3E2C; --fail-bg: #F6E2DD;
+  --warn: #97671C; --warn-bg: #F3E7CE;
+  --blocked: #5B5540; --blocked-bg: #EDEADD;
+
+  --sans: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont,
+          'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'D2Coding', monospace;
+
+  --radius: 3px;
+  --shadow: 0 1px 2px rgba(26,33,29,0.06), 0 1px 1px rgba(26,33,29,0.04);
+}
+
+:root[data-theme="dark"] {
+  --paper: #14181A;
+  --paper-raised: #1B2124;
+  --ink: #E8EBE4;
+  --ink-soft: #A7B0A6;
+  --ink-faint: #78827A;
+  --line: rgba(232,235,228,0.13);
+  --line-strong: rgba(232,235,228,0.24);
+
+  --accent: #63C1A2;
+  --accent-ink: #BEEBD8;
+  --accent-soft: #1B2C26;
+
+  --gold: #D6A461;
+  --gold-soft: #2C2417;
+
+  --blue: #86B2C9;
+  --blue-soft: #1C272D;
+
+  --pass: #74CC93; --pass-bg: #172A1C;
+  --fail: #E38C7A; --fail-bg: #2E1C18;
+  --warn: #E2BC6E; --warn-bg: #2E260F;
+  --blocked: #C9C2A2; --blocked-bg: #26241A;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #14181A; --paper-raised: #1B2124; --ink: #E8EBE4; --ink-soft: #A7B0A6;
+    --ink-faint: #78827A; --line: rgba(232,235,228,0.13); --line-strong: rgba(232,235,228,0.24);
+    --accent: #63C1A2; --accent-ink: #BEEBD8; --accent-soft: #1B2C26;
+    --gold: #D6A461; --gold-soft: #2C2417;
+    --blue: #86B2C9; --blue-soft: #1C272D;
+    --pass: #74CC93; --pass-bg: #172A1C;
+    --fail: #E38C7A; --fail-bg: #2E1C18;
+    --warn: #E2BC6E; --warn-bg: #2E260F;
+    --blocked: #C9C2A2; --blocked-bg: #26241A;
+  }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans);
+  font-size: 16px; line-height: 1.7; -webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--accent-soft); color: var(--accent-ink); }
+a { color: var(--accent); }
+a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--accent); outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+h1, h2, h3, h4 { font-family: var(--sans); font-weight: 700; text-wrap: balance; letter-spacing: -0.01em; margin: 0; }
+p { margin: 0 0 1em; max-width: 72ch; }
+.tabular { font-variant-numeric: tabular-nums; font-family: var(--mono); }
+
+/* ---------- 레이아웃 ---------- */
+.shell { display: flex; min-height: 100vh; }
+.sidebar {
+  width: 248px; flex: none; position: sticky; top: 0; height: 100vh; overflow-y: auto;
+  border-right: 1px solid var(--line); padding: 28px 20px; background: var(--paper-raised);
+}
+.sidebar .brand { font-size: 13px; font-weight: 700; letter-spacing: 0.02em; color: var(--ink-faint);
+  text-transform: uppercase; margin-bottom: 4px; }
+.sidebar .brand-sub { font-size: 13px; color: var(--ink-soft); margin-bottom: 24px; }
+.sidebar nav { display: flex; flex-direction: column; gap: 2px; }
+.sidebar nav a { display: flex; gap: 10px; align-items: baseline; padding: 8px 10px; border-radius: var(--radius);
+  color: var(--ink-soft); text-decoration: none; font-size: 14px; }
+.sidebar nav a .ph { font-family: var(--mono); font-size: 11px; color: var(--ink-faint); min-width: 20px; }
+.sidebar nav a:hover { background: var(--accent-soft); color: var(--accent-ink); }
+.sidebar nav a.active { background: var(--accent-soft); color: var(--accent-ink); font-weight: 600; }
+.sidebar .sec-nav { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--line); display: flex;
+  flex-direction: column; gap: 1px; }
+.sidebar .sec-nav a { font-size: 12.5px; padding: 5px 10px; color: var(--ink-faint); }
+.sidebar .sec-nav a:hover { color: var(--accent-ink); }
+
+.main { flex: 1; min-width: 0; padding: 48px clamp(20px, 5vw, 64px) 120px; }
+.prose { max-width: 860px; }
+.wide { max-width: 1080px; }
+
+.doc-header { max-width: 860px; margin-bottom: 40px; }
+.eyebrow { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 12px;
+  color: var(--accent-ink); background: var(--accent-soft); padding: 4px 10px; border-radius: 20px;
+  margin-bottom: 14px; letter-spacing: 0.02em; }
+.doc-header h1 { font-size: clamp(28px, 4vw, 38px); margin-bottom: 10px; }
+.doc-header .desc { font-size: 16.5px; color: var(--ink-soft); max-width: 68ch; }
+.meta-row { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 18px; font-size: 13px; color: var(--ink-faint); }
+.meta-row .meta-item { display: flex; gap: 6px; align-items: center; }
+.meta-row .meta-item b { color: var(--ink-soft); font-weight: 600; }
+
+section.block { max-width: 860px; margin: 48px 0; }
+section.block.wide { max-width: 1080px; }
+.block h2 { font-size: 23px; padding-bottom: 12px; border-bottom: 2px solid var(--ink); margin-bottom: 18px;
+  display: flex; align-items: baseline; gap: 10px; }
+.block h2 .num { font-family: var(--mono); font-size: 15px; color: var(--accent); font-weight: 600; }
+.block h3 { font-size: 17.5px; margin: 26px 0 10px; color: var(--ink); }
+.block h4 { font-size: 15px; margin: 18px 0 6px; color: var(--ink-soft); }
+
+/* ---------- 표 ---------- */
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper-raised); }
+table { border-collapse: collapse; width: 100%; font-size: 14px; white-space: nowrap; }
+table.wrap-text { white-space: normal; }
+th, td { padding: 9px 14px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
+thead th { position: sticky; top: 0; background: var(--paper-raised); font-size: 12px; text-transform: uppercase;
+  letter-spacing: 0.03em; color: var(--ink-faint); font-weight: 600; border-bottom: 2px solid var(--line-strong); z-index: 1; }
+tbody tr:hover { background: var(--accent-soft); }
+tbody tr:last-child td { border-bottom: none; }
+td.num, th.num { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; }
+
+/* ---------- 칩/뱃지 ---------- */
+.chip { display: inline-flex; align-items: center; gap: 5px; font-size: 12.5px; font-weight: 600;
+  padding: 2px 9px; border-radius: 20px; line-height: 1.5; white-space: nowrap; }
+.chip-pass { background: var(--pass-bg); color: var(--pass); }
+.chip-fail { background: var(--fail-bg); color: var(--fail); }
+.chip-blocked { background: var(--blocked-bg); color: var(--blocked); }
+.chip-warn { background: var(--warn-bg); color: var(--warn); }
+.chip-gold { background: var(--gold-soft); color: var(--gold); }
+.chip-blue { background: var(--blue-soft); color: var(--blue); }
+.chip-accent { background: var(--accent-soft); color: var(--accent-ink); }
+.fit-owned { background: var(--pass-bg); color: var(--pass); }
+.fit-partial { background: var(--warn-bg); color: var(--warn); }
+.fit-none { background: var(--fail-bg); color: var(--fail); }
+.tag-companytype { font-family: var(--mono); font-size: 11.5px; padding: 2px 7px; border-radius: 3px; background: var(--blue-soft); color: var(--blue); }
+
+/* ---------- 카드/통계 ---------- */
+.stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 1px;
+  background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; margin: 20px 0; }
+.stat-card { background: var(--paper-raised); padding: 18px 20px; }
+.stat-card .label { font-size: 12px; color: var(--ink-faint); text-transform: uppercase; letter-spacing: 0.03em; margin-bottom: 6px; }
+.stat-card .value { font-family: var(--mono); font-size: 26px; font-weight: 700; color: var(--ink); }
+.stat-card .value.accent { color: var(--accent); }
+.stat-card .value.gold { color: var(--gold); }
+.stat-card .sub { font-size: 12.5px; color: var(--ink-faint); margin-top: 4px; }
+
+/* ---------- 인용/출처 ---------- */
+.cite { font-size: 12.5px; color: var(--ink-faint); font-family: var(--mono); }
+.cite::before { content: "▸ "; color: var(--accent); }
+blockquote { margin: 14px 0; padding: 12px 16px; border-left: 3px solid var(--accent); background: var(--accent-soft);
+  border-radius: 0 var(--radius) var(--radius) 0; font-size: 14.5px; color: var(--ink-soft); }
+callout, .callout { display: block; margin: 20px 0; padding: 16px 18px; border: 1px solid var(--line-strong);
+  border-left: 3px solid var(--gold); background: var(--gold-soft); border-radius: 0 var(--radius) var(--radius) 0; font-size: 14.5px; }
+.callout.warn { border-left-color: var(--warn); background: var(--warn-bg); }
+.callout.accent { border-left-color: var(--accent); background: var(--accent-soft); }
+
+/* ---------- 로그/타임라인 (0절 정정 이력) ---------- */
+.log-entry { display: grid; grid-template-columns: 64px 1fr; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.log-entry:last-child { border-bottom: none; }
+.log-round { font-family: var(--mono); font-size: 12px; color: var(--paper); background: var(--ink-soft);
+  border-radius: 20px; height: 24px; display: flex; align-items: center; justify-content: center; font-weight: 700; }
+.log-body h4 { margin-top: 0; }
+.log-body p { font-size: 14.5px; color: var(--ink-soft); }
+
+/* ---------- 점수 바 ---------- */
+.scorebar-track { background: var(--line); border-radius: 20px; height: 8px; overflow: hidden; width: 100%; min-width: 80px; }
+.scorebar-fill { height: 100%; background: var(--accent); border-radius: 20px; }
+
+/* ---------- 필터 UI (02 공고DB) ---------- */
+.filter-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 16px; }
+.filter-bar input[type="search"] { font-family: var(--sans); font-size: 14px; padding: 8px 12px; border: 1px solid var(--line-strong);
+  border-radius: var(--radius); background: var(--paper-raised); color: var(--ink); min-width: 220px; }
+.filter-chip { font-family: var(--mono); font-size: 12.5px; padding: 5px 11px; border-radius: 20px; border: 1px solid var(--line-strong);
+  background: var(--paper-raised); color: var(--ink-soft); cursor: pointer; user-select: none; }
+.filter-chip.on { background: var(--accent); color: var(--paper-raised); border-color: var(--accent); }
+.result-count { font-size: 12.5px; color: var(--ink-faint); margin-left: auto; font-family: var(--mono); }
+th.sortable { cursor: pointer; }
+th.sortable:hover { color: var(--accent-ink); }
+th.sortable .arrow { opacity: 0.4; margin-left: 3px; }
+th.sortable.sorted .arrow { opacity: 1; color: var(--accent); }
+
+footer.doc-footer { max-width: 860px; margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--line);
+  font-size: 12.5px; color: var(--ink-faint); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+
+@media (max-width: 880px) {
+  .shell { flex-direction: column; }
+  .sidebar { position: relative; width: 100%; height: auto; }
+  .main { padding: 32px 20px 80px; }
+}
+
+/* ---------- 이 페이지 전용 보조 스타일 (기존 토큰만 사용) ---------- */
+.note-inline { color: var(--ink-faint); font-size: 13px; }
+.kw-list { margin: 10px 0 0; padding-left: 20px; }
+.kw-list li { margin-bottom: 6px; font-size: 14.5px; color: var(--ink-soft); }
+.kw-list li b { color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="shell">
+  <div class="sidebar">
+    <div class="brand">CAREER INTEL · 2026-07</div>
+    <div class="brand-sub">국내 AI/LLM 개발자 이직 조사</div>
+    <nav>
+      <a href="index.html"><span class="ph">00</span>개요·최종결론</a>
+      <a href="01-job-market.html" class="active"><span class="ph">01</span>직무·수요</a>
+      <a href="02-jobs-database.html"><span class="ph">02</span>공고DB 334건</a>
+      <a href="03-salary-matrix.html"><span class="ph">03</span>연봉매트릭스</a>
+      <a href="04-gap-scoring.html"><span class="ph">04</span>갭분석·스코어링</a>
+      <a href="05-portfolio-plan.html"><span class="ph">05</span>포트폴리오·실행트랙</a>
+    </nav>
+    <div class="sec-nav">
+      <a href="#keyword-effectiveness">1. 직무 키워드 실효성 검증</a>
+      <a href="#keyword-summary">2. 키워드 유지/제외 요약</a>
+      <a href="#demand-overview">3. 수요집계 전체 요약</a>
+      <a href="#category-demand">4. 카테고리별 dedup·상시채용·경쟁강도</a>
+      <a href="#cross-category">5. 카테고리 간 중복 (알려진 한계)</a>
+      <a href="#channel-mix">6. 채널별 표본 구성비</a>
+      <a href="#source-constraints">7. 소스별 알려진 제약</a>
+    </div>
+  </div>
+
+  <main class="main">
+    <div class="doc-header">
+      <span class="eyebrow">PHASE B+C · 01_직무사전 / 02_수요집계</span>
+      <h1>직무 키워드 실효성 검증 및 수요 집계</h1>
+      <p class="desc">6개 직무 카테고리·21개 검색 키워드에 대해 원티드/점핏/잡코리아 3개 소스의 실측 수치를 대조하여 키워드 실효성을 판단하고, raw 수집 건수·카테고리 내부 dedup·카테고리 간 중복·채널 구성비·소스별 알려진 제약을 원본 문서 그대로 재현했습니다.</p>
+      <div class="meta-row">
+        <span class="meta-item"><b>조사 대상</b> 6개 카테고리 / 21개 키워드</span>
+        <span class="meta-item"><b>소스</b> 원티드 · 점핏 · 잡코리아</span>
+        <span class="meta-item"><b>조회일</b> 2026-07-29</span>
+        <span class="meta-item"><b>dedup 키 검증</b> round 6 재계산, ALL PASS</span>
+        <span class="meta-item"><b>지어낸 수치</b> 없음(원본 raw JSON 실측치만 사용)</span>
+      </div>
+    </div>
+
+    <div class="stat-grid">
+      <div class="stat-card">
+        <div class="label">전체 raw 수집</div>
+        <div class="value">573건</div>
+        <div class="sub">wanted 98 + jumpit 91 + jobkorea 384</div>
+      </div>
+      <div class="stat-card">
+        <div class="label">카테고리 내부 dedup 후</div>
+        <div class="value accent">507건</div>
+        <div class="sub">제거된 중복 66건</div>
+      </div>
+      <div class="stat-card">
+        <div class="label">채택 키워드</div>
+        <div class="value">17개</div>
+        <div class="sub">제외 4개 (21개 중)</div>
+      </div>
+      <div class="stat-card">
+        <div class="label">잡코리아 비중</div>
+        <div class="value gold">67.0%</div>
+        <div class="sub">전체 raw 573건 중 384건</div>
+      </div>
+      <div class="stat-card">
+        <div class="label">카테고리 간 중복 영향(잡코리아)</div>
+        <div class="value">180/384건</div>
+        <div class="sub">46.9% · 점핏은 17/91건(18.7%)</div>
+      </div>
+      <div class="stat-card">
+        <div class="label">조건부 주의 키워드</div>
+        <div class="value">2개</div>
+        <div class="sub">'ML 플랫폼' / 'ML Platform' 중복 신호 가능성</div>
+      </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <section class="block wide" id="keyword-effectiveness">
+      <h2><span class="num">1</span>직무 키워드 실효성 검증 (카테고리별)</h2>
+
+      <p>아래 모든 건수는 각 소스(원티드/점핏/잡코리아) API·검색결과 페이지에서 실측된 <code>totalCount</code> 값이며, 지어낸 수치는 없습니다. 점핏의 "무필터 폴백(662건)"과 잡코리아의 "검색어 무관 결과 다수 혼입" 건은 실제 키워드 수요로 보지 않고 실효성 판단 시 감점 근거로만 사용했습니다.</p>
+
+      <div class="callout accent">
+        <b>범례</b>
+        <ul class="kw-list">
+          <li><b>원티드/점핏/잡코리아 건수</b>: 각 소스가 반환한 <code>totalCount</code>(조회일 2026-07-29 기준)</li>
+          <li><b>⚠</b>: 해당 소스 수치를 신뢰할 수 없음(점핏 무필터 폴백 662건, 또는 잡코리아 검색어 무관 결과 다수 혼입)으로 원본 수집 요약에 명시된 건</li>
+          <li><b>실효성 판단</b>: 3개 소스 중 최소 1곳에서 신뢰 가능한 실질 신호(0건도 아니고 무관 결과도 아닌 건수)가 확인되면 "유지", 3개 소스 전부 0건이거나 신뢰 가능한 소스가 모두 무관/무효로 판정되면 "제외"</li>
+        </ul>
+      </div>
+
+      <h3 id="cat-llm-app">1. AI/LLM 애플리케이션 (llm_app)</h3>
+      <div class="table-wrap">
+        <table class="wrap-text">
+          <thead><tr><th>검색 키워드</th><th class="num">원티드</th><th>점핏</th><th>잡코리아</th><th>실효성 판단</th><th>근거</th></tr></thead>
+          <tbody>
+            <tr><td>AI 엔지니어</td><td class="num">47</td><td><span class="tabular">662</span> <span class="chip chip-warn">⚠ 무필터 폴백</span></td><td><span class="tabular">2,157</span> <span class="chip chip-warn">⚠ 기계설계/전장 등 무관 다수 혼입</span></td><td><span class="chip chip-pass">유지</span></td><td>원티드 47건이 정확 총건수(3페이지 조사, links.next=null)로 확인된 실질 신호. 점핏·잡코리아 수치는 신뢰 불가하므로 참고에서 제외</td></tr>
+            <tr><td>LLM 엔지니어</td><td class="num">1</td><td><span class="tabular">662</span> <span class="chip chip-warn">⚠ 무필터 폴백</span></td><td><span class="tabular">332</span> (무관 언급 없음)</td><td><span class="chip chip-pass">유지</span></td><td>잡코리아 332건이 별도 노이즈 플래그 없이 실질 신호로 확인됨. 원티드 1건도 정확 총건수</td></tr>
+            <tr><td>생성형AI</td><td class="num">0</td><td><span class="tabular">367</span> (company 매칭, 실질 필터링 확인)</td><td><span class="tabular">1,502</span> (일부만 명확 추출, 무관 언급 없음)</td><td><span class="chip chip-pass">유지</span></td><td>원티드는 0건이나 점핏·잡코리아 양쪽에서 실질 수요 확인</td></tr>
+            <tr><td>Applied AI</td><td class="num">8</td><td><span class="tabular">662</span> <span class="chip chip-warn">⚠ 무필터 폴백</span></td><td><span class="tabular">9</span> (부동산/마케팅 등 무관 다수 혼입)</td><td><span class="chip chip-pass">유지(제한적)</span></td><td>원티드 8건은 정확 총건수로 실질 신호이나 규모가 작고, 잡코리아는 노이즈 비중이 커 카테고리 대표 키워드로서 우선순위는 낮음</td></tr>
+            <tr><td>GenAI</td><td class="num">2</td><td><span class="tabular">105</span> (company 매칭, 실질 필터링 확인)</td><td><span class="tabular">39</span> (무관 언급 없음)</td><td><span class="chip chip-pass">유지</span></td><td>3개 소스 모두 신뢰 가능한 실질 건수 확인</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 id="cat-mlops">2. MLOps/LLMOps (mlops)</h3>
+      <div class="table-wrap">
+        <table class="wrap-text">
+          <thead><tr><th>검색 키워드</th><th class="num">원티드</th><th>점핏</th><th>잡코리아</th><th>실효성 판단</th><th>근거</th></tr></thead>
+          <tbody>
+            <tr><td>MLOps</td><td class="num">24</td><td><span class="tabular">30</span> (company 매칭, 실질 필터링 확인)</td><td><span class="tabular">308</span> (무관 언급 없음)</td><td><span class="chip chip-pass">유지</span></td><td>3개 소스 모두 신뢰 가능한 실질 신호</td></tr>
+            <tr><td>ML 플랫폼</td><td class="num">0</td><td><span class="tabular">662</span> <span class="chip chip-warn">⚠ 무필터 폴백</span></td><td><span class="tabular">1,789</span> (무관 언급 없음이나 'ML Platform'과 totalCount·상위목록 완전 동일 → 중복 신호 가능성)</td><td><span class="chip chip-pass">유지(주의)</span></td><td>원티드는 0건, 점핏은 무효이나 잡코리아 1,789건 자체는 무관 결과 플래그가 없어 실질 신호로 봄. 다만 'ML Platform'과의 중복 여부를 감안해 별도 집계 시 합산 주의 필요</td></tr>
+            <tr><td>AI 인프라</td><td class="num">1</td><td><span class="tabular">662</span> <span class="chip chip-warn">⚠ 무필터 폴백</span></td><td><span class="tabular">1,180</span> <span class="chip chip-warn">⚠ MD/마케팅 등 무관 다수 혼입</span></td><td><span class="chip chip-fail">제외</span></td><td>신뢰 가능한 소스 전부 사실상 유의미한 신호 없음(원티드 1건은 극소, 잡코리아는 노이즈 지배적, 점핏은 무효)</td></tr>
+            <tr><td>ML Platform</td><td class="num">3</td><td><span class="tabular">662</span> <span class="chip chip-warn">⚠ 무필터 폴백</span></td><td><span class="tabular">1,789</span> (무관 언급 없음이나 'ML 플랫폼'과 중복 신호 가능성)</td><td><span class="chip chip-pass">유지(주의)</span></td><td>원티드 3건 정확 총건수 + 잡코리아 1,789건이 실질 신호. 'ML 플랫폼'과 중복 집계 우려로 병합 검토 필요</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 id="cat-ai-backend">3. AI 백엔드/서빙 (ai_backend)</h3>
+      <div class="table-wrap">
+        <table class="wrap-text">
+          <thead><tr><th>검색 키워드</th><th class="num">원티드</th><th>점핏</th><th>잡코리아</th><th>실효성 판단</th><th>근거</th></tr></thead>
+          <tbody>
+            <tr><td>AI 서빙</td><td class="num">0</td><td><span class="tabular">662</span> <span class="chip chip-warn">⚠ 무필터 폴백</span></td><td><span class="tabular">185</span> (무관 언급 없음)</td><td><span class="chip chip-pass">유지</span></td><td>잡코리아 185건이 노이즈 플래그 없이 실질 신호로 확인됨</td></tr>
+            <tr><td>추론 최적화</td><td class="num">1</td><td><span class="tabular">662</span> <span class="chip chip-warn">⚠ 무필터 폴백</span></td><td><span class="tabular">150</span> (무관 언급 없음)</td><td><span class="chip chip-pass">유지</span></td><td>원티드 1건(정확), 잡코리아 150건 모두 실질 신호</td></tr>
+            <tr><td>Inference</td><td class="num">4</td><td><span class="tabular">15</span> (stack 매칭, 실질 필터링 확인)</td><td><span class="tabular">48</span> (무관 언급 없음)</td><td><span class="chip chip-pass">유지</span></td><td>3개 소스 모두 신뢰 가능한 실질 신호</td></tr>
+            <tr><td>vLLM</td><td class="num">1</td><td><span class="tabular">10</span> (company 매칭, 실질 필터링 확인)</td><td><span class="tabular">59</span> (무관 언급 없음)</td><td><span class="chip chip-pass">유지</span></td><td>3개 소스 모두 신뢰 가능한 실질 신호</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 id="cat-ml-eng">4. ML Engineer(모델링) (ml_eng)</h3>
+      <div class="table-wrap">
+        <table class="wrap-text">
+          <thead><tr><th>검색 키워드</th><th class="num">원티드</th><th>점핏</th><th>잡코리아</th><th>실효성 판단</th><th>근거</th></tr></thead>
+          <tbody>
+            <tr><td>머신러닝 엔지니어</td><td class="num">14</td><td><span class="tabular">662</span> <span class="chip chip-warn">⚠ 무필터 폴백</span></td><td><span class="tabular">967</span> (무관 언급 없음)</td><td><span class="chip chip-pass">유지</span></td><td>원티드·잡코리아 모두 신뢰 가능한 실질 신호(각 정확 총건수/무관 플래그 없음)</td></tr>
+            <tr><td>ML Engineer</td><td class="num">28</td><td><span class="tabular">662</span> <span class="chip chip-warn">⚠ 무필터 폴백</span></td><td><span class="tabular">2,101</span> (무관 언급 없음)</td><td><span class="chip chip-pass">유지</span></td><td>원티드 28건 정확 총건수 + 잡코리아 2,101건 실질 신호로 카테고리 내 최대 규모</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 id="cat-search-rec">5. 검색/추천 (search_rec)</h3>
+      <div class="table-wrap">
+        <table class="wrap-text">
+          <thead><tr><th>검색 키워드</th><th class="num">원티드</th><th>점핏</th><th>잡코리아</th><th>실효성 판단</th><th>근거</th></tr></thead>
+          <tbody>
+            <tr><td>검색 엔지니어</td><td class="num">1</td><td><span class="tabular">662</span> <span class="chip chip-warn">⚠ 무필터 폴백</span></td><td><span class="tabular">152</span> (무관 언급 없음)</td><td><span class="chip chip-pass">유지</span></td><td>원티드 1건(정확), 잡코리아 152건 실질 신호</td></tr>
+            <tr><td>추천 시스템</td><td class="num">2</td><td><span class="tabular">662</span> <span class="chip chip-warn">⚠ 무필터 폴백</span></td><td><span class="tabular">1,191</span> (무관 언급 없음)</td><td><span class="chip chip-pass">유지</span></td><td>원티드 2건(정확), 잡코리아 1,191건 실질 신호로 카테고리 대표 키워드</td></tr>
+            <tr><td>RecSys</td><td class="num">0</td><td><span class="tabular">2</span> (company 매칭이나 표본 극소)</td><td><span class="tabular">2</span> (관련성 낮음 명시: Data Scientist 공고 2건뿐)</td><td><span class="chip chip-fail">제외</span></td><td>3개 소스 모두 사실상 유의미한 신호 없음(0건, 표본 2건, 관련성 낮음 명시)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 id="cat-ondevice">6. 온디바이스 AI (ondevice)</h3>
+      <div class="table-wrap">
+        <table class="wrap-text">
+          <thead><tr><th>검색 키워드</th><th class="num">원티드</th><th>점핏</th><th>잡코리아</th><th>실효성 판단</th><th>근거</th></tr></thead>
+          <tbody>
+            <tr><td>온디바이스 AI</td><td class="num">0</td><td><span class="tabular">662</span> <span class="chip chip-warn">⚠ 무필터 폴백</span></td><td><span class="tabular">51</span> (무관 언급 없음)</td><td><span class="chip chip-pass">유지</span></td><td>잡코리아 51건이 노이즈 플래그 없이 실질 신호로 확인됨</td></tr>
+            <tr><td>엣지 AI</td><td class="num">0</td><td><span class="tabular">662</span> <span class="chip chip-warn">⚠ 무필터 폴백</span></td><td><span class="tabular">96</span> <span class="chip chip-warn">⚠ MD/마케팅 등 무관 다수 혼입</span></td><td><span class="chip chip-fail">제외</span></td><td>원티드 0건, 점핏 무효, 잡코리아는 노이즈가 다수로 명시되어 신뢰 가능한 실질 신호 없음</td></tr>
+            <tr><td>On-device</td><td class="num">0</td><td><span class="tabular">472</span> (company 매칭이나 정밀도 불확실 명시)</td><td><span class="tabular">74</span> <span class="chip chip-warn">⚠ 제약/의료기기 영업 등 무관 다수 혼입</span></td><td><span class="chip chip-fail">제외</span></td><td>원티드 0건, 점핏은 정밀도 불확실로 신뢰 낮음, 잡코리아는 노이즈 지배적 → 신뢰 가능한 실질 신호 없음</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <section class="block" id="keyword-summary">
+      <h2><span class="num">2</span>키워드 유지/제외 요약</h2>
+
+      <h3>제외(4개)</h3>
+      <ul class="kw-list">
+        <li><span class="chip chip-fail">제외</span> <b>AI 인프라</b> (mlops): 원티드 1건 극소 + 잡코리아 노이즈 지배(MD/마케팅) + 점핏 무효</li>
+        <li><span class="chip chip-fail">제외</span> <b>RecSys</b> (search_rec): 원티드 0건 + 점핏·잡코리아 표본 극소(2건)이며 관련성 낮음 명시</li>
+        <li><span class="chip chip-fail">제외</span> <b>엣지 AI</b> (ondevice): 원티드 0건 + 잡코리아 노이즈 다수(MD/마케팅) + 점핏 무효</li>
+        <li><span class="chip chip-fail">제외</span> <b>On-device</b> (ondevice): 원티드 0건 + 점핏 정밀도 불확실 + 잡코리아 노이즈 다수(제약/의료기기 영업)</li>
+      </ul>
+
+      <h3>유지(17개, 이 중 2개는 조건부 주의)</h3>
+      <ul class="kw-list">
+        <li><span class="chip chip-pass">유지</span> llm_app 5개 전부 유지(단, <b>Applied AI</b>는 표본이 작아 제한적 유지)</li>
+        <li><span class="chip chip-pass">유지</span> mlops 4개 중 3개 유지(<b>MLOps</b>, <b>ML 플랫폼</b>·<b>ML Platform</b>은 상호 중복 신호 가능성 있어 주의 표기 후 유지), <b>AI 인프라</b> 제외</li>
+        <li><span class="chip chip-pass">유지</span> ai_backend 4개 전부 유지</li>
+        <li><span class="chip chip-pass">유지</span> ml_eng 2개 전부 유지</li>
+        <li><span class="chip chip-pass">유지</span> search_rec 2개 유지(<b>검색 엔지니어</b>, <b>추천 시스템</b>), <b>RecSys</b> 제외</li>
+        <li><span class="chip chip-pass">유지</span> ondevice 1개만 유지(<b>온디바이스 AI</b>), 나머지 2개 제외</li>
+      </ul>
+      <p class="cite">출처: 01_직무사전.md, 조회일 2026-07-29</p>
+    </section>
+
+    <!-- ============================================================ -->
+    <section class="block wide" id="demand-overview">
+      <h2><span class="num">3</span>수요집계 전체 요약</h2>
+
+      <p>아래 수치는 원티드/점핏/잡코리아 3개 소스의 raw JSON 파일에 실제로 저장된 항목 배열(원티드 <code>data[]</code>, 점핏 <code>result.positions[]</code>, 잡코리아 <code>items[]</code>)의 길이를 카테고리별로 합산·중복제거(dedup)한 결과입니다. 검색 키워드별 <code>totalCount</code>(01_직무사전.md 참조)와는 별개 지표이며, 여기서는 실제로 raw 파일에 수집·저장된 공고 건수를 다룹니다.</p>
+
+      <div class="callout">
+        <b>집계 방법론(재검증 후 명시, 2차 수정)</b>
+        <p style="margin-top:8px;">(1) 원티드·잡코리아는 21개 키워드 파일 전부의 항목 배열을 그대로 합산했습니다(두 소스는 폴백 오염 문제가 없음). (2) 점핏은 21개 키워드 파일 중 01_직무사전.md·<code>agents/W1_jumpit.md</code>에 기록된 "무필터 폴백(662건)" 14개 키워드 파일은 전량 raw 집계에서 제외했습니다 — 이 14개 파일의 <code>positions</code>는 키워드와 무관한 "사이트 전체 최신순 목록"이 그대로 담겨 있어 해당 키워드의 실제 수요가 아니기 때문입니다(01_직무사전.md 4절 참조). 실질 필터링이 확인된 나머지 7개 키워드 파일(생성형AI, GenAI, MLOps, Inference, vLLM, RecSys, On-device)의 <code>positions</code>만 raw 집계에 포함했습니다. (3) <b>카테고리 내부 dedup 키(2차 수정)</b>: 원티드는 <code>id</code>, 점핏은 <code>id</code>, 잡코리아는 <code>giNo</code>(공고고유번호) 필드를 각 소스별 고유키로 사용해 카테고리 내부(동일 카테고리에 속한 여러 키워드 파일 간) 중복을 제거했습니다. <b>이전 버전은 "회사명+공고 제목 완전일치"를 dedup 키로 사용했으나, 잡코리아는 WebFetch(HTML→텍스트 추출) 특성상 동일 <code>giNo</code> 공고라도 검색 키워드 파일마다 제목 텍스트가 미세하게 달라(예: '채용' 접미어 유무, 공백 차이) 완전일치 방식이 실제 중복의 상당수를 놓치는 것으로 확인되어 폐기했습니다.</b> <code>giNo</code> 기준으로 재대조한 결과 잡코리아만 놓고도 카테고리 내부 중복이 384건 중 62건(company+title 방식이 잡아낸 25건의 약 2.5배)으로 드러났고, 점핏도 신뢰 가능 7개 키워드 파일 사이에서 동일 <code>id</code>(=동일 공고)가 두 파일에 걸쳐 중복 등장하는 사례(예: llm_app의 <code>생성형AI</code>·<code>GenAI</code> 두 파일에 4건 중복)가 있어 <code>id</code> 기준으로 함께 재계산했습니다. 원티드는 <code>id</code> 기준 중복이 0건으로, 기존 방식과 결과가 동일함을 확인했습니다. (4) <b>카테고리 간(cross-category) dedup은 수행하지 않았습니다</b> — 이는 알려진 한계이며 5절에 근거와 함께 별도 명시합니다.</p>
+        <p style="margin-top:8px;">이 방법론은 jq/python으로 raw JSON 전수 카운트하여 재현 가능하며, 아래 모든 수치는 이 재계산 결과로 교체되었습니다(이전 버전의 raw 491건/점핏 9건, 그리고 그 다음 버전의 "회사명+제목 완전일치" dedup 결과인 dedup 544건/제거 29건 등은 위 방법론으로 재현되지 않거나 실제 중복을 과소 계상함이 확인되어 폐기함).</p>
+      </div>
+
+      <h3>3-1. 전체 요약</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>지표</th><th class="num">값</th></tr></thead>
+          <tbody>
+            <tr><td>전체 원본 수집 건수(raw)</td><td class="num">573건</td></tr>
+            <tr><td>중복제거 후 건수(dedup, 카테고리 내부 기준)</td><td class="num">507건</td></tr>
+            <tr><td>제거된 중복 건수</td><td class="num">66건</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="cite">출처: 원본 수집 데이터(wanted data[] + jumpit 신뢰 가능 7개 키워드 positions[] + jobkorea items[]), 조회일 2026-07-29</p>
+    </section>
+
+    <!-- ============================================================ -->
+    <section class="block wide" id="category-demand">
+      <h2><span class="num">4</span>카테고리별 dedup 전/후 건수, 상시채용 비율, 경쟁강도</h2>
+
+      <div class="table-wrap">
+        <table class="wrap-text">
+          <thead>
+            <tr>
+              <th>카테고리</th><th class="num">dedup 전(raw)</th><th>raw 소스별 내역<br><span class="note-inline">(wanted+jumpit+jobkorea)</span></th>
+              <th class="num">dedup 후</th><th class="num">제거된 중복</th><th>상시채용 비율*</th><th>경쟁강도(조회수 중앙값)**</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>AI/LLM 애플리케이션 (llm_app)</td><td class="num">145</td><td class="tabular">31+32+82</td><td class="num">139</td><td class="num">6</td><td class="tabular">33.3% (21/63)</td><td class="tabular">0회</td></tr>
+            <tr><td>MLOps/LLMOps (mlops)</td><td class="num">120</td><td class="tabular">24+16+80</td><td class="num">93</td><td class="num">27</td><td class="tabular">40.0% (16/40)</td><td class="tabular">14회</td></tr>
+            <tr><td>AI 백엔드/서빙 (ai_backend)</td><td class="num">111</td><td class="tabular">6+25+80</td><td class="num">100</td><td class="num">11</td><td class="tabular">19.4% (6/31)</td><td class="tabular">25회</td></tr>
+            <tr><td>ML Engineer(모델링) (ml_eng)</td><td class="num">74</td><td class="tabular">34+0+40</td><td class="num">62</td><td class="num">12</td><td class="tabular">94.1% (32/34)</td><td>데이터 없음(null)</td></tr>
+            <tr><td>검색/추천 (search_rec)</td><td class="num">47</td><td class="tabular">3+2+42</td><td class="num">38</td><td class="num">9</td><td class="tabular">60.0% (3/5)</td><td class="tabular">66회</td></tr>
+            <tr><td>온디바이스 AI (ondevice)</td><td class="num">76</td><td class="tabular">0+16+60</td><td class="num">75</td><td class="num">1</td><td class="tabular">0.0% (0/16)</td><td class="tabular">0회</td></tr>
+            <tr style="font-weight:700;"><td>합계</td><td class="num">573</td><td class="tabular">98+91+384</td><td class="num">507</td><td class="num">66</td><td>-</td><td>-</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="cite">출처: 원본 수집 데이터, 조회일 2026-07-29 (jq로 raw JSON 전수 카운트, 재현 가능)</p>
+
+      <p style="margin-top:14px;font-size:13.5px;color:var(--ink-faint);">* 상시채용 비율의 분모: 원티드 <code>due_time</code>(null=상시) 또는 점핏 <code>alwaysOpen</code> 필드가 존재하는 항목만 집계했습니다. <b>잡코리아 raw 항목(<code>items[]</code>)에는 상시채용 여부를 나타내는 필드가 전혀 없어 분모에서 제외</b>했습니다(지어내지 않음). 따라서 이 비율은 카테고리 전체 dedup 건수가 아니라 "원티드+점핏에서 확인 가능한 부분집합" 기준이며, 카테고리별 분모(63/40/31/34/5/16)가 서로 다른 점에 유의.</p>
+      <p style="font-size:13.5px;color:var(--ink-faint);">** 경쟁강도(조회수 중앙값)의 분모: 원티드는 API 응답에 <code>viewCount</code> 필드 자체가 없어 전 항목 null이고, 잡코리아 <code>items[]</code>도 조회수 관련 필드가 없습니다. 따라서 이 지표는 <b>점핏의 신뢰 가능 7개 키워드 파일(위 방법론 참조)의 <code>viewCount</code>만 집계한 것</b>이며, ml_eng 카테고리는 두 키워드(머신러닝 엔지니어, ML Engineer)가 모두 점핏 폴백 대상이라 신뢰 가능한 점핏 데이터 자체가 없어 유일하게 "데이터 없음(null)"입니다.</p>
+
+      <h3>해석 메모</h3>
+      <ul class="kw-list">
+        <li>상시채용 비율이 가장 높은 카테고리는 ML Engineer(모델링) 94.1%(단, 분모 34건은 원티드+점핏 부분집합)이며, 온디바이스 AI는 0.0%(분모 16건)로 상시채용 형태가 전혀 확인되지 않음. 다만 두 값 모두 잡코리아를 제외한 부분집합 기준이므로 카테고리 전체(dedup 후 62건/75건)를 대표하지 않을 수 있음에 유의.</li>
+        <li>mlops는 raw 120건 중 27건(약 22.5%)이 중복 제거되어 6개 카테고리 중 (카테고리 내부 기준) 중복 비율이 가장 높음. 이는 01_직무사전.md에서 지적한 'ML 플랫폼'과 'ML Platform' 키워드 간 중복 신호 가능성과 일치하는 정황이며, 잡코리아 <code>giNo</code> 기준 재검증에서도 mlops의 잡코리아 raw 80건 중 고유 giNo가 53건뿐(중복 27건, 33.8%)으로 확인되어 mlops의 높은 중복률 대부분이 잡코리아에서 기인함이 정량적으로 드러남.</li>
+        <li>경쟁강도(조회수 중앙값)는 llm_app 0회, ai_backend 25회, mlops 14회, search_rec 66회, ondevice 0회로 산출되었고, ml_eng만 데이터 없음(null)임. <b>이전 버전에서 ai_backend/mlops/search_rec을 "조회수 필드 자체가 없음"을 이유로 null 처리한 것은 잘못이었음</b> — 실제로는 점핏 raw 파일에 <code>viewCount</code> 값이 존재했으며 위 표의 값으로 정정함. 이 지표는 각 카테고리 dedup 건수 전체가 아니라 점핏 신뢰 가능 서브셋만 반영하므로 경쟁강도의 절대 비교보다는 참고 지표로만 사용할 것.</li>
+      </ul>
+    </section>
+
+    <!-- ============================================================ -->
+    <section class="block wide" id="cross-category">
+      <h2><span class="num">5</span>알려진 한계: 카테고리 간(cross-category) 중복 (점핏 및 잡코리아)</h2>
+
+      <div class="callout warn">
+        위 4절 표의 raw/dedup 수치는 <b>카테고리 내부 dedup만</b> 적용했으며, 점핏·잡코리아 모두 카테고리 간 중복은 제거하지 않았습니다. 아래는 그 영향 규모를 실측 근거와 함께 명시한 것입니다.
+      </div>
+
+      <h3>(A) 점핏 (신뢰 가능 7개 키워드 파일, raw 91건)</h3>
+      <p>점핏의 신뢰 가능 7개 키워드 파일(총 raw 91건, 고유 position id 기준 68건)을 서로 대조한 결과, <b>17개의 고유 position id가 2개 이상 카테고리에서 동시에 raw 집계에 포함</b>되어 있음을 확인했습니다(id·company·title 완전 일치로 검증, <code>comm -12</code> 전수 대조). 즉 68개 고유 id가 카테고리에 87회 걸쳐 등장하여, 단순 1id-1카테고리라면 68회여야 할 것이 19회 초과 계상되었습니다. 확인된 사례(일부):</p>
+      <ul class="kw-list">
+        <li>id 54554228(빅웨이브로보틱스, "휴머노이드 엔지니어(석사 이상)"): llm_app(GenAI 파일)과 ai_backend(Inference 파일) 양쪽에 등장</li>
+        <li>id 54573134(리더스시스템즈, "NVIDIA Embedded GPU(Jetson) 엔지니어 채용"): llm_app과 ai_backend 양쪽에 등장</li>
+        <li>id 54575941, 54576008(씨어스테크놀로지 "Data Engineer"/"MLOps Engineer" 공고): llm_app·mlops·ondevice 3개 카테고리에 걸쳐 등장</li>
+      </ul>
+      <p>원인은 점핏 <code>keyword</code> 파라미터가 회사명/기술스택 필드 매칭 방식으로 동작하여(agents/W1_jumpit.md 참조), 동일 회사·동일 공고가 서로 다른 카테고리 키워드(예: GenAI, MLOps, On-device)에 우연히 매칭되기 때문으로 추정됩니다. 이 4개 카테고리(llm_app·mlops·ai_backend·ondevice) raw 합계(145+120+111+76=452) 대비 약 3.8%(17/452)로 추정됩니다.</p>
+
+      <h3>(B) 잡코리아 (21개 키워드 파일 전부, raw 384건) — 점핏보다 훨씬 큰 영향, 이번 재검증에서 신규 확인</h3>
+      <p>잡코리아 21개 키워드 파일 전부(6개 카테고리 전체)를 공고고유번호 <code>giNo</code> 기준으로 전수 교차 대조한 결과, <b>384건의 raw 행 중 고유 <code>giNo</code>는 248건뿐이며, 이 중 54개 고유 공고(고유 giNo의 21.8%)가 2개 이상 카테고리에 동시 집계</b>되어 있음을 확인했습니다(jq/python으로 giNo 완전 일치 대조, 재현 가능). 이는 384건의 raw 행 중 <b>180건(46.9%)</b>이 카테고리 간 중복의 영향을 받았다는 의미로, 점핏(91건 중 17건, 약 18.7%)보다 영향 규모가 크고, 잡코리아가 전체 raw의 67.0%를 차지하는 최대 소스라는 점에서 6개 카테고리 집계 전체에 미치는 영향도 점핏보다 훨씬 큽니다.</p>
+      <p>중복 분포: 2개 카테고리에 걸친 giNo 41개, 3개 카테고리 6개, 4개 카테고리 7개. 확인된 사례(일부):</p>
+      <ul class="kw-list">
+        <li>giNo 49668156(㈜에이치시스템즈, "Graph RAG 플랫폼 구축 전문가 채용"): llm_app·ml_eng·mlops·search_rec 4개 카테고리에 동시 등장</li>
+        <li>giNo 49454760(㈜카카오, "Machine Learning Engineer (Search)"): ai_backend·ml_eng·mlops·search_rec 4개 카테고리에 동시 등장</li>
+        <li>giNo 49585294(지에스에프솔루션, "AI/ML·LLM 엔지니어 채용"): ai_backend·llm_app·ml_eng·mlops 4개 카테고리에 동시 등장</li>
+      </ul>
+
+      <h4>카테고리별 영향(해당 카테고리 raw 행 중 카테고리 간 중복 giNo에 속한 행의 비율)</h4>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>카테고리</th><th class="num">영향 받은 행 / raw 행</th><th class="num">비율</th></tr></thead>
+          <tbody>
+            <tr><td>ml_eng</td><td class="num">34/40</td><td class="num">85.0%</td></tr>
+            <tr><td>mlops</td><td class="num">61/80</td><td class="num">76.2%</td></tr>
+            <tr><td>search_rec</td><td class="num">21/42</td><td class="num">50.0%</td></tr>
+            <tr><td>ai_backend</td><td class="num">31/80</td><td class="num">38.8%</td></tr>
+            <tr><td>llm_app</td><td class="num">24/82</td><td class="num">29.3%</td></tr>
+            <tr><td>ondevice</td><td class="num">9/60</td><td class="num">15.0%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>원인은 잡코리아 검색이 키워드 전문검색이 아니라 낮은 정밀도의 텍스트 매칭으로 동작하여, 다양한 AI/ML 관련 키워드(예: "머신러닝 엔지니어", "MLOps", "추천 시스템", "AI 서빙")가 동일한 종합 채용공고(예: "AI/ML/LLM 엔지니어 채용" 등 여러 직무를 한 공고에 포괄하는 채용글)에 동시 매칭되기 때문으로 추정됩니다.</p>
+
+      <h3>(C) 종합</h3>
+      <p>위 4절 표의 raw/dedup 수치는 카테고리 내부 dedup만 적용했으며, 점핏·잡코리아 모두 이 카테고리 간 중복은 제거하지 않았습니다. 특히 mlops·ml_eng·search_rec 카테고리는 잡코리아 카테고리 간 중복의 영향이 커서(76.2%/85.0%/50.0%), 이 카테고리들의 raw/dedup 건수는 실제 고유 채용공고 수보다 상당히 과대 계상되어 있을 가능성이 높습니다. 정확한 영향도는 6개 카테고리 전체에 대한 카테고리 간 dedup을 별도로 수행해야 확정 가능하며, 본 문서는 이를 추정치로 대체하지 않고 위와 같이 실측 근거(giNo/id 완전 일치 대조)와 함께 한계로 명시합니다.</p>
+    </section>
+
+    <!-- ============================================================ -->
+    <section class="block" id="channel-mix">
+      <h2><span class="num">6</span>채널별(원티드/점핏/잡코리아) 표본 구성비</h2>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>채널</th><th class="num">수집 건수</th><th class="num">구성비</th></tr></thead>
+          <tbody>
+            <tr><td>원티드(wanted)</td><td class="num">98</td><td class="num">17.1%</td></tr>
+            <tr><td>점핏(jumpit)</td><td class="num">91</td><td class="num">15.9%</td></tr>
+            <tr><td>잡코리아(jobkorea)</td><td class="num">384</td><td class="num">67.0%</td></tr>
+            <tr style="font-weight:700;"><td>합계</td><td class="num">573</td><td class="num">100%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="cite">출처: 원본 수집 데이터, 조회일 2026-07-29 (원티드 21개 키워드 data[] 전량, 점핏 신뢰 가능 7개 키워드 positions[], 잡코리아 21개 키워드 items[] 전량 합산)</p>
+
+      <h3>방법론 및 주의사항</h3>
+      <ul class="kw-list">
+        <li>점핏 91건은 21개 키워드 중 "무필터 폴백"이 아닌 7개 키워드 파일만 합산한 값입니다. 폴백 14개 파일까지 전부 합산하면 315건이 되지만, 그 항목들은 키워드와 무관한 사이트 전체 최신 공고이므로 "점핏에서의 실제 수요 표본"으로 볼 수 없어 제외했습니다(01_직무사전.md 4절 참조). 이전 버전에 기재되었던 "9건(1.8%)"은 어떤 방식으로도 raw 데이터에서 재현되지 않아 위 값(91건)으로 정정함.</li>
+        <li>위 구성비는 전체 raw 수집 건수(573건) 기준의 전체 합계 수치이며, 원본 수집 데이터에 카테고리별 채널 구성 분해는 제공되지 않아 카테고리별 채널 비율은 별도로 산출할 수 없음(지어내지 않음. 단, 4절 표의 "raw 소스별 내역" 열에서 카테고리별 wanted+jumpit+jobkorea 절대 건수는 확인 가능).</li>
+        <li><b>편향 관련 유의사항</b>: 잡코리아가 전체 raw의 67.0%를 차지해 카테고리별 raw/dedup 수치가 사실상 잡코리아 검색결과에 크게 좌우됨. 그런데 7절에 기재했듯 잡코리아는 검색 정밀도가 낮아 기계설계·마케팅·의료기기영업 등 무관 공고가 다수 혼입되므로(예: llm_app의 "AI 엔지니어" 키워드 jobkorea 20건 중 다수가 무관 공고), 잡코리아 비중이 큰 카테고리(llm_app, mlops 등)일수록 raw/dedup 건수가 실제 AI/LLM 수요보다 부풀려져 있을 가능성이 원티드·점핏 비중이 큰 카테고리보다 상대적으로 큼. 다만 원본 데이터에 채용 기업의 업종·규모(스타트업/대기업 등) 필드가 없어 채널별 기업 유형 편중을 정량적으로 분석할 근거는 없으며, 이를 추정치로 채워 넣지 않음(지어내지 않음).</li>
+      </ul>
+    </section>
+
+    <!-- ============================================================ -->
+    <section class="block" id="source-constraints">
+      <h2><span class="num">7</span>소스별 알려진 제약(수집 실패·차단·데이터 품질 사유)</h2>
+
+      <h3>원티드(wanted)</h3>
+      <ul class="kw-list">
+        <li>목록 API 응답에 <code>salary</code>(연봉) 필드 자체가 없어 연봉 데이터 수집 불가. <code>reward</code>는 합격보상금이라 연봉으로 취급하지 않음.</li>
+        <li><code>annualFrom/annualTo</code>는 실제로는 요구 경력연차 범위(예: 5~10년)이며 연봉이 아님(연봉으로 오인 방지 필요).</li>
+        <li><code>viewCount</code> 필드가 API에 없어 전 항목 null 처리됨(4절 경쟁강도 지표를 점핏 데이터로만 산출한 이유 중 하나).</li>
+        <li><code>keywordCounts.totalCount</code>는 최대 3페이지(60건)까지 실측 페이지네이션한 값으로, 모든 키워드가 60건 이내에서 <code>links.next=null</code>에 도달해 "정확한 총건수"로 확인됨(추정치 아님). 단, raw JSON 파일 자체에는 1페이지(최대 20건)만 저장되어 있어, 4절의 "raw 건수"는 이 totalCount보다 작을 수 있음(예: "AI 엔지니어" totalCount=47이지만 raw 파일 저장 항목은 20건).</li>
+        <li>로그인/캡차로 차단된 URL 없음(트랙B 이관 대상 0건).</li>
+      </ul>
+
+      <h3>점핏(jumpit)</h3>
+      <ul class="kw-list">
+        <li><b>중대 이슈</b>: <code>keyword</code> 파라미터가 다중 단어(특히 한글 2단어) 키워드에 대해 전문검색이 아니라 회사명/기술스택/카테고리 필드 매칭 방식으로 동작하며, 매칭 실패 시 0건이 아니라 사이트 전체 미필터 목록(조사시점 662건)을 그대로 반환하는 폴백이 발생함. 무키워드 호출과 <code>positions</code> id 리스트를 완전 대조하여 검증됨(2026-07-29).</li>
+        <li>21개 키워드 중 14개가 이 폴백(662건)에 해당하여 실제 수요를 반영하지 않음(01_직무사전.md에 ⚠ 표기). <b>4절·6절의 raw/dedup·채널 집계에서는 이 14개 파일을 전량 제외했습니다.</b></li>
+        <li>실질 필터링이 확인된 7개 키워드(생성형AI, GenAI, MLOps, Inference, vLLM, RecSys, On-device)도 <code>keywordType</code>이 대부분 <code>company</code>(회사명) 매칭이라 직무 키워드로서의 정밀도는 낮을 수 있음. 실제로 raw 항목을 직접 확인한 결과(예: <code>GenAI</code> 키워드 파일의 상위 항목이 "제어팀 FW개발", "악성코드 분석가" 등 AI/LLM과 무관한 공고 다수 포함) 이 7개 키워드도 완전히 정밀한 필터는 아님이 확인됨 — "무필터 폴백"보다는 낫지만 여전히 노이즈가 섞여 있으므로 4절 수치도 상한선에 가까울 수 있음.</li>
+        <li>이 7개 키워드 파일들 사이에서도 <b>카테고리 간 중복(cross-category duplication)</b>이 다수 확인됨(17개 고유 position id가 2개 이상 카테고리에 동시 등장). 자세한 내용과 사례는 5절 참조.</li>
+        <li>대안 파라미터명(query, q, keywords, search, title, jobName, positionName)은 모두 무시되어 <code>keyword</code>가 유일하게 작동하는 파라미터임을 확인함.</li>
+        <li>로그인/캡차로 막힌 요청 없음(트랙B 이관 0건).</li>
+      </ul>
+
+      <h3>잡코리아(jobkorea)</h3>
+      <ul class="kw-list">
+        <li>공개 JSON API가 없어 WebFetch(HTML 검색결과 페이지 → 텍스트 추출) 방식으로 수집함.</li>
+        <li>21개 키워드(6개 카테고리 전부) 로그인/캡차 없이 조회 성공(트랙B 이관 대상 0건).</li>
+        <li>검색엔진의 낮은 정밀도로 다수 키워드(AI 엔지니어, AI 인프라, 엣지 AI, On-device, Applied AI 등)에서 기계설계/마케팅/의료기기영업 등 직무 무관 공고가 totalCount와 상위 목록에 다수 혼입됨. <code>items[]</code>에는 상시채용 여부·조회수 필드가 없어 4절의 상시채용 비율·경쟁강도 지표 분모에서 잡코리아는 제외됨.</li>
+        <li><code>ML 플랫폼</code>과 <code>ML Platform</code>은 totalCount(1,789건)와 상위 20개 결과가 사실상 동일하여 중복 신호일 가능성이 있음(4절 mlops 카테고리 내부 dedup에서 일부 반영됨).</li>
+        <li><code>생성형AI</code> 키워드는 WebFetch 처리 모델이 20건 중 13건까지만 명확히 구분·추출하여, 나머지 7건은 허위 기재하지 않고 누락 처리함(raw 파일 <code>items[]</code> 길이 13건).</li>
+        <li><code>RecSys</code>는 총 2건만 검색되었고 관련성도 낮아 표본이 매우 작음.</li>
+        <li>모든 키워드에서 1페이지 상단에 "총 N건" 텍스트가 확인되어 추가 페이지네이션(2·3페이지) 수집은 수행하지 않음(raw 파일도 1페이지 항목만 보유).</li>
+        <li>21개 키워드 파일 전부를 <code>giNo</code>(공고고유번호) 기준으로 대조한 결과, <b>카테고리 간(cross-category) 중복</b>이 광범위하게 확인됨(384건 중 고유 giNo 248건, 이 중 54개(21.8%)가 2개 이상 카테고리에 동시 집계되어 384건 중 180건(46.9%)에 영향, 특히 ml_eng 85.0%·mlops 76.2%). 점핏보다 영향 규모가 크며, 자세한 근거와 카테고리별 수치는 5절 참조.</li>
+      </ul>
+      <p class="cite">출처: 원본 수집 데이터, 조회일 2026-07-29</p>
+    </section>
+
+    <footer class="doc-footer">
+      <span>출처: 01_직무사전.md, 02_수요집계.md · 조회일 2026-07-29</span>
+      <span>CAREER INTEL · 국내 AI/LLM 개발자 이직 조사</span>
+    </footer>
+  </main>
+</div>
+</body>
+</html>
