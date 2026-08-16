@@ -7,3 +7,6 @@
 [submodule ".claude/skills/browser-mcp-access"]
 	path = .claude/skills/browser-mcp-access
 	url = https://github.com/ezreal12/browser-mcp-access.git
+[submodule ".claude/skills/career-portfolio-finder"]
+	path = .claude/skills/career-portfolio-finder
+	url = https://github.com/ezreal12/career-portfolio-finder.git
