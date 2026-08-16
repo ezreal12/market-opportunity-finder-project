@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "jq -r \".tool_input.file_path // empty\" | { read -r fp; bn=$(basename \"$fp\" 2>/dev/null); case \"$fp\" in *market-research/*) case \"$bn\" in stage[0-5]-*|killzone-*|axis-*-search*) case \"$bn\" in *-draft.md|verify-*|*-synthesis.md) echo \"{\\\"hookSpecificOutput\\\":{\\\"hookEventName\\\":\\\"PreToolUse\\\",\\\"permissionDecision\\\":\\\"allow\\\"}}\" ;; *) echo \"{\\\"hookSpecificOutput\\\":{\\\"hookEventName\\\":\\\"PreToolUse\\\",\\\"permissionDecision\\\":\\\"deny\\\",\\\"permissionDecisionReason\\\":\\\"career-portfolio-finder 파이프라인 산출물(stage0~5/killzone/axis-*-search)은 -draft.md 로만 먼저 작성해야 합니다(적대적 검증 전 확정 파일명 금지). 파일명 끝에 -draft를 붙여 다시 시도하세요. 검증 완료 후에는 verify- 에이전트가 확정 파일명으로 승격합니다.\\\"}}\" ;; esac ;; *) echo \"{\\\"hookSpecificOutput\\\":{\\\"hookEventName\\\":\\\"PreToolUse\\\",\\\"permissionDecision\\\":\\\"allow\\\"}}\" ;; esac ;; *) echo \"{\\\"hookSpecificOutput\\\":{\\\"hookEventName\\\":\\\"PreToolUse\\\",\\\"permissionDecision\\\":\\\"allow\\\"}}\" ;; esac; }",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

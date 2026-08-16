@@ -1,0 +1,232 @@
+id,path,title,depth,parentId,isHidden,productCount,handle
+5e6efa8b172a07b516607000,AI 스킬업,AI 스킬업,1,6220606c1cb1cf4841dbdf8e,False,190,development
+604f1c9756c3676f1ed0030e,디지털 드로잉,디지털 드로잉,1,605c3db737b977e02654405e,False,802,digital-drawing
+62206086d39299379ee5b839,프로그래밍,프로그래밍,1,6220606c1cb1cf4841dbdf8e,False,194,development
+604f1c9756c3676f1ed00304,드로잉,드로잉,1,605c3db737b977e02654405e,False,518,drawing
+62206086d39299379ee5b83a,데이터사이언스,데이터사이언스,1,6220606c1cb1cf4841dbdf8e,False,136,data-science
+604f1c9756c3676f1ed00317,공예,공예,1,605c3db737b977e02654405e,False,796,crafts
+62206086d39299379ee5b83b,제품 기획,제품 기획,1,6220606c1cb1cf4841dbdf8e,False,47,product-planning
+604f1c9756c3676f1ed0034f,요리 · 음료,요리 · 음료,1,605c3db737b977e02654405e,False,229,food-drinks
+62206086d39299379ee5b83c,비즈니스,비즈니스,1,6220606c1cb1cf4841dbdf8e,False,375,business
+604f1c9756c3676f1ed0035e,베이킹 · 디저트,베이킹 · 디저트,1,605c3db737b977e02654405e,False,164,baking-dessert
+62206086d39299379ee5b83d,생산성,생산성,1,6220606c1cb1cf4841dbdf8e,False,261,productivity
+604f1c9756c3676f1ed00365,음악,음악,1,605c3db737b977e02654405e,False,250,music
+62206086d39299379ee5b83e,마케팅,마케팅,1,6220606c1cb1cf4841dbdf8e,False,76,marketing
+604f1c9756c3676f1ed00373,운동,운동,1,605c3db737b977e02654405e,False,314,fitness
+62206086d39299379ee5b83f,디자인,디자인,1,6220606c1cb1cf4841dbdf8e,False,165,design
+604f1c9756c3676f1ed0037e,라이프스타일,라이프스타일,1,605c3db737b977e02654405e,False,613,lifestyle
+62206086d39299379ee5b840,영상/3D,영상/3D,1,6220606c1cb1cf4841dbdf8e,False,159,videography/3d
+604f1c9756c3676f1ed00389,사진 · 영상,사진 · 영상,1,605c3db737b977e02654405e,False,187,photography
+62206086d39299379ee5b841,영어,영어,1,6220606c1cb1cf4841dbdf8f,False,240,english
+604f1c9756c3676f1ed003b3,금융 · 재테크,금융 · 재테크,1,604f1c9756c3676f1ed003b2,False,460,finance
+62206086d39299379ee5b842,외국어 시험,외국어 시험,1,6220606c1cb1cf4841dbdf8f,False,84,proficiency-tests
+604f1c9756c3676f1ed003b7,창업 · 부업,창업 · 부업,1,604f1c9756c3676f1ed003b2,False,555,startup-freelance
+62206086d39299379ee5b843,제2 외국어,제2 외국어,1,6220606c1cb1cf4841dbdf8f,False,139,languages
+68bfbcc697e50bd33b6ef37f,어도비,어도비,1,,False,0,adobe
+68bfdf7897e50bd33b6ef381,평생교육이용권,평생교육이용권,1,,False,0,lifetime-learning
+68d4c0a66b41512f09cd6a14,무료 특강,무료 특강,1,,False,0,live-101
+604f1c9756c3676f1ed003c3,성공 마인드,성공 마인드,1,604f1c9756c3676f1ed003b2,False,49,success-mindset
+604f1c9756c3676f1ed003d6,아이 교육,아이 교육,1,605c3db737b977e026544061,False,352,k-12
+62fee7187e7da70bfa57950d,부모 교육,부모 교육,1,605c3db737b977e026544061,False,119,learning-for-parents
+6220895c9dede0214b0783bb,프로그래밍 > IT교양,IT교양,2,62206086d39299379ee5b839,False,15,it-education
+5e6efa8b172a07b516607001,AI 스킬업 > 생성형 AI 실전,생성형 AI 실전,2,5e6efa8b172a07b516607000,False,54,gai
+613070fa5b76158cac88344a,디지털 드로잉 > 일러스트,일러스트,2,604f1c9756c3676f1ed0030e,False,256,illustration
+6220895c9dede0214b0783bc,프로그래밍 > 프로그래밍언어,프로그래밍언어,2,62206086d39299379ee5b839,False,47,programming-languages
+62fee7187e7da70bfa57950f,부모 교육 > 육아,육아,2,62fee7187e7da70bfa57950d,False,40,parenting
+5e6efa8b172a07b516607002,AI 스킬업 > AI 수익화,AI 수익화,2,5e6efa8b172a07b516607000,False,12,aimonetization
+6114891dfe1ca7f7b31b4a23,디지털 드로잉 > 컨셉아트,컨셉아트,2,604f1c9756c3676f1ed0030e,False,35,concept-art
+6220895c9dede0214b0783bd,프로그래밍 > Web · 프론트엔드,Web · 프론트엔드,2,62206086d39299379ee5b839,False,50,web-front-end
+62fee7187e7da70bfa579510,부모 교육 > 학습,학습,2,62fee7187e7da70bfa57950d,False,79,teaching
+5e6efa8b172a07b516607003,AI 스킬업 > AI 비즈니스 생산성,AI 비즈니스 생산성,2,5e6efa8b172a07b516607000,False,71,aiproductivity
+613070fa5b76158cac88344b,디지털 드로잉 > 캐릭터 드로잉,캐릭터 드로잉,2,604f1c9756c3676f1ed0030e,False,213,character-drawing
+6220895c9dede0214b0783be,프로그래밍 > 백엔드,백엔드,2,62206086d39299379ee5b839,False,26,back-end
+5e6efa8b172a07b516607004,AI 스킬업 > AI 크리에이티브,AI 크리에이티브,2,5e6efa8b172a07b516607000,False,38,aicreativity
+613070fa5b76158cac88344c,디지털 드로잉 > 인물 드로잉,인물 드로잉,2,604f1c9756c3676f1ed0030e,False,64,figure-drawing
+6220895c9dede0214b0783bf,프로그래밍 > App,App,2,62206086d39299379ee5b839,False,21,apps
+5e6efa8b172a07b516607005,AI 스킬업 > AI 엔지니어링,AI 엔지니어링,2,5e6efa8b172a07b516607000,False,15,aiengineering
+613070fa5b76158cac88344d,디지털 드로잉 > 굿즈 · 이모티콘,굿즈 · 이모티콘,2,604f1c9756c3676f1ed0030e,False,83,merch﹒emoji
+6220895c9dede0214b0783c0,프로그래밍 > 게임,게임,2,62206086d39299379ee5b839,False,13,games
+613070fa5b76158cac88344e,디지털 드로잉 > 웹툰,웹툰,2,604f1c9756c3676f1ed0030e,False,44,webtoons
+6220895c9dede0214b0783c1,프로그래밍 > 보안 · 네트워크,보안 · 네트워크,2,62206086d39299379ee5b839,False,13,security-network
+613070fa5b76158cac88344f,디지털 드로잉 > 캘리그라피,캘리그라피,2,604f1c9756c3676f1ed0030e,False,26,calligraphy
+6220895c9dede0214b0783c2,프로그래밍 > 시스템 · DevOps,시스템 · DevOps,2,62206086d39299379ee5b839,False,9,system-devops
+613070fa5b76158cac883450,디지털 드로잉 > 더 새로운 디지털 드로잉,더 새로운 디지털 드로잉,2,604f1c9756c3676f1ed0030e,False,81,new-digita-drawings
+6220895c9dede0214b0783c3,데이터사이언스 > 데이터분석,데이터분석,2,62206086d39299379ee5b83a,False,95,data-analysis
+604f1c9756c3676f1ed00305,드로잉 > 펜 · 연필,펜 · 연필,2,604f1c9756c3676f1ed00304,False,104,pens-pencils
+604f1c9756c3676f1ed00306,드로잉 > 마카,마카,2,604f1c9756c3676f1ed00304,False,30,alcohol-markers
+6220895c9dede0214b0783c5,데이터사이언스 > 인공지능,인공지능,2,62206086d39299379ee5b83a,False,11,artificial-intelligence-ai
+604f1c9756c3676f1ed00307,드로잉 > 색연필,색연필,2,604f1c9756c3676f1ed00304,False,58,colored-pencils
+6220895c9dede0214b0783c6,데이터사이언스 > 딥러닝 · 머신러닝,딥러닝 · 머신러닝,2,62206086d39299379ee5b83a,False,30,deep-learning
+604f1c9756c3676f1ed00308,드로잉 > 수채화,수채화,2,604f1c9756c3676f1ed00304,False,97,watercolors
+6220895c9dede0214b0783c7,제품 기획 > 디자인 씽킹,디자인 씽킹,2,62206086d39299379ee5b83b,False,3,design-thinking
+604f1c9756c3676f1ed00309,드로잉 > 오일파스텔,오일파스텔,2,604f1c9756c3676f1ed00304,False,46,oil-pastels
+6220895c9dede0214b0783c8,제품 기획 > PM · PO,PM · PO,2,62206086d39299379ee5b83b,False,16,pm-po
+604f1c9756c3676f1ed0030a,드로잉 > 과슈 · 아크릴화,과슈 · 아크릴화,2,604f1c9756c3676f1ed00304,False,42,gouache-acrylics
+6220895c9dede0214b0783c9,제품 기획 > UI · UX,UI · UX,2,62206086d39299379ee5b83b,False,28,ui-ux
+604f1c9756c3676f1ed0030b,드로잉 > 유화,유화,2,604f1c9756c3676f1ed00304,False,20,oil-painting
+6220895c9dede0214b0783ca,비즈니스 > 사업기획 · 전략,사업기획 · 전략,2,62206086d39299379ee5b83c,False,39,strategic-planning
+604f1c9756c3676f1ed0030c,드로잉 > 동양화,동양화,2,604f1c9756c3676f1ed00304,False,18,eastern-art
+6220895c9dede0214b0783cb,비즈니스 > 리더십,리더십,2,62206086d39299379ee5b83c,False,24,leadership
+604f1c9756c3676f1ed00312,드로잉 > 캘리그라피,캘리그라피,2,604f1c9756c3676f1ed00304,False,73,calligraphy
+6220895c9dede0214b0783cc,비즈니스 > 취업 · 이직,취업 · 이직,2,62206086d39299379ee5b83c,False,64,job-search
+604f1c9756c3676f1ed0030d,드로잉 > 더 새로운 드로잉,더 새로운 드로잉,2,604f1c9756c3676f1ed00304,False,30,new-drawings
+6220895c9dede0214b0783cd,비즈니스 > 인사관리,인사관리,2,62206086d39299379ee5b83c,False,12,human-resources
+604f1c9756c3676f1ed00321,공예 > 대바늘 뜨개,대바늘 뜨개,2,604f1c9756c3676f1ed00317,False,55,knitting
+6220895c9dede0214b0783ce,비즈니스 > 노하우,노하우,2,62206086d39299379ee5b83c,False,76,practical-skills
+604f1c9756c3676f1ed00326,공예 > 코바늘 뜨개,코바늘 뜨개,2,604f1c9756c3676f1ed00317,False,103,crochet
+6220895c9dede0214b0783cf,비즈니스 > 자격증,자격증,2,62206086d39299379ee5b83c,False,132,certification
+604f1c9756c3676f1ed00319,공예 > 자수,자수,2,604f1c9756c3676f1ed00317,False,75,embroidery
+6220895c9dede0214b0783d0,비즈니스 > 재무 · 회계,재무 · 회계,2,62206086d39299379ee5b83c,False,28,finance-accounting
+604f1c9756c3676f1ed00318,공예 > 실 공예,실 공예,2,604f1c9756c3676f1ed00317,False,93,fiber-art
+6220895c9dede0214b0783d1,생산성 > 업무생산성 · 자동화,업무생산성 · 자동화,2,62206086d39299379ee5b83d,False,127,office-productivity
+604f1c9756c3676f1ed0032c,공예 > 패브릭 공예,패브릭 공예,2,604f1c9756c3676f1ed00317,False,70,fabrics
+6220895c9dede0214b0783d2,생산성 > 커뮤니케이션 · 글쓰기,커뮤니케이션 · 글쓰기,2,62206086d39299379ee5b83d,False,134,communication-skills
+604f1c9756c3676f1ed00342,공예 > 비누﹒캔들﹒향,비누﹒캔들﹒향,2,604f1c9756c3676f1ed00317,False,67,scents
+6220895c9dede0214b0783d3,마케팅 > 디지털마케팅,디지털마케팅,2,62206086d39299379ee5b83e,False,11,digital-marketing
+613070fa5b76158cac883455,공예 > 나무﹒라탄 공예,나무﹒라탄 공예,2,604f1c9756c3676f1ed00317,False,26,rattan-woodcraft
+6220895c9dede0214b0783d4,마케팅 > 퍼포먼스마케팅,퍼포먼스마케팅,2,62206086d39299379ee5b83e,False,17,growth-marketing
+604f1c9756c3676f1ed0033c,공예 > 가죽 공예,가죽 공예,2,604f1c9756c3676f1ed00317,False,20,leatherwork
+6220895c9dede0214b0783d5,마케팅 > 콘텐츠마케팅,콘텐츠마케팅,2,62206086d39299379ee5b83e,False,16,content-marketing
+604f1c9756c3676f1ed00337,공예 > 종이 공예,종이 공예,2,604f1c9756c3676f1ed00317,False,52,paper-craft
+6220895c9dede0214b0783d6,마케팅 > CRM마케팅,CRM마케팅,2,62206086d39299379ee5b83e,False,6,crm-marketing
+604f1c9756c3676f1ed0033e,공예 > 레진 공예,레진 공예,2,604f1c9756c3676f1ed00317,False,23,resin-craft
+6220895c9dede0214b0783d7,마케팅 > 브랜드마케팅,브랜드마케팅,2,62206086d39299379ee5b83e,False,26,brand-marketing
+604f1c9756c3676f1ed00341,공예 > 도예,도예,2,604f1c9756c3676f1ed00317,False,11,pottery
+604f1c9756c3676f1ed00346,공예 > 플라워 공예,플라워 공예,2,604f1c9756c3676f1ed00317,False,51,floral-design
+604f1c9756c3676f1ed0034e,공예 > 더 새로운 공예,더 새로운 공예,2,604f1c9756c3676f1ed00317,False,150,new-crafts
+6220895c9dede0214b0783da,디자인 > 디자인툴,디자인툴,2,62206086d39299379ee5b83f,False,38,design-tools
+613070fa5b76158cac88345a,요리 · 음료 > 한식,한식,2,604f1c9756c3676f1ed0034f,False,58,korean
+6220895c9dede0214b0783db,디자인 > 그래픽디자인,그래픽디자인,2,62206086d39299379ee5b83f,False,53,graphic-design
+613070fa5b76158cac88345b,요리 · 음료 > 일식 · 중식,일식 · 중식,2,604f1c9756c3676f1ed0034f,False,8,japanese-chinese
+6220895c9dede0214b0783dc,디자인 > 브랜드디자인,브랜드디자인,2,62206086d39299379ee5b83f,False,34,brand-design
+604f1c9756c3676f1ed00351,요리 · 음료 > 양식,양식,2,604f1c9756c3676f1ed0034f,False,26,western
+6220895c9dede0214b0783dd,디자인 > 타이포그래피,타이포그래피,2,62206086d39299379ee5b83f,False,10,typography
+613070fa5b76158cac88345c,요리 · 음료 > 세계요리,세계요리,2,604f1c9756c3676f1ed0034f,False,6,world-cuisine
+6220895c9dede0214b0783de,디자인 > 건축디자인,건축디자인,2,62206086d39299379ee5b83f,False,30,architectural-design
+604f1c9756c3676f1ed00356,요리 · 음료 > 건강 · 다이어트식,건강 · 다이어트식,2,604f1c9756c3676f1ed0034f,False,21,healthy
+6220895c9dede0214b0783df,영상/3D > 영상편집,영상편집,2,62206086d39299379ee5b840,False,15,video-editing
+604f1c9756c3676f1ed00357,요리 · 음료 > 비건 · 채소,비건 · 채소,2,604f1c9756c3676f1ed0034f,False,25,vegan-vegetables
+6220895c9dede0214b0783e0,영상/3D > 모션그래픽,모션그래픽,2,62206086d39299379ee5b840,False,34,motion-graphics
+613070fa5b76158cac88345d,요리 · 음료 > 도시락 · 케이터링,도시락 · 케이터링,2,604f1c9756c3676f1ed0034f,False,9,lunch-box-catering
+6220895c9dede0214b0783e1,영상/3D > 게임그래픽,게임그래픽,2,62206086d39299379ee5b840,False,7,game-graphics
+604f1c9756c3676f1ed0035a,요리 · 음료 > 음료 · 술,음료 · 술,2,604f1c9756c3676f1ed0034f,False,50,drinks-liquor
+604f1c9756c3676f1ed00355,요리 · 음료 > 더 새로운 요리 · 음료,더 새로운 요리 · 음료,2,604f1c9756c3676f1ed0034f,False,26,new-food-drinks
+6220895c9dede0214b0783e3,영상/3D > 3D,3D,2,62206086d39299379ee5b840,False,103,3d
+604f1c9756c3676f1ed00362,베이킹 · 디저트 > 케이크,케이크,2,604f1c9756c3676f1ed0035e,False,36,cakes
+6220895c9dede0214b0783e4,영어 > 영어회화,영어회화,2,62206086d39299379ee5b841,False,113,conversation
+613070fa5b76158cac88345e,베이킹 · 디저트 > 제과,제과,2,604f1c9756c3676f1ed0035e,False,47,confectioneries
+6220895c9dede0214b0783e5,영어 > 문법 · 독해,문법 · 독해,2,62206086d39299379ee5b841,False,40,grammar
+613070fa5b76158cac88345f,베이킹 · 디저트 > 제빵,제빵,2,604f1c9756c3676f1ed0035e,False,15,baking
+6220895c9dede0214b0783e6,영어 > 발음 · 소리,발음 · 소리,2,62206086d39299379ee5b841,False,14,conversation
+604f1c9756c3676f1ed00363,베이킹 · 디저트 > 떡 · 전통다과,떡 · 전통다과,2,604f1c9756c3676f1ed0035e,False,24,korean-desserts
+6220895c9dede0214b0783e7,영어 > 비즈니스,비즈니스,2,62206086d39299379ee5b841,False,65,business
+613070fa5b76158cac883460,베이킹 · 디저트 > 비건,비건,2,604f1c9756c3676f1ed0035e,False,10,vegan
+6220895c9dede0214b0783e8,영어 > 통역 · 번역,통역 · 번역,2,62206086d39299379ee5b841,False,8,translation
+604f1c9756c3676f1ed00364,베이킹 · 디저트 > 더 새로운 베이킹 · 디저트,더 새로운 베이킹 · 디저트,2,604f1c9756c3676f1ed0035e,False,32,new-desserts
+604f1c9756c3676f1ed00366,음악 > 악기,악기,2,604f1c9756c3676f1ed00365,False,126,instruments
+6220895c9dede0214b0783ea,외국어 시험 > 토익,토익,2,62206086d39299379ee5b842,False,26,toeic
+604f1c9756c3676f1ed00371,음악 > 보컬 · 랩,보컬 · 랩,2,604f1c9756c3676f1ed00365,False,37,vocal-rap
+6220895c9dede0214b0783eb,외국어 시험 > 토익 스피킹,토익 스피킹,2,62206086d39299379ee5b842,False,10,toeic-speaking
+604f1c9756c3676f1ed00372,음악 > 작곡 · 프로듀싱,작곡 · 프로듀싱,2,604f1c9756c3676f1ed00365,False,87,production
+6220895c9dede0214b0783ec,외국어 시험 > 오픽,오픽,2,62206086d39299379ee5b842,False,11,opic
+604f1c9756c3676f1ed00374,운동 > 요가,요가,2,604f1c9756c3676f1ed00373,False,40,yoga
+604f1c9756c3676f1ed00375,운동 > 필라테스,필라테스,2,604f1c9756c3676f1ed00373,False,27,pilates
+6220895c9dede0214b0783ee,외국어 시험 > 지텔프,지텔프,2,62206086d39299379ee5b842,False,3,g‐telp
+604f1c9756c3676f1ed00376,운동 > 발레,발레,2,604f1c9756c3676f1ed00373,False,9,ballet
+6220895c9dede0214b0783ed,외국어 시험 > 텝스/토플/IELTS,텝스/토플/IELTS,2,62206086d39299379ee5b842,False,14,ielts
+6315e7cc8d588c0ac77caded,외국어 시험 > 스페인어 시험,스페인어 시험,2,62206086d39299379ee5b842,False,6,dele
+604f1c9756c3676f1ed00377,운동 > 순환 · 스트레칭,순환 · 스트레칭,2,604f1c9756c3676f1ed00373,False,24,stretching
+6220895c9dede0214b0783ef,외국어 시험 > 중국어 시험,중국어 시험,2,62206086d39299379ee5b842,False,10,chinese
+604f1c9756c3676f1ed00378,운동 > 재활 · 자세 개선,재활 · 자세 개선,2,604f1c9756c3676f1ed00373,False,39,posture-correction
+6220895c9dede0214b0783f0,외국어 시험 > 일본어 시험,일본어 시험,2,62206086d39299379ee5b842,False,4,japanese
+6220895c9dede0214b0783f1,제2 외국어 > 일본어,일본어,2,62206086d39299379ee5b843,False,23,japanese
+604f1c9756c3676f1ed00379,운동 > 피트니스,피트니스,2,604f1c9756c3676f1ed00373,False,82,cardio-workout
+6220895c9dede0214b0783f2,제2 외국어 > 중국어,중국어,2,62206086d39299379ee5b843,False,40,chinese
+604f1c9756c3676f1ed0037b,운동 > 러닝 · 사이클,러닝 · 사이클,2,604f1c9756c3676f1ed00373,False,11,running-cycling
+6220895c9dede0214b0783f3,제2 외국어 > 기타언어,기타언어,2,62206086d39299379ee5b843,False,76,others
+604f1c9756c3676f1ed0037c,운동 > 스포츠,스포츠,2,604f1c9756c3676f1ed00373,False,51,sports
+604f1c9756c3676f1ed0037d,운동 > 더 새로운 운동,더 새로운 운동,2,604f1c9756c3676f1ed00373,False,31,new-workouts
+604f1c9756c3676f1ed0037f,라이프스타일 > 뷰티,뷰티,2,604f1c9756c3676f1ed0037e,False,71,beauty
+604f1c9756c3676f1ed00380,라이프스타일 > 명상,명상,2,604f1c9756c3676f1ed0037e,False,56,meditation
+604f1c9756c3676f1ed00381,라이프스타일 > 심리,심리,2,604f1c9756c3676f1ed0037e,False,77,psychology
+604f1c9756c3676f1ed00382,라이프스타일 > 타로 · 사주 · 운세,타로 · 사주 · 운세,2,604f1c9756c3676f1ed0037e,False,49,fortune-telling
+604f1c9756c3676f1ed00383,라이프스타일 > 게임 · e스포츠,게임 · e스포츠,2,604f1c9756c3676f1ed0037e,False,17,games-esports
+604f1c9756c3676f1ed00384,라이프스타일 > 라이프 해킹,라이프 해킹,2,604f1c9756c3676f1ed0037e,False,62,life-hacks
+604f1c9756c3676f1ed00385,라이프스타일 > 댄스 · 무용,댄스 · 무용,2,604f1c9756c3676f1ed0037e,False,34,dance
+604f1c9756c3676f1ed00386,라이프스타일 > 반려동물,반려동물,2,604f1c9756c3676f1ed0037e,False,24,pet
+604f1c9756c3676f1ed00387,라이프스타일 > 인문학,인문학,2,604f1c9756c3676f1ed0037e,False,67,humanities
+604f1c9756c3676f1ed00388,라이프스타일 > 더 새로운 라이프,더 새로운 라이프,2,604f1c9756c3676f1ed0037e,False,156,new-lifestyles
+604f1c9756c3676f1ed0038a,사진 · 영상 > 사진,사진,2,604f1c9756c3676f1ed00389,False,86,photography
+604f1c9756c3676f1ed0038b,사진 · 영상 > 영상,영상,2,604f1c9756c3676f1ed00389,False,101,videography
+604f1c9756c3676f1ed003b4,금융 · 재테크 > 주식,주식,2,604f1c9756c3676f1ed003b3,False,155,stocks
+604f1c9756c3676f1ed003b5,금융 · 재테크 > 부동산,부동산,2,604f1c9756c3676f1ed003b3,False,142,real-estate
+604f1c9756c3676f1ed003b6,금융 · 재테크 > 더 새로운 금융 · 재테크,더 새로운 금융 · 재테크,2,604f1c9756c3676f1ed003b3,False,163,new-finance-topics
+604f1c9756c3676f1ed003bc,창업 · 부업 > 국내 쇼핑몰,국내 쇼핑몰,2,604f1c9756c3676f1ed003b7,False,63,e-commerce-in-korea
+604f1c9756c3676f1ed003bd,창업 · 부업 > 해외 쇼핑몰,해외 쇼핑몰,2,604f1c9756c3676f1ed003b7,False,37,e-commerce
+604f1c9756c3676f1ed003ba,창업 · 부업 > 블로그,블로그,2,604f1c9756c3676f1ed003b7,False,36,blog
+604f1c9756c3676f1ed003b9,창업 · 부업 > 유튜브,유튜브,2,604f1c9756c3676f1ed003b7,False,32,youtube
+604f1c9756c3676f1ed003b8,창업 · 부업 > SNS,SNS,2,604f1c9756c3676f1ed003b7,False,49,social-media
+604f1c9756c3676f1ed003be,창업 · 부업 > 전자책 · 디지털파일,전자책 · 디지털파일,2,604f1c9756c3676f1ed003b7,False,34,ebooks
+604f1c9756c3676f1ed003bf,창업 · 부업 > 쉐어하우스 · 숙박업,쉐어하우스 · 숙박업,2,604f1c9756c3676f1ed003b7,False,16,shared-housing
+604f1c9756c3676f1ed003c0,창업 · 부업 > 요식업,요식업,2,604f1c9756c3676f1ed003b7,False,40,restaurants
+604f1c9756c3676f1ed003c2,창업 · 부업 > 더 새로운 창업 · 부업,더 새로운 창업 · 부업,2,604f1c9756c3676f1ed003b7,False,248,new-startup-freelance
+604f1c9756c3676f1ed003d7,아이 교육 > 미술 · 공예,미술 · 공예,2,604f1c9756c3676f1ed003d6,False,71,arts-and-crafts
+604f1c9756c3676f1ed003d8,아이 교육 > 요리,요리,2,604f1c9756c3676f1ed003d6,False,6,food
+604f1c9756c3676f1ed003d9,아이 교육 > 자연 · 과학,자연 · 과학,2,604f1c9756c3676f1ed003d6,False,45,nature-and-science
+604f1c9756c3676f1ed003da,아이 교육 > 수학 · 코딩,수학 · 코딩,2,604f1c9756c3676f1ed003d6,False,55,mathematics-coding
+604f1c9756c3676f1ed003db,아이 교육 > 사회 · 경제,사회 · 경제,2,604f1c9756c3676f1ed003d6,False,18,social-science
+604f1c9756c3676f1ed003dc,아이 교육 > 신체 · 건강,신체 · 건강,2,604f1c9756c3676f1ed003d6,False,14,sports-and-games
+604f1c9756c3676f1ed003de,아이 교육 > 언어 · 외국어,언어 · 외국어,2,604f1c9756c3676f1ed003d6,False,89,language
+62fee7187e7da70bfa57950e,아이 교육 > 음악,음악,2,604f1c9756c3676f1ed003d6,False,8,music
+604f1c9756c3676f1ed003df,아이 교육 > 특별 활동,특별 활동,2,604f1c9756c3676f1ed003d6,False,45,other-activities
+5e6efa8b172a07b516607040,AI 스킬업 > AI 크리에이티브 > 2D/3D 이미지 생성,2D/3D 이미지 생성,3,5e6efa8b172a07b516607004,False,11,imagegeneration
+5e6efa8b172a07b516607050,AI 스킬업 > AI 엔지니어링 > 프롬프트 엔지니어링,프롬프트 엔지니어링,3,5e6efa8b172a07b516607005,False,8,promptengineering
+604f1c9756c3676f1ed00323,공예 > 대바늘 뜨개 > 대바늘 의류,대바늘 의류,3,604f1c9756c3676f1ed00321,False,25,knitted-clothes
+5e6efa8b172a07b516607041,AI 스킬업 > AI 크리에이티브 > AI 디자인/영상,AI 디자인/영상,3,5e6efa8b172a07b516607004,False,27,aidesignvideo
+5e6efa8b172a07b516607051,AI 스킬업 > AI 엔지니어링 > RAG/AI Agent,RAG/AI Agent,3,5e6efa8b172a07b516607005,False,7,ragaiagent
+604f1c9756c3676f1ed00322,공예 > 대바늘 뜨개 > 대바늘 인형,대바늘 인형,3,604f1c9756c3676f1ed00321,False,6,knitted-dolls
+604f1c9756c3676f1ed00361,쿠키,쿠키,3,604f1c9756c3676f1ed0035f,False,0,
+604f1c9756c3676f1ed00324,공예 > 대바늘 뜨개 > 대바늘 소품,대바늘 소품,3,604f1c9756c3676f1ed00321,False,15,knitted-accessories
+604f1c9756c3676f1ed00325,공예 > 대바늘 뜨개 > 더 새로운 대바늘 뜨개,더 새로운 대바늘 뜨개,3,604f1c9756c3676f1ed00321,False,9,new-knitting
+604f1c9756c3676f1ed00327,공예 > 코바늘 뜨개 > 코바늘 인형,코바늘 인형,3,604f1c9756c3676f1ed00326,False,24,crocheted-dolls
+6130748cf680958d45647b93,공예 > 코바늘 뜨개 > 코바늘 가방﹒소품,코바늘 가방﹒소품,3,604f1c9756c3676f1ed00326,False,60,bags-accessories
+604f1c9756c3676f1ed0032b,공예 > 코바늘 뜨개 > 더 새로운 코바늘 뜨개,더 새로운 코바늘 뜨개,3,604f1c9756c3676f1ed00326,False,19,new-crochet-craft
+604f1c9756c3676f1ed0031a,공예 > 자수 > 프랑스 자수,프랑스 자수,3,604f1c9756c3676f1ed00319,False,44,french-embroidery
+613070fa5b76158cac883451,공예 > 자수 > 전통 자수,전통 자수,3,604f1c9756c3676f1ed00319,False,5,korean-embroidery
+604f1c9756c3676f1ed0031c,공예 > 자수 > 더 새로운 자수,더 새로운 자수,3,604f1c9756c3676f1ed00319,False,26,new-embroidery
+604f1c9756c3676f1ed0031e,공예 > 실 공예 > 마크라메,마크라메,3,604f1c9756c3676f1ed00318,False,15,macrame
+604f1c9756c3676f1ed0031f,공예 > 실 공예 > 위빙,위빙,3,604f1c9756c3676f1ed00318,False,15,weaving
+604f1c9756c3676f1ed0031d,공예 > 실 공예 > 전통매듭,전통매듭,3,604f1c9756c3676f1ed00318,False,14,traditional-knots
+604f1c9756c3676f1ed0031b,공예 > 실 공예 > 펀치니들,펀치니들,3,604f1c9756c3676f1ed00318,False,15,punch-needle
+604f1c9756c3676f1ed00320,공예 > 실 공예 > 더 새로운 실 공예,더 새로운 실 공예,3,604f1c9756c3676f1ed00318,False,34,new-fiber-art
+604f1c9756c3676f1ed00332,공예 > 패브릭 공예 > 재봉,재봉,3,604f1c9756c3676f1ed0032c,False,41,sewing
+604f1c9756c3676f1ed0032d,공예 > 패브릭 공예 > 손바느질,손바느질,3,604f1c9756c3676f1ed0032c,False,21,hand-sewing
+613070fa5b76158cac883452,공예 > 패브릭 공예 > 더 새로운 패브릭 공예,더 새로운 패브릭 공예,3,604f1c9756c3676f1ed0032c,False,8,new-fabrics-craft
+613070fa5b76158cac883453,공예 > 비누﹒캔들﹒향 > 비누,비누,3,604f1c9756c3676f1ed00342,False,20,soaps
+613070fa5b76158cac883454,공예 > 비누﹒캔들﹒향 > 캔들,캔들,3,604f1c9756c3676f1ed00342,False,27,candles
+604f1c9756c3676f1ed00344,공예 > 비누﹒캔들﹒향 > 조향,조향,3,604f1c9756c3676f1ed00342,False,9,perfumery
+604f1c9756c3676f1ed00345,공예 > 비누﹒캔들﹒향 > 더 새로운 향 공예,더 새로운 향 공예,3,604f1c9756c3676f1ed00342,False,11,new-scents-craft
+604f1c9756c3676f1ed0033d,공예 > 나무﹒라탄 공예 > 라탄,라탄,3,613070fa5b76158cac883455,False,9,rattan
+6130748cf680958d45647b94,공예 > 나무﹒라탄 공예 > 우드카빙,우드카빙,3,613070fa5b76158cac883455,False,4,woodcarving
+604f1c9756c3676f1ed0033b,공예 > 나무﹒라탄 공예 > 목공예,목공예,3,613070fa5b76158cac883455,False,4,carpentry
+6130748cf680958d45647b95,공예 > 나무﹒라탄 공예 > 더 새로운 나무﹒라탄 공예,더 새로운 나무﹒라탄 공예,3,613070fa5b76158cac883455,False,9,new-rattan-woodcraft
+613070fa5b76158cac883456,공예 > 가죽 공예 > 가죽 가방,가죽 가방,3,604f1c9756c3676f1ed0033c,False,6,leather-bags
+613070fa5b76158cac883457,공예 > 가죽 공예 > 가죽 소품,가죽 소품,3,604f1c9756c3676f1ed0033c,False,11,leather-accessories
+613070fa5b76158cac883458,공예 > 가죽 공예 > 더 새로운 가죽 공예,더 새로운 가죽 공예,3,604f1c9756c3676f1ed0033c,False,3,new-leatherwork-craft
+604f1c9756c3676f1ed00339,공예 > 종이 공예 > 페이퍼 플라워,페이퍼 플라워,3,604f1c9756c3676f1ed00337,False,13,paper-flowers
+604f1c9756c3676f1ed00338,공예 > 종이 공예 > 북바인딩,북바인딩,3,604f1c9756c3676f1ed00337,False,6,book-binding
+604f1c9756c3676f1ed0033a,공예 > 종이 공예 > 더 새로운 종이 공예,더 새로운 종이 공예,3,604f1c9756c3676f1ed00337,False,33,new-paper-craft
+613618726f60d41066db368a,공예 > 레진 공예 > 레진 소품,레진 소품,3,604f1c9756c3676f1ed0033e,False,22,resin-decorations
+613618726f60d41066db368b,공예 > 레진 공예 > 플루이드 아트,플루이드 아트,3,604f1c9756c3676f1ed0033e,False,1,fluid-art
+604f1c9756c3676f1ed00347,공예 > 플라워 공예 > 생화,생화,3,604f1c9756c3676f1ed00346,False,20,floral-arrangements
+604f1c9756c3676f1ed00348,공예 > 플라워 공예 > 드라이 · 프리저버드 플라워,드라이 · 프리저버드 플라워,3,604f1c9756c3676f1ed00346,False,10,dried-flowers
+604f1c9756c3676f1ed00349,공예 > 플라워 공예 > 실크 플라워,실크 플라워,3,604f1c9756c3676f1ed00346,False,9,silk-flowers
+604f1c9756c3676f1ed0034a,공예 > 플라워 공예 > 더 새로운 플라워 공예,더 새로운 플라워 공예,3,604f1c9756c3676f1ed00346,False,12,new-floral-design-craft
+604f1c9756c3676f1ed00367,음악 > 악기 > 기타 · 우쿨렐레,기타 · 우쿨렐레,3,604f1c9756c3676f1ed00366,False,40,guitar-ukulele
+604f1c9756c3676f1ed00368,음악 > 악기 > 바이올린,바이올린,3,604f1c9756c3676f1ed00366,False,6,violin
+604f1c9756c3676f1ed0036b,음악 > 악기 > 피아노,피아노,3,604f1c9756c3676f1ed00366,False,29,piano
+604f1c9756c3676f1ed0036c,음악 > 악기 > 칼림바,칼림바,3,604f1c9756c3676f1ed00366,False,7,kalimba
+604f1c9756c3676f1ed0036d,음악 > 악기 > 하모니카,하모니카,3,604f1c9756c3676f1ed00366,False,4,harmonica
+604f1c9756c3676f1ed0036e,음악 > 악기 > 드럼,드럼,3,604f1c9756c3676f1ed00366,False,11,drum
+604f1c9756c3676f1ed0036f,음악 > 악기 > 국악,국악,3,604f1c9756c3676f1ed00366,False,7,korean-music
+604f1c9756c3676f1ed00370,음악 > 악기 > 더 새로운 악기,더 새로운 악기,3,604f1c9756c3676f1ed00366,False,22,new-instruments
