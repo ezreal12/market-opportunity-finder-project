@@ -6,13 +6,14 @@
 
 ## ⚠️ 이 저장소를 처음 받았다면 (git clone 직후 필수 절차)
 
-이 프로젝트는 스킬 3개(`market-opportunity-finder`, `idea-market-validator`, `browser-mcp-access`)를 각각 **독립된 git 저장소를 그대로 유지한 채** 포함하고 있습니다. 이런 방식을 git에서는 **"서브모듈(submodule)"**이라고 부릅니다 — 비유하자면, 폴더 안에 파일을 직접 넣는 게 아니라 "이 폴더는 [다른 저장소 주소]의 [특정 시점]을 가리킨다"는 **이정표(포인터)만 저장**하는 방식입니다.
+이 프로젝트는 스킬 4개(`market-opportunity-finder`, `idea-market-validator`, `career-portfolio-finder`, `browser-mcp-access`)를 각각 **독립된 git 저장소를 그대로 유지한 채** 포함하고 있습니다. 이 중 앞의 3개는 핵심 스킬이고, `browser-mcp-access`는 브라우저 자동화 보조 스킬입니다. 이런 방식을 git에서는 **"서브모듈(submodule)"**이라고 부릅니다 — 비유하자면, 폴더 안에 파일을 직접 넣는 게 아니라 "이 폴더는 [다른 저장소 주소]의 [특정 시점]을 가리킨다"는 **이정표(포인터)만 저장**하는 방식입니다.
 
-**중요**: 이 이정표 방식 때문에, **평범하게 `git clone`만 하면 아래 세 폴더가 전부 빈 폴더로 남습니다** — 실제 파일 내용이 함께 딸려오지 않습니다.
+**중요**: 이 이정표 방식 때문에, **평범하게 `git clone`만 하면 아래 네 폴더가 전부 빈 폴더로 남습니다** — 실제 파일 내용이 함께 딸려오지 않습니다.
 
 ```
 .claude/skills/market-opportunity-finder/    ← 시장 기회 발굴 스킬 (핵심)
 .claude/skills/idea-market-validator/        ← 아이디어 시장성 검증 스킬 (핵심)
+.claude/skills/career-portfolio-finder/      ← 커리어·포트폴리오 기회 발굴 스킬 (핵심)
 .claude/skills/browser-mcp-access/           ← 브라우저 자동화 보조 스킬
 ```
 
@@ -27,9 +28,9 @@ cd market-opportunity-finder-project
 git submodule update --init
 ```
 
-`git submodule update --init`을 실행하면, 위 세 폴더가 **자기 자신의 완전한 git 커밋 기록을 그대로 유지한 채** 채워집니다. 이후 각 스킬 폴더 안에서 별도로 `git log`를 찍어보면, 이 프로젝트 전체의 기록과는 무관한 그 스킬만의 독립적인 개발 히스토리를 볼 수 있습니다.
+`git submodule update --init`을 실행하면, 위 네 폴더가 **자기 자신의 완전한 git 커밋 기록을 그대로 유지한 채** 채워집니다. 이후 각 스킬 폴더 안에서 별도로 `git log`를 찍어보면, 이 프로젝트 전체의 기록과는 무관한 그 스킬만의 독립적인 개발 히스토리를 볼 수 있습니다.
 
-> 왜 이렇게 만들었는가: `market-opportunity-finder`·`idea-market-validator`는 각각 자체적으로 계속 개선·버전 관리되는 독립 산출물이라, 프로젝트 루트에 파일을 그냥 복사해 넣으면 그 개별 개발 기록이 루트 기록에 섞여버립니다. 서브모듈로 연결하면 "루트 프로젝트에서 쓰는 스킬 버전"과 "그 스킬 자체의 독립적인 개발 히스토리"를 둘 다 온전히 보존할 수 있습니다.
+> 왜 이렇게 만들었는가: `market-opportunity-finder`·`idea-market-validator`·`career-portfolio-finder`는 각각 자체적으로 계속 개선·버전 관리되는 독립 산출물이라, 프로젝트 루트에 파일을 그냥 복사해 넣으면 그 개별 개발 기록이 루트 기록에 섞여버립니다. `browser-mcp-access`도 같은 방식으로 관리됩니다. 서브모듈로 연결하면 "루트 프로젝트에서 쓰는 스킬 버전"과 "그 스킬 자체의 독립적인 개발 히스토리"를 둘 다 온전히 보존할 수 있습니다.
 
 ---
 
